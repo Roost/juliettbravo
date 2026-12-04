@@ -1,0 +1,205 @@
+{
+  "status": "Provisionally approved direction; working dimensions and patterns",
+  "direction": "Waist Cut / passage sketch",
+  "master": "Artwork/waist-cut.svg",
+  "masterViewBox": [
+    0,
+    0,
+    100,
+    310
+  ],
+  "columns": 6,
+  "mobileColumns": 2,
+  "outerMarginPercent": 6,
+  "spacingUnitPx": 8,
+  "minFullSeamHeightPx": 96,
+  "primarySeamsPerFrame": 1,
+  "permittedTextileStripes": 2,
+  "type": [
+    {
+      "role": "Hero title",
+      "family": "Juliett",
+      "weight": 500,
+      "sizePx": 72,
+      "lineHeight": 1.02,
+      "trackingEm": -0.035,
+      "case": "Sentence",
+      "sample": "The long way round",
+      "relativeToBody": 4.0
+    },
+    {
+      "role": "Documentary title",
+      "family": "Bravo",
+      "weight": 700,
+      "sizePx": 64,
+      "lineHeight": 0.98,
+      "trackingEm": -0.015,
+      "case": "Upper",
+      "sample": "THE REFIT STORY",
+      "relativeToBody": 3.556
+    },
+    {
+      "role": "Editorial heading",
+      "family": "Juliett",
+      "weight": 500,
+      "sizePx": 48,
+      "lineHeight": 1.08,
+      "trackingEm": -0.025,
+      "case": "Sentence",
+      "sample": "The first watch",
+      "relativeToBody": 2.667
+    },
+    {
+      "role": "Chapter heading",
+      "family": "Bravo",
+      "weight": 700,
+      "sizePx": 36,
+      "lineHeight": 1.06,
+      "trackingEm": 0.005,
+      "case": "Upper",
+      "sample": "FIRST LIGHT",
+      "relativeToBody": 2.0
+    },
+    {
+      "role": "Standard heading",
+      "family": "Inter",
+      "weight": 600,
+      "sizePx": 32,
+      "lineHeight": 1.2,
+      "trackingEm": -0.02,
+      "case": "Sentence",
+      "sample": "Passage notes",
+      "relativeToBody": 1.778
+    },
+    {
+      "role": "Subheading",
+      "family": "Inter",
+      "weight": 600,
+      "sizePx": 22,
+      "lineHeight": 1.3,
+      "trackingEm": -0.01,
+      "case": "Sentence",
+      "sample": "Before departure",
+      "relativeToBody": 1.222
+    },
+    {
+      "role": "Long-form body",
+      "family": "Inter",
+      "weight": 400,
+      "sizePx": 18,
+      "lineHeight": 1.6,
+      "trackingEm": 0,
+      "case": "Sentence",
+      "sample": "By sunrise the wind had eased.",
+      "relativeToBody": 1.0
+    },
+    {
+      "role": "Pull quote",
+      "family": "Juliett",
+      "weight": 500,
+      "sizePx": 34,
+      "lineHeight": 1.22,
+      "trackingEm": -0.015,
+      "case": "Sentence",
+      "sample": "“We took the long way.”",
+      "relativeToBody": 1.889
+    },
+    {
+      "role": "Caption",
+      "family": "Inter",
+      "weight": 400,
+      "sizePx": 14,
+      "lineHeight": 1.45,
+      "trackingEm": 0,
+      "case": "Sentence",
+      "sample": "Morning watch, day three.",
+      "relativeToBody": 0.778
+    },
+    {
+      "role": "Subtitles",
+      "family": "Inter",
+      "weight": 600,
+      "sizePx": 24,
+      "lineHeight": 1.35,
+      "trackingEm": 0,
+      "case": "Sentence",
+      "sample": "It looked closer on the chart.",
+      "relativeToBody": 1.333
+    },
+    {
+      "role": "Technical label",
+      "family": "Inter",
+      "weight": 500,
+      "sizePx": 14,
+      "lineHeight": 1.3,
+      "trackingEm": 0.035,
+      "case": "Upper",
+      "sample": "WATER TEMPERATURE",
+      "relativeToBody": 0.778
+    },
+    {
+      "role": "Statistic / measurement",
+      "family": "Inter",
+      "weight": 600,
+      "sizePx": 32,
+      "lineHeight": 1.1,
+      "trackingEm": 0,
+      "case": "As written",
+      "sample": "17.4 °C",
+      "relativeToBody": 1.778
+    },
+    {
+      "role": "Location name",
+      "family": "Inter",
+      "weight": 600,
+      "sizePx": 22,
+      "lineHeight": 1.18,
+      "trackingEm": -0.01,
+      "case": "Title",
+      "sample": "Horta, Faial",
+      "relativeToBody": 1.222
+    },
+    {
+      "role": "Coordinates",
+      "family": "Inter",
+      "weight": 500,
+      "sizePx": 15,
+      "lineHeight": 1.35,
+      "trackingEm": 0.015,
+      "case": "As written",
+      "sample": "38°32′ N · 28°38′ W",
+      "relativeToBody": 0.833
+    },
+    {
+      "role": "Website navigation",
+      "family": "Inter",
+      "weight": 500,
+      "sizePx": 16,
+      "lineHeight": 1.3,
+      "trackingEm": 0,
+      "case": "Sentence",
+      "sample": "Field notes",
+      "relativeToBody": 0.889
+    },
+    {
+      "role": "Button",
+      "family": "Inter",
+      "weight": 600,
+      "sizePx": 16,
+      "lineHeight": 1.25,
+      "trackingEm": 0,
+      "case": "Sentence",
+      "sample": "Read the story",
+      "relativeToBody": 0.889
+    }
+  ],
+  "patterns": {
+    "tile": [
+      90,
+      156
+    ],
+    "quiet": "Artwork/quiet-repeat.svg",
+    "paired": "Artwork/paired-repeat.svg",
+    "oneInk": "Artwork/one-ink-repeat.svg"
+  }
+}

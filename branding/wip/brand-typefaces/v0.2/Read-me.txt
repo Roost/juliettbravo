@@ -1,0 +1,9 @@
+Juliet Bravo companion typefaces — proof 0.2
+Unzip the folder. Open Try-the-fonts.html to type your own titles and copy.
+On macOS, double-click each TTF and choose Install in Font Book. Reopen your design or editing app and select Juliet Text Regular or Bravo Display Bold.
+
+Juliet Text adapts Linux Biolinum G Regular with rounded corners and custom J and t forms. Bravo Display adapts Carlito Bold with rounded inner joins, redrawn R and V outlines, and a custom shallow-waisted B. The fonts support English, common Latin accents, figures and punctuation. Use the SVG wordmark for the exact logo. The editable fonts are companions for new copy.
+
+The two source families and these derivatives are distributed under the SIL Open Font License 1.1. Copyright and licence notices are included.
+
+Bravo Display Bold 0.2 replaces the 0.1 font. Choose Replace in Font Book if prompted. Restart your editing app to load the updated outlines. The full alphabet proof is in the v0.2 pack.

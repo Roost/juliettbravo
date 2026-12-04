@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en-GB">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Juliet · type comparison</title>
+<style>
+@font-face{font-family:Bravo;src:url("brand-typefaces/selected-pair/BravoDisplay-Bold.ttf")}
+*{box-sizing:border-box}
+body{max-width:960px;margin:auto;padding:clamp(18px,5vw,60px);background:#faf9f6;color:#151515;font:16px/1.5 system-ui,sans-serif}
+h1{font-size:2rem;margin:0 0 1rem}
+label,h2{font-size:1rem;font-weight:600}
+#sample{display:block;width:100%;padding:10px;font:inherit;margin-top:4px}
+section{border-top:1px solid #ccc;padding:18px 0}h2{margin:0}
+.preview{font-size:clamp(32px,7vw,76px);line-height:1.25;overflow-wrap:anywhere;margin:12px 0;font-synthesis:none}
+.bravo{font-family:Bravo,sans-serif;font-size:.9em;white-space:nowrap}
+.reference img{display:block;width:5.8em;max-width:100%;height:auto}
+.status,small{color:#555}input[type=file]{max-width:100%}a{color:inherit}
+</style>
+<nav aria-label="Library directory" style="display:block;padding:.65rem 1rem;background:#f8f4ea;font:500 14px Inter,sans-serif"><a style="color:#14575a" href="../Juliett%20Bravo%20-%20Approved%20Logo/Start%20Here.html#directory">← Juliett Bravo brand directory</a></nav><main>
+<h1>Juliet Bravo</h1>
+<section>
+  <h2>Juliet Display Medium &amp; Bravo Display Bold</h2>
+  <p><img style="width:min(100%,700px);height:auto" src="brand-typefaces/selected-pair/Juliet-Bravo-Horizontal.svg" alt="Juliet BRAVO with the JB mark"></p>
+  <a href="brand-typefaces/selected-pair/Juliet-Bravo-Wordmark.svg">View wordmark on its own</a> · <a href="brand-typefaces/selected-pair/Juliet-Bravo-Mark.svg">View mark on its own</a>
+</section>
+<section><h2>Approved stacked wordmark</h2><a href="Juliet Bravo - Approved Logo/Vectors/Juliet-Bravo-Stacked-Black.svg"><img style="display:block;width:min(100%,340px);height:auto" src="Juliet Bravo - Approved Logo/Vectors/Juliet-Bravo-Stacked-Black.svg" alt="Juliet centred above BRAVO"></a></section>
+<label for="sample">Test text</label><input id="sample" value="Juliet">
+<p><label><input id="pair" type="checkbox" checked> Show BRAVO alongside</label></p>
+<section class="reference">
+  <h2>Original wordmark</h2>
+  <div class="preview"><img src="juliet-bravo-logo/identity-review/Wordmark-Black.svg" alt="Original black Juliet BRAVO wordmark from the identity review"></div>
+</section>
+<div id="rows"></div>
+</main>
+<script>
+const rows = document.querySelector('#rows');
+const sample = document.querySelector('#sample');
+const pair = document.querySelector('#pair');
+const specs = [
+  ['OPTIMA-Juliet Regular', 'brand-typefaces/fonts/OPTIMA-Juliet-preview.otf'],
+  ['Juliet Display Medium · selected', 'brand-typefaces/selected-pair/JulietDisplay-Medium.otf'],
+  ['OPTIMA-Juliet Bold', 'brand-typefaces/fonts/OPTIMA-Juliet-bold-preview.otf']
+];
+for (const [index,[name,projectFile]] of specs.entries()) {
+  const section = document.createElement('section');
+  section.innerHTML = '<h2></h2><div class="preview" hidden><span class="text"></span> <span class="bravo">BRAVO</span></div><p class="status" role="status"></p><input type="file" accept=".otf,.ttf,.woff,.woff2">';
+  rows.append(section);
+  section.querySelector('h2').textContent = name;
+  const preview = section.querySelector('.preview');
+  const status = section.querySelector('.status');
+  const file = section.querySelector('input');
+  file.setAttribute('aria-label','Load a font file for '+name);
+  let version = 0;
+  async function load(source, description) {
+    const attempt = ++version;
+    status.textContent = 'Loading…';
+    try {
+      const face = new FontFace('Study'+index+'v'+attempt, await source);
+      await face.load();
+      if (attempt !== version) return;
+      document.fonts.add(face);
+      preview.querySelector('.text').style.fontFamily = face.family;
+      preview.hidden = false;
+      status.textContent = description;
+    } catch {
+      if (attempt !== version) return;
+      preview.hidden = true;
+      status.textContent = 'Could not load the font. Choose its preview file below.';
+    }
+  }
+  file.onchange = () => {
+    const selected = file.files[0];
+    if (selected) load(selected.arrayBuffer(), selected.name);
+  };
+  load('url("'+projectFile+'")', 'From your edited Glyphs file');
+}
+function refresh() {
+  for (const el of rows.querySelectorAll('.text')) el.textContent = sample.value;
+  for (const el of rows.querySelectorAll('.bravo')) el.hidden = !pair.checked;
+}
+sample.oninput = pair.onchange = refresh;
+refresh();
+</script>
+</html>

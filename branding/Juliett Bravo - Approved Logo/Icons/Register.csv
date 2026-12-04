@@ -1,0 +1,114 @@
+name,category,meaning,use,variant,file,origin,development
+Compass and heading,Navigation and passage making,Direction of travel,Course overlay,Functional,SVG/compass.svg,Selected study,Conventional or editorial
+Location pin,Navigation and passage making,Named place,Destination maps,Functional,SVG/location.svg,Selected study,Conventional or editorial
+Anchor,Navigation and passage making,Anchoring or anchorage,Harbour guide,Functional,SVG/anchor.svg,Selected study,Conventional or editorial
+Passage route,Navigation and passage making,Track between two points,Journey map,Functional,SVG/passage.svg,Selected study,Conventional or editorial
+Waypoint,Navigation and passage making,Intermediate navigation point,Passage log,Functional,SVG/waypoint.svg,Library extension,Conventional or editorial
+Bearing,Navigation and passage making,Direction to a target,Map legend,Functional,SVG/bearing.svg,Library extension,Conventional or editorial
+Distance to go,Navigation and passage making,Remaining passage length,Arrival overlay,Functional,SVG/distance-to-go.svg,Library extension,Conventional or editorial
+Landfall,Navigation and passage making,Arrival at a coast,Chapter card,Functional,SVG/landfall.svg,Library extension,Conventional or editorial
+Depth below keel,Navigation and passage making,Clearance under the keel,Depth readout,Functional,SVG/depth-below-keel.svg,Library extension,Bespoke marine
+Harbour entrance,Navigation and passage making,Approach to a port,Port notes,Functional,SVG/harbour-entrance.svg,Library extension,Conventional or editorial
+Track history,Navigation and passage making,Previous positions,Voyage replay,Functional,SVG/track-history.svg,Library extension,Conventional or editorial
+Marine engine,Yacht systems and engineering,Propulsion engine,Engine-room plan,Functional,SVG/engine.svg,Selected study,Bespoke marine
+Fuel tank,Yacht systems and engineering,Stored propulsion fuel,Tank inventory,Functional,SVG/fuel.svg,Selected study,Bespoke marine
+Propeller,Yacht systems and engineering,Propulsion screw,Drive schematic,Functional,SVG/propeller.svg,Selected study,Bespoke marine
+Maintenance tools,Yacht systems and engineering,Maintenance activity,Service journal,Functional,SVG/tools.svg,Selected study,Conventional or editorial
+Gearbox,Yacht systems and engineering,Marine reduction gear,Drive diagram,Functional,SVG/gearbox.svg,Library extension,Bespoke marine
+Shaft seal,Yacht systems and engineering,Seal where shaft exits hull,Service label,Functional,SVG/shaft-seal.svg,Library extension,Bespoke marine
+Bow thruster,Yacht systems and engineering,Lateral bow propulsion,Manoeuvring graphic,Functional,SVG/bow-thruster.svg,Library extension,Bespoke marine
+Sea strainer,Yacht systems and engineering,Intake debris filter,Cooling diagram,Functional,SVG/sea-strainer.svg,Library extension,Bespoke marine
+Heat exchanger,Yacht systems and engineering,Transfer of engine heat,Refit explainer,Functional,SVG/heat-exchanger.svg,Library extension,Bespoke marine
+Rudder stock,Yacht systems and engineering,Steering shaft,Steering inspection,Functional,SVG/rudder-stock.svg,Library extension,Bespoke marine
+Exhaust outlet,Yacht systems and engineering,Engine exhaust discharge,Machinery layout,Functional,SVG/exhaust-outlet.svg,Library extension,Bespoke marine
+Battery,Electrical and energy systems,Electrical energy store,Power overlay,Functional,SVG/battery.svg,Selected study,Conventional or editorial
+Shore power,Electrical and energy systems,Shore-side mains supply,Connection panel,Functional,SVG/shore-power.svg,Library extension,Bespoke marine
+Inverter,Electrical and energy systems,DC to AC conversion,Power diagram,Functional,SVG/inverter.svg,Library extension,Conventional or editorial
+Generator,Electrical and energy systems,Onboard electricity generation,Plant status,Functional,SVG/generator.svg,Library extension,Bespoke marine
+Solar array,Electrical and energy systems,Solar energy input,Daily yield,Functional,SVG/solar-array.svg,Library extension,Conventional or editorial
+Alternator,Electrical and energy systems,Engine-driven charging,Charge diagram,Functional,SVG/alternator.svg,Library extension,Conventional or editorial
+Battery isolator,Electrical and energy systems,Battery disconnection,Switch label,Functional,SVG/battery-isolator.svg,Library extension,Bespoke marine
+Bilge alarm,Electrical and energy systems,High water alarm circuit,Monitoring panel,Functional,SVG/bilge-alarm.svg,Library extension,Bespoke marine
+Circuit breaker,Electrical and energy systems,Overcurrent protection,Distribution board,Functional,SVG/circuit-breaker.svg,Library extension,Conventional or editorial
+Load,Electrical and energy systems,Current electrical demand,Energy dashboard,Functional,SVG/load.svg,Library extension,Conventional or editorial
+State of charge,Electrical and energy systems,Remaining battery capacity,Status graphic,Functional,SVG/state-of-charge.svg,Library extension,Conventional or editorial
+Watermaker,Plumbing and water systems,Seawater desalination unit,Freshwater diagram,Functional,SVG/watermaker.svg,Selected study,Bespoke marine
+Freshwater tank,Plumbing and water systems,Potable water storage,Tank monitor,Functional,SVG/freshwater-tank.svg,Library extension,Bespoke marine
+Greywater tank,Plumbing and water systems,Waste wash water,Plumbing plan,Functional,SVG/greywater-tank.svg,Library extension,Bespoke marine
+Blackwater tank,Plumbing and water systems,Sewage holding tank,Plumbing plan,Functional,SVG/blackwater-tank.svg,Library extension,Bespoke marine
+Seacock,Plumbing and water systems,Hull inlet shutoff,Onboard equipment label,Functional,SVG/seacock.svg,Library extension,Bespoke marine
+Bilge pump,Plumbing and water systems,Bilge water discharge,Bilge diagram,Functional,SVG/bilge-pump.svg,Library extension,Bespoke marine
+Pressure pump,Plumbing and water systems,Pressurised supply,Water distribution,Functional,SVG/pressure-pump.svg,Library extension,Conventional or editorial
+Membrane vessel,Plumbing and water systems,Desalination membrane housing,Watermaker cutaway,Functional,SVG/membrane-vessel.svg,Library extension,Bespoke marine
+Brine discharge,Plumbing and water systems,Concentrate outlet,Watermaker flow,Functional,SVG/brine-discharge.svg,Library extension,Bespoke marine
+Hot water cylinder,Plumbing and water systems,Hot water storage,Domestic services,Functional,SVG/hot-water-cylinder.svg,Library extension,Conventional or editorial
+Deck wash,Plumbing and water systems,External rinse supply,Deck fitting label,Functional,SVG/deck-wash.svg,Library extension,Bespoke marine
+Wind,Weather and environment,Air movement,Weather strip,Functional,SVG/wind.svg,Selected study,Conventional or editorial
+Waves and swell,Weather and environment,Sea state,Conditions card,Functional,SVG/swell.svg,Selected study,Conventional or editorial
+Sunshine,Weather and environment,Clear sky,Forecast,Functional,SVG/sun.svg,Selected study,Conventional or editorial
+Temperature,Weather and environment,Air or water temperature,Sensor overlay,Functional,SVG/temperature.svg,Selected study,Conventional or editorial
+Rain,Weather and environment,Precipitation,Day forecast,Functional,SVG/rain.svg,Library extension,Conventional or editorial
+Cloud cover,Weather and environment,Cloud amount,Weather timeline,Functional,SVG/cloud-cover.svg,Library extension,Conventional or editorial
+Fog,Weather and environment,Reduced visibility,Passage note,Functional,SVG/fog.svg,Library extension,Conventional or editorial
+Pressure,Weather and environment,Barometric pressure,Trend graph,Functional,SVG/pressure.svg,Library extension,Conventional or editorial
+Tide,Weather and environment,Tidal height,Harbour notes,Functional,SVG/tide.svg,Library extension,Conventional or editorial
+Current,Weather and environment,Water flow direction,Passage map,Functional,SVG/current.svg,Library extension,Conventional or editorial
+Sunset,Weather and environment,End of daylight,Watch planner,Functional,SVG/sunset.svg,Library extension,Conventional or editorial
+Scuba diving,Diving and watersports,Dive activity,Dive-site map,Functional,SVG/diving.svg,Selected study,Conventional or editorial
+Snorkelling,Diving and watersports,Surface snorkel activity,Shore guide,Functional,SVG/snorkelling.svg,Library extension,Conventional or editorial
+Fins,Diving and watersports,Swim fins,Kit checklist,Functional,SVG/fins.svg,Library extension,Conventional or editorial
+Dive cylinder,Diving and watersports,Breathing gas cylinder,Dive kit,Functional,SVG/dive-cylinder.svg,Library extension,Conventional or editorial
+Dive flag,Diving and watersports,Divers in the water,Site briefing,Functional,SVG/dive-flag.svg,Library extension,Conventional or editorial
+Dive depth,Diving and watersports,Depth of dive,Dive log,Functional,SVG/dive-depth.svg,Library extension,Conventional or editorial
+Bottom time,Diving and watersports,Time at dive depth,Dive log,Functional,SVG/bottom-time.svg,Library extension,Conventional or editorial
+Reef,Diving and watersports,Reef habitat,Dive map,Functional,SVG/reef.svg,Library extension,Conventional or editorial
+Paddleboard,Diving and watersports,Stand-up paddling,Activity guide,Functional,SVG/paddleboard.svg,Library extension,Conventional or editorial
+Kayak,Diving and watersports,Kayak excursion,Activity map,Functional,SVG/kayak.svg,Library extension,Conventional or editorial
+Swim access,Diving and watersports,Entry to the water,Destination guide,Functional,SVG/swim-access.svg,Library extension,Conventional or editorial
+Fishing,Adventure and exploration,Fishing activity,Activity menu,Functional,SVG/fishing.svg,Selected study,Conventional or editorial
+Hiking,Adventure and exploration,Walking trail,Excursion guide,Functional,SVG/hiking.svg,Selected study,Conventional or editorial
+Trailhead,Adventure and exploration,Start of a trail,Shore map,Functional,SVG/trailhead.svg,Library extension,Conventional or editorial
+Summit,Adventure and exploration,Mountain high point,Hike profile,Functional,SVG/summit.svg,Library extension,Conventional or editorial
+Campsite,Adventure and exploration,Overnight camping,Expedition map,Functional,SVG/campsite.svg,Library extension,Conventional or editorial
+Viewpoint,Adventure and exploration,Scenic outlook,Route notes,Functional,SVG/viewpoint.svg,Library extension,Conventional or editorial
+Binoculars,Adventure and exploration,Wildlife observation,Field guide,Functional,SVG/binoculars.svg,Library extension,Conventional or editorial
+Backpack,Adventure and exploration,Day kit,Packing list,Functional,SVG/backpack.svg,Library extension,Conventional or editorial
+Bicycle,Adventure and exploration,Cycle excursion,Shore transport,Functional,SVG/bicycle.svg,Library extension,Conventional or editorial
+Cave,Adventure and exploration,Cave destination,Excursion overview,Functional,SVG/cave.svg,Library extension,Conventional or editorial
+Distance walked,Adventure and exploration,Trail length,Activity recap,Functional,SVG/distance-walked.svg,Library extension,Conventional or editorial
+Coffee,Lifestyle and destinations,Coffee stop,Shore guide,Functional,SVG/coffee.svg,Selected study,Conventional or editorial
+Destination or island,Lifestyle and destinations,Island destination,Travel index,Functional,SVG/island.svg,Selected study,Conventional or editorial
+Market,Lifestyle and destinations,Local market,Port guide,Functional,SVG/market.svg,Library extension,Conventional or editorial
+Meal,Lifestyle and destinations,Food stop,Journal listing,Functional,SVG/meal.svg,Library extension,Conventional or editorial
+Stay,Lifestyle and destinations,Overnight accommodation,Destination pages,Functional,SVG/stay.svg,Library extension,Conventional or editorial
+Bakery,Lifestyle and destinations,Bread or bakery stop,Shopping map,Functional,SVG/bakery.svg,Library extension,Conventional or editorial
+Beach,Lifestyle and destinations,Beach visit,Local guide,Functional,SVG/beach.svg,Library extension,Conventional or editorial
+Laundry,Lifestyle and destinations,Laundry facilities,Port amenities,Functional,SVG/laundry.svg,Library extension,Conventional or editorial
+Refill,Lifestyle and destinations,Drinking water refill,Walking map,Functional,SVG/refill.svg,Library extension,Conventional or editorial
+Provisioning,Lifestyle and destinations,Supplies run,Arrival checklist,Functional,SVG/provisioning.svg,Library extension,Conventional or editorial
+Public transport,Lifestyle and destinations,Local bus or train,Shore guide,Functional,SVG/public-transport.svg,Library extension,Conventional or editorial
+Photography,Storytelling and education,Image capture,Field journal,Functional,SVG/camera.svg,Selected study,Conventional or editorial
+Discovery or learning,Storytelling and education,Explanation or lesson,Article navigation,Functional,SVG/learn.svg,Selected study,Conventional or editorial
+Film,Storytelling and education,Documentary content,Film index,Functional,SVG/film.svg,Library extension,Conventional or editorial
+Chapter,Storytelling and education,Story section,Video navigation,Functional,SVG/chapter.svg,Library extension,Conventional or editorial
+Audio,Storytelling and education,Spoken or recorded sound,Story player,Functional,SVG/audio.svg,Library extension,Conventional or editorial
+Interview,Storytelling and education,Conversation with a guest,Editorial index,Functional,SVG/interview.svg,Library extension,Conventional or editorial
+Notebook,Storytelling and education,Written field notes,Journal menu,Functional,SVG/notebook.svg,Library extension,Conventional or editorial
+Transcript,Storytelling and education,Written version of dialogue,Video player,Functional,SVG/transcript.svg,Library extension,Conventional or editorial
+Diagram,Storytelling and education,Visual explanation,Technical article,Functional,SVG/diagram.svg,Library extension,Conventional or editorial
+Quote,Storytelling and education,Quoted speech,Editorial layout,Functional,SVG/quote.svg,Library extension,Conventional or editorial
+Behind the scenes,Storytelling and education,Making-of material,Episode extras,Functional,SVG/behind-the-scenes.svg,Library extension,Conventional or editorial
+Time,Digital interfaces and e-commerce,Time or duration,Episode metadata,Functional,SVG/time.svg,Selected study,Conventional or editorial
+Warning,Digital interfaces and e-commerce,Attention required,Interface notice,Functional,SVG/warning.svg,Selected study,Conventional or editorial
+Directional arrow,Digital interfaces and e-commerce,Continue forward,Navigation control,Functional,SVG/arrow.svg,Selected study,Conventional or editorial
+Search,Digital interfaces and e-commerce,Find content,Site header,Functional,SVG/search.svg,Library extension,Conventional or editorial
+Bag,Digital interfaces and e-commerce,Shopping bag,Shop header,Functional,SVG/bag.svg,Library extension,Conventional or editorial
+Account,Digital interfaces and e-commerce,User profile,Shop account,Functional,SVG/account.svg,Library extension,Conventional or editorial
+Filter,Digital interfaces and e-commerce,Narrow a listing,Product grid,Functional,SVG/filter.svg,Library extension,Conventional or editorial
+Share,Digital interfaces and e-commerce,Share a story,Article actions,Functional,SVG/share.svg,Library extension,Conventional or editorial
+Download,Digital interfaces and e-commerce,Save a file,Asset browser,Functional,SVG/download.svg,Library extension,Conventional or editorial
+Bookmark,Digital interfaces and e-commerce,Save for later,Reading list,Functional,SVG/bookmark.svg,Library extension,Conventional or editorial
+Close,Digital interfaces and e-commerce,Dismiss a panel,Interface control,Functional,SVG/close.svg,Library extension,Conventional or editorial
+Photography,Storytelling and education,Image capture,Large storytelling and merchandise graphics,Expressive,SVG/camera-expressive.svg,Selected study,Conventional or editorial
+Coffee,Lifestyle and destinations,Coffee stop,Large storytelling and merchandise graphics,Expressive,SVG/coffee-expressive.svg,Selected study,Conventional or editorial
+Propeller,Yacht systems and engineering,Propulsion screw,Large storytelling and merchandise graphics,Expressive,SVG/propeller-expressive.svg,Selected study,Bespoke marine

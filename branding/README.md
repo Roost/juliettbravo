@@ -1,0 +1,7 @@
+# Juliett Bravo brand library
+
+Open [the brand library](index.html) in a browser. It works directly from the checkout. The directory connects the brand foundations, Social Studio, imagery, graphic layout and historical studies. Every presentation has a return link.
+
+The approved artwork and its entry page live in `Juliett Bravo - Approved Logo`. Use Social Studio for social exports and editable projects. The layout system is provisional. The imagery field guide is a review document. Earlier spellings and superseded designs are preserved under `wip` for reference.
+
+When adding a presentation, add its relative link to the directory on the approved Start Here page and a return link from the presentation. Keep dependencies local and check navigation from a fresh checkout.

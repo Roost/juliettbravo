@@ -1,0 +1,187 @@
+{
+  "version": 1,
+  "status": "Proposed static social library for approval",
+  "brand": "Juliett Bravo",
+  "sourceCheck": "2026-12-04",
+  "approvedInputs": [
+    "Juliett Medium",
+    "Bravo Display Bold",
+    "Inter",
+    "Soundings with Currant Pink",
+    "Approved wordmark and JB mark",
+    "Soft Tool icons"
+  ],
+  "provisionalInput": "Waist Cut / passage sketch",
+  "safeAreas": {
+    "type": "[left,top,width,height] normalised to canvas; source-specific guidance and house UI allowances",
+    "YouTube banner": [
+      0.199,
+      0.3535,
+      0.602,
+      0.293
+    ],
+    "Facebook banner house": [
+      0.25,
+      0.2,
+      0.48,
+      0.56
+    ],
+    "LinkedIn cover house": [
+      0.25,
+      0.16,
+      0.5,
+      0.65
+    ],
+    "Instagram vertical house": [
+      0.08,
+      0.16,
+      0.77,
+      0.49
+    ],
+    "TikTok vertical house": [
+      0.085,
+      0.16,
+      0.7,
+      0.5
+    ],
+    "YouTube vertical house": [
+      0.08,
+      0.16,
+      0.72,
+      0.53
+    ]
+  },
+  "expression": {
+    "Restrained": "Prefer an unmarked image and a small solid text plate.",
+    "Expressive": "Use Bravo titles and one clear colour field, diagram or passage bend. Reserve Currant Pink for emphasis."
+  },
+  "photoHandling": "Reference images are review placeholders. Reopen the template with the episode’s cleared original. For comparisons use matched dates, crop, position and lighting.",
+  "export": "Native-pixel PNG or JPEG. PNG required for transparent watermark. Use JPEG for scheduled Instagram feed media. Guides are editor-only.",
+  "platforms": [
+    {
+      "platform": "YouTube",
+      "asset": "Channel profile",
+      "master": "800 × 800 PNG",
+      "notes": "YouTube displays at 98 × 98; JPG, PNG, GIF and BMP supported. Maximum 15 MB. Allow for a circular display.",
+      "source": "https://support.google.com/youtube/answer/10456525"
+    },
+    {
+      "platform": "YouTube",
+      "asset": "Channel banner",
+      "master": "2560 × 1440 PNG or JPEG",
+      "notes": "6 MB maximum. Minimum 2048 × 1152. Google gives a centred 1235 × 338 safe area at that minimum. At this master size the equivalent is approximately 1544 × 423. TV uses the whole image; mobile and desktop simulations use the central band.",
+      "source": "https://support.google.com/youtube/answer/10456525"
+    },
+    {
+      "platform": "YouTube",
+      "asset": "Video watermark",
+      "master": "300 × 300 transparent PNG",
+      "notes": "Square, at least 150 × 150 and under 1 MB. Use the reversed mark on darker footage. The platform controls placement and availability.",
+      "source": "https://support.google.com/youtube/answer/10456525"
+    },
+    {
+      "platform": "YouTube",
+      "asset": "Film thumbnail",
+      "master": "3840 × 2160 JPEG",
+      "notes": "16:9, minimum width 640. JPG or PNG. Current help lists 50 MB for desktop and 2 MB for a video thumbnail uploaded on mobile. Studio uses the smaller budget here. Keep critical detail away from the duration badge.",
+      "source": "https://support.google.com/youtube/answer/72431"
+    },
+    {
+      "platform": "YouTube",
+      "asset": "Shorts",
+      "master": "2160 × 3840 cover; 1080 × 1920 video-frame artwork",
+      "notes": "The current thumbnail recommendation is 9:16 at 2160 × 3840. Custom Shorts thumbnail availability depends on the upload surface. For a frame-selection workflow, insert the artwork into the video first. Device controls can cover the right and lower edges.",
+      "source": "https://support.google.com/youtube/answer/72431?co=GENIE.Platform%3DAndroid"
+    },
+    {
+      "platform": "Instagram",
+      "asset": "Profile and highlights",
+      "master": "800 × 800 profile PNG; 1080 × 1920 highlight PNG",
+      "notes": "Working masters for circle crops. Keep the symbol centred. Highlights may appear differently across profile versions. The cited guidance describes highlight circles. An official universal organic profile or highlight file-size maximum was not identified. Studio uses an 8 MB house ceiling.",
+      "source": "https://business-auth.facebook.com/business/learn/lessons/instagram-stories"
+    },
+    {
+      "platform": "Instagram",
+      "asset": "Feed and carousel",
+      "master": "1080 × 1350 JPEG",
+      "notes": "4:5 working master. Native photo guidance covers widths up to 1080 and ratios from 1.91:1 to 3:4. Keep one ratio throughout a carousel. A 3:4 profile-grid crop is simulated; the thumbnail position can vary.",
+      "source": "https://help.instagram.com/1631821640426723/"
+    },
+    {
+      "platform": "Instagram",
+      "asset": "Scheduled feed image",
+      "master": "1080 × 1350 JPEG",
+      "notes": "Use JPEG for scheduling workflows. The documented Meta API integration ceiling used here is 8 MB; it should not be read as a universal native-app limit.",
+      "source": "https://www.sprinklr.com/help/articles/other-publishing-capabilities/upload-images-larger-than-8mb-to-instagram/67a09d743caa102e75fe9a56"
+    },
+    {
+      "platform": "Instagram",
+      "asset": "Reels and Stories",
+      "master": "1080 × 1920 stills; 420 × 654 separate Reel cover",
+      "notes": "Compose at 9:16. The Reel cover recommendation is 420 × 654; the separate builder preset uses that ratio directly. Story frames and Reel frames are static sources for their respective publishing surfaces.",
+      "source": "https://help.instagram.com/1038071743007909/"
+    },
+    {
+      "platform": "Instagram",
+      "asset": "Vertical interface guide",
+      "master": "8% left, 15% right, 16% top, 35% bottom",
+      "notes": "Conservative house guide informed by Meta’s 9:16 Reels advertising guidance. Organic UI, captions and CTA positions vary; the ads size and file limits do not define organic Story upload limits.",
+      "source": "https://business-auth.facebook.com/business/ads-guide/update/image/instagram-reels/outcome-engagement/instagram"
+    },
+    {
+      "platform": "TikTok",
+      "asset": "Profile and video cover",
+      "master": "800 × 800 PNG; 1080 × 1920 cover frame",
+      "notes": "TikTok supports cropping a profile photo and specifies a 20 × 20 minimum. The 800 square master and 8 MB ceiling are studio choices. Standard profile identity uses the avatar and grid.",
+      "source": "https://support.tiktok.com/en/getting-started/setting-up-your-profile/adding-a-profile-photo-or-video"
+    },
+    {
+      "platform": "TikTok",
+      "asset": "Cover selection",
+      "master": "1080 × 1920 frame",
+      "notes": "Use the frame in the video and select a cover before posting. The PNG/JPEG is an editing asset. No separate channel header is assumed.",
+      "source": "https://support.tiktok.com/en/using-tiktok/creating-videos/editing-posting-and-deleting"
+    },
+    {
+      "platform": "TikTok",
+      "asset": "Vertical interface guide",
+      "master": "8.5% left, 21.5% right, 16% top, 34% bottom",
+      "notes": "The right-side action rail and bottom caption affect visibility. The guide models a central reading zone. Verify the actual cut with the posted caption length.",
+      "source": "https://ads.tiktok.com/business/library/Creative_Codes_One_Pager_CA.pdf"
+    },
+    {
+      "platform": "Facebook",
+      "asset": "Page identity",
+      "master": "800 × 800 profile PNG; 851 × 315 cover",
+      "notes": "Meta recommends a profile at least 320 × 320 and a cover at least 400 × 150. Its preferred fast-loading cover is 851 × 315 sRGB JPEG under 100 KB. The 100 KB figure is a performance target. Graphic variants also ship as PNG.",
+      "source": "https://en-gb.facebook.com/business/learn/lessons/facebook-creator-page"
+    },
+    {
+      "platform": "Facebook",
+      "asset": "Device crops",
+      "master": "16:9 desktop and 2.4:1 mobile comparison",
+      "notes": "Simulate a left-aligned cover crop and keep identity details in the overlapping area. Page layout, repositioning and avatar overlap affect the final view.",
+      "source": "https://www.facebook.com/help/125379114252045"
+    },
+    {
+      "platform": "LinkedIn",
+      "asset": "Company Page",
+      "master": "400 × 400 logo; 1512 × 256 cover",
+      "notes": "Use PNG or JPEG, maximum 3 MB. Minimum logo 268 × 268. Keep details central and away from the lower-right corner. LinkedIn permits horizontal or vertical trimming; the mobile inset is a house stress test. Personal-profile dimensions differ.",
+      "source": "https://www.linkedin.com/help/linkedin/answer/a563309/"
+    }
+  ],
+  "approval": "Mobile vertical insets and single-panel thumbnail treatment are proposals. No changes to approved source assets.",
+  "profileMarkPlacement": {
+    "status": "approved",
+    "reference": "from geometric centre, relative to crop diameter",
+    "circle": {
+      "x": 0.05,
+      "y": 0
+    },
+    "square": {
+      "x": 0,
+      "y": 0
+    }
+  }
+}

@@ -1,0 +1,12 @@
+{
+  "status": "approved",
+  "reference": "from geometric centre, relative to crop diameter",
+  "circle": {
+    "x": 0.05,
+    "y": 0
+  },
+  "square": {
+    "x": 0,
+    "y": 0
+  }
+}

@@ -1,0 +1,5 @@
+Juliet Bravo • Selected font pairing
+
+Juliet Display Medium is the display name for the edited OPTIMA-Juliet-medium.glyphs design. Its upstream copyright is recorded in the font. Bravo Display Bold is the approved v0.3 font, supplied with its own licence.
+
+Juliet-Bravo-Wordmark.svg sets the two names from these font outlines on a shared baseline, with matching nominal cap heights and proportional scaling. Juliet-Bravo-Horizontal.svg pairs that lettering with the B mark with the Juliet Bold J cut out. Juliet-Bravo-Mark.svg contains the standalone mark. All three SVGs open without installing fonts.

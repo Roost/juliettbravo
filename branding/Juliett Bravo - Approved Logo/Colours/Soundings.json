@@ -1,0 +1,21 @@
+{
+  "colourSystem": "Soundings with Currant Pink",
+  "palette": {
+    "Petrol": "#14575A",
+    "Pale brass": "#E2D4A7",
+    "Sea glass": "#96C9BA",
+    "Chalk": "#F8F4EA",
+    "Carbon": "#192C2D",
+    "Slate": "#465D5C",
+    "Currant Pink": "#FF4291"
+  },
+  "paletteProportionPercent": {
+    "Petrol": 30,
+    "Pale brass": 12,
+    "Sea glass": 8,
+    "Chalk": 33,
+    "Carbon": 10,
+    "Slate": 3,
+    "Currant Pink": 4
+  }
+}

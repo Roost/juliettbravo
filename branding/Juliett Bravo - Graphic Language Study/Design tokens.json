@@ -1,0 +1,344 @@
+{
+  "status": "Proposal for creative review",
+  "approved": {
+    "spelling": "Juliett Bravo",
+    "colourSystem": "Soundings with Currant Pink",
+    "palette": {
+      "Petrol": "#14575A",
+      "Pale brass": "#E2D4A7",
+      "Sea glass": "#96C9BA",
+      "Chalk": "#F8F4EA",
+      "Carbon": "#192C2D",
+      "Slate": "#465D5C",
+      "Currant Pink": "#FF4291"
+    },
+    "paletteProportionPercent": {
+      "Petrol": 30,
+      "Pale brass": 12,
+      "Sea glass": 8,
+      "Chalk": 33,
+      "Carbon": 10,
+      "Slate": 3,
+      "Currant Pink": 4
+    },
+    "fontStylesheet": "../Juliett Bravo - Approved Logo/Fonts/brand.css",
+    "vectors": "../Juliett Bravo - Approved Logo/Vectors/"
+  },
+  "proposed": {
+    "typography": [
+      {
+        "role": "Hero title",
+        "family": "Juliett",
+        "weight": 500,
+        "sizePx": 72,
+        "lineHeight": 1.02,
+        "trackingEm": -0.035,
+        "case": "Sentence",
+        "sample": "The long way round",
+        "relativeToBody": 4.0
+      },
+      {
+        "role": "Documentary title",
+        "family": "Bravo",
+        "weight": 700,
+        "sizePx": 64,
+        "lineHeight": 0.98,
+        "trackingEm": -0.015,
+        "case": "Upper",
+        "sample": "THE REFIT STORY",
+        "relativeToBody": 3.556
+      },
+      {
+        "role": "Editorial heading",
+        "family": "Juliett",
+        "weight": 500,
+        "sizePx": 48,
+        "lineHeight": 1.08,
+        "trackingEm": -0.025,
+        "case": "Sentence",
+        "sample": "The first watch",
+        "relativeToBody": 2.667
+      },
+      {
+        "role": "Chapter heading",
+        "family": "Bravo",
+        "weight": 700,
+        "sizePx": 36,
+        "lineHeight": 1.06,
+        "trackingEm": 0.005,
+        "case": "Upper",
+        "sample": "FIRST LIGHT",
+        "relativeToBody": 2.0
+      },
+      {
+        "role": "Standard heading",
+        "family": "Inter",
+        "weight": 600,
+        "sizePx": 32,
+        "lineHeight": 1.2,
+        "trackingEm": -0.02,
+        "case": "Sentence",
+        "sample": "Passage notes",
+        "relativeToBody": 1.778
+      },
+      {
+        "role": "Subheading",
+        "family": "Inter",
+        "weight": 600,
+        "sizePx": 22,
+        "lineHeight": 1.3,
+        "trackingEm": -0.01,
+        "case": "Sentence",
+        "sample": "Before departure",
+        "relativeToBody": 1.222
+      },
+      {
+        "role": "Long-form body",
+        "family": "Inter",
+        "weight": 400,
+        "sizePx": 18,
+        "lineHeight": 1.6,
+        "trackingEm": 0,
+        "case": "Sentence",
+        "sample": "By sunrise the wind had eased.",
+        "relativeToBody": 1.0
+      },
+      {
+        "role": "Pull quote",
+        "family": "Juliett",
+        "weight": 500,
+        "sizePx": 34,
+        "lineHeight": 1.22,
+        "trackingEm": -0.015,
+        "case": "Sentence",
+        "sample": "“We took the long way.”",
+        "relativeToBody": 1.889
+      },
+      {
+        "role": "Caption",
+        "family": "Inter",
+        "weight": 400,
+        "sizePx": 14,
+        "lineHeight": 1.45,
+        "trackingEm": 0,
+        "case": "Sentence",
+        "sample": "Morning watch, day three.",
+        "relativeToBody": 0.778
+      },
+      {
+        "role": "Subtitles",
+        "family": "Inter",
+        "weight": 600,
+        "sizePx": 24,
+        "lineHeight": 1.35,
+        "trackingEm": 0,
+        "case": "Sentence",
+        "sample": "It looked closer on the chart.",
+        "relativeToBody": 1.333
+      },
+      {
+        "role": "Technical label",
+        "family": "Inter",
+        "weight": 500,
+        "sizePx": 14,
+        "lineHeight": 1.3,
+        "trackingEm": 0.035,
+        "case": "Upper",
+        "sample": "WATER TEMPERATURE",
+        "relativeToBody": 0.778
+      },
+      {
+        "role": "Statistic / measurement",
+        "family": "Inter",
+        "weight": 600,
+        "sizePx": 32,
+        "lineHeight": 1.1,
+        "trackingEm": 0,
+        "case": "As written",
+        "sample": "17.4 °C",
+        "relativeToBody": 1.778
+      },
+      {
+        "role": "Location name",
+        "family": "Inter",
+        "weight": 600,
+        "sizePx": 22,
+        "lineHeight": 1.18,
+        "trackingEm": -0.01,
+        "case": "Title",
+        "sample": "Horta, Faial",
+        "relativeToBody": 1.222
+      },
+      {
+        "role": "Coordinates",
+        "family": "Inter",
+        "weight": 500,
+        "sizePx": 15,
+        "lineHeight": 1.35,
+        "trackingEm": 0.015,
+        "case": "As written",
+        "sample": "38°32′ N · 28°38′ W",
+        "relativeToBody": 0.833
+      },
+      {
+        "role": "Website navigation",
+        "family": "Inter",
+        "weight": 500,
+        "sizePx": 16,
+        "lineHeight": 1.3,
+        "trackingEm": 0,
+        "case": "Sentence",
+        "sample": "Field notes",
+        "relativeToBody": 0.889
+      },
+      {
+        "role": "Button",
+        "family": "Inter",
+        "weight": 600,
+        "sizePx": 16,
+        "lineHeight": 1.25,
+        "trackingEm": 0,
+        "case": "Sentence",
+        "sample": "Read the story",
+        "relativeToBody": 0.889
+      }
+    ],
+    "scaling": {
+      "referenceBodyPx": 18,
+      "mobileHeroScale": 0.7,
+      "mobileMinimumBodyPx": 16,
+      "videoReferenceWidthPx": 1280,
+      "videoScale": "Scale video type with frame width; subtitles at least 24 px at 1280.",
+      "readingMeasureCh": [
+        55,
+        70
+      ]
+    },
+    "directions": {
+      "open-fold": {
+        "name": "Open Fold",
+        "gridColumns": 12,
+        "marginPercent": 6,
+        "spacingUnitPx": 8,
+        "ruleWidthPx": 1.5,
+        "geometry": "One corner turns through a quarter circle, radius 28% of the short side. Other corners stay square.",
+        "rules": {
+          "Grid": "12 columns; align copy on column 1 and the return on column 8.",
+          "Margin and rhythm": "6% outer margin; 8 px spacing unit.",
+          "Corner geometry": "One corner turns through a quarter circle, radius 28% of the short side. Other corners stay square.",
+          "Rules and containers": "1.5 px rules. Use a solid Petrol or Chalk panel for text.",
+          "Photography": "Portraits face into the open side. Keep a full column clear between the face and the return.",
+          "Range": "One quiet field for editorial; enlarge the return beyond the trim for film or fabric."
+        },
+        "device": "Artwork/open-fold/device.svg",
+        "divider": "Artwork/open-fold/divider.svg",
+        "patternTileUnits": 96,
+        "patterns": [
+          "Artwork/open-fold/repeat-quiet.svg",
+          "Artwork/open-fold/repeat-expressive.svg"
+        ],
+        "icons": {
+          "Location": "Artwork/open-fold/location.svg",
+          "Navigation": "Artwork/open-fold/navigation.svg",
+          "Engine": "Artwork/open-fold/engine.svg",
+          "Fuel": "Artwork/open-fold/fuel.svg",
+          "Weather": "Artwork/open-fold/weather.svg",
+          "Diving": "Artwork/open-fold/diving.svg"
+        }
+      },
+      "margin-notes": {
+        "name": "Margin Notes",
+        "gridColumns": 8,
+        "marginPercent": 7,
+        "spacingUnitPx": 6,
+        "ruleWidthPx": 1,
+        "geometry": "Square edges. Place a solid circle only at the point being annotated.",
+        "rules": {
+          "Grid": "8 columns; use 2 for the margin and 6 for the main account.",
+          "Margin and rhythm": "7% outer margin; 6 px spacing unit.",
+          "Corner geometry": "Square edges. Place a solid circle only at the point being annotated.",
+          "Rules and containers": "1 px rules; 2 px for the bracket. Reserve a blank line around every annotation.",
+          "Photography": "Keep the photograph rectangular. Put notes in the adjacent margin and never across a face.",
+          "Range": "One bracket for a quiet page; stagger annotations along a single spine for a richer layout."
+        },
+        "device": "Artwork/margin-notes/device.svg",
+        "divider": "Artwork/margin-notes/divider.svg",
+        "patternTileUnits": 96,
+        "patterns": [
+          "Artwork/margin-notes/repeat-quiet.svg",
+          "Artwork/margin-notes/repeat-expressive.svg"
+        ],
+        "icons": {
+          "Location": "Artwork/margin-notes/location.svg",
+          "Navigation": "Artwork/margin-notes/navigation.svg",
+          "Engine": "Artwork/margin-notes/engine.svg",
+          "Fuel": "Artwork/margin-notes/fuel.svg",
+          "Weather": "Artwork/margin-notes/weather.svg",
+          "Diving": "Artwork/margin-notes/diving.svg"
+        }
+      },
+      "crosscut": {
+        "name": "Crosscut",
+        "gridColumns": 6,
+        "marginPercent": 6,
+        "spacingUnitPx": 8,
+        "ruleWidthPx": 3,
+        "geometry": "Square corners. Cut at 18° from vertical; never skew lettering.",
+        "rules": {
+          "Grid": "6 columns; anchor text at the lower left, with a cut crossing the right third.",
+          "Margin and rhythm": "6% outer margin; 8 px spacing unit.",
+          "Corner geometry": "Square corners. Cut at 18° from vertical; never skew lettering.",
+          "Rules and containers": "3 px dividers. Use an opaque Carbon or Petrol plate below text.",
+          "Photography": "Crop for action to the right of the seam. Preserve faces and hands by moving the image beneath it.",
+          "Range": "A single clipped corner for reading layouts; a full-height splice for covers."
+        },
+        "device": "Artwork/crosscut/device.svg",
+        "divider": "Artwork/crosscut/divider.svg",
+        "patternTileUnits": 96,
+        "patterns": [
+          "Artwork/crosscut/repeat-quiet.svg",
+          "Artwork/crosscut/repeat-expressive.svg"
+        ],
+        "icons": {
+          "Location": "Artwork/crosscut/location.svg",
+          "Navigation": "Artwork/crosscut/navigation.svg",
+          "Engine": "Artwork/crosscut/engine.svg",
+          "Fuel": "Artwork/crosscut/fuel.svg",
+          "Weather": "Artwork/crosscut/weather.svg",
+          "Diving": "Artwork/crosscut/diving.svg"
+        }
+      },
+      "selvedge": {
+        "name": "Selvedge",
+        "gridColumns": 4,
+        "marginPercent": 6,
+        "spacingUnitPx": 10,
+        "ruleWidthPx": 2,
+        "geometry": "Square ends; keep crossings at 90°. Width ratio of broad to narrow bands is 2:1.",
+        "rules": {
+          "Grid": "4 equal bays; align imagery and text to opposite edges of a bay.",
+          "Margin and rhythm": "6% outer margin; 10 px spacing unit.",
+          "Corner geometry": "Square ends; keep crossings at 90°. Width ratio of broad to narrow bands is 2:1.",
+          "Rules and containers": "2 px edges where required. Alternate the overpass every other crossing.",
+          "Photography": "Crop photographs to a rectangular bay; keep a quiet neighbouring bay for words.",
+          "Range": "One junction for a page; repeat at two scales on cloth or wrapping."
+        },
+        "device": "Artwork/selvedge/device.svg",
+        "divider": "Artwork/selvedge/divider.svg",
+        "patternTileUnits": 96,
+        "patterns": [
+          "Artwork/selvedge/repeat-quiet.svg",
+          "Artwork/selvedge/repeat-expressive.svg"
+        ],
+        "icons": {
+          "Location": "Artwork/selvedge/location.svg",
+          "Navigation": "Artwork/selvedge/navigation.svg",
+          "Engine": "Artwork/selvedge/engine.svg",
+          "Fuel": "Artwork/selvedge/fuel.svg",
+          "Weather": "Artwork/selvedge/weather.svg",
+          "Diving": "Artwork/selvedge/diving.svg"
+        }
+      }
+    }
+  }
+}

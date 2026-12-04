@@ -1,0 +1,111 @@
+Category,Icon,Intended meaning,Primary use,Development,Status
+Navigation and passage making,Compass and heading,Direction of travel,Course overlay,Conventional or editorial,Drawn for review
+Navigation and passage making,Location pin,Named place,Destination maps,Conventional or editorial,Drawn for review
+Navigation and passage making,Anchor,Anchoring or anchorage,Harbour guide,Conventional or editorial,Drawn for review
+Navigation and passage making,Passage route,Track between two points,Journey map,Conventional or editorial,Drawn for review
+Navigation and passage making,Waypoint,Intermediate navigation point,Passage log,Conventional or editorial,Planned
+Navigation and passage making,Bearing,Direction to a target,Map legend,Conventional or editorial,Planned
+Navigation and passage making,Distance to go,Remaining passage length,Arrival overlay,Conventional or editorial,Planned
+Navigation and passage making,Landfall,Arrival at a coast,Chapter card,Conventional or editorial,Planned
+Navigation and passage making,Depth below keel,Clearance under the keel,Depth readout,Bespoke marine,Planned
+Navigation and passage making,Harbour entrance,Approach to a port,Port notes,Conventional or editorial,Planned
+Navigation and passage making,Track history,Previous positions,Voyage replay,Conventional or editorial,Planned
+Yacht systems and engineering,Marine engine,Propulsion engine,Engine-room plan,Bespoke marine,Drawn for review
+Yacht systems and engineering,Fuel tank,Stored propulsion fuel,Tank inventory,Bespoke marine,Drawn for review
+Yacht systems and engineering,Propeller,Propulsion screw,Drive schematic,Bespoke marine,Drawn for review
+Yacht systems and engineering,Maintenance tools,Maintenance activity,Service journal,Conventional or editorial,Drawn for review
+Yacht systems and engineering,Gearbox,Marine reduction gear,Drive diagram,Bespoke marine,Planned
+Yacht systems and engineering,Shaft seal,Seal where shaft exits hull,Service label,Bespoke marine,Planned
+Yacht systems and engineering,Bow thruster,Lateral bow propulsion,Manoeuvring graphic,Bespoke marine,Planned
+Yacht systems and engineering,Sea strainer,Intake debris filter,Cooling diagram,Bespoke marine,Planned
+Yacht systems and engineering,Heat exchanger,Transfer of engine heat,Refit explainer,Bespoke marine,Planned
+Yacht systems and engineering,Rudder stock,Steering shaft,Steering inspection,Bespoke marine,Planned
+Yacht systems and engineering,Exhaust outlet,Engine exhaust discharge,Machinery layout,Bespoke marine,Planned
+Electrical and energy systems,Battery,Electrical energy store,Power overlay,Conventional or editorial,Drawn for review
+Electrical and energy systems,Shore power,Shore-side mains supply,Connection panel,Bespoke marine,Planned
+Electrical and energy systems,Inverter,DC to AC conversion,Power diagram,Conventional or editorial,Planned
+Electrical and energy systems,Generator,Onboard electricity generation,Plant status,Bespoke marine,Planned
+Electrical and energy systems,Solar array,Solar energy input,Daily yield,Conventional or editorial,Planned
+Electrical and energy systems,Alternator,Engine-driven charging,Charge diagram,Conventional or editorial,Planned
+Electrical and energy systems,Battery isolator,Battery disconnection,Switch label,Bespoke marine,Planned
+Electrical and energy systems,Bilge alarm,High water alarm circuit,Monitoring panel,Bespoke marine,Planned
+Electrical and energy systems,Circuit breaker,Overcurrent protection,Distribution board,Conventional or editorial,Planned
+Electrical and energy systems,Load,Current electrical demand,Energy dashboard,Conventional or editorial,Planned
+Electrical and energy systems,State of charge,Remaining battery capacity,Status graphic,Conventional or editorial,Planned
+Plumbing and water systems,Watermaker,Seawater desalination unit,Freshwater diagram,Bespoke marine,Drawn for review
+Plumbing and water systems,Freshwater tank,Potable water storage,Tank monitor,Bespoke marine,Planned
+Plumbing and water systems,Greywater tank,Waste wash water,Plumbing plan,Bespoke marine,Planned
+Plumbing and water systems,Blackwater tank,Sewage holding tank,Plumbing plan,Bespoke marine,Planned
+Plumbing and water systems,Seacock,Hull inlet shutoff,Onboard equipment label,Bespoke marine,Planned
+Plumbing and water systems,Bilge pump,Bilge water discharge,Bilge diagram,Bespoke marine,Planned
+Plumbing and water systems,Pressure pump,Pressurised supply,Water distribution,Conventional or editorial,Planned
+Plumbing and water systems,Membrane vessel,Desalination membrane housing,Watermaker cutaway,Bespoke marine,Planned
+Plumbing and water systems,Brine discharge,Concentrate outlet,Watermaker flow,Bespoke marine,Planned
+Plumbing and water systems,Hot water cylinder,Hot water storage,Domestic services,Conventional or editorial,Planned
+Plumbing and water systems,Deck wash,External rinse supply,Deck fitting label,Bespoke marine,Planned
+Weather and environment,Wind,Air movement,Weather strip,Conventional or editorial,Drawn for review
+Weather and environment,Waves and swell,Sea state,Conditions card,Conventional or editorial,Drawn for review
+Weather and environment,Sunshine,Clear sky,Forecast,Conventional or editorial,Drawn for review
+Weather and environment,Temperature,Air or water temperature,Sensor overlay,Conventional or editorial,Drawn for review
+Weather and environment,Rain,Precipitation,Day forecast,Conventional or editorial,Planned
+Weather and environment,Cloud cover,Cloud amount,Weather timeline,Conventional or editorial,Planned
+Weather and environment,Fog,Reduced visibility,Passage note,Conventional or editorial,Planned
+Weather and environment,Pressure,Barometric pressure,Trend graph,Conventional or editorial,Planned
+Weather and environment,Tide,Tidal height,Harbour notes,Conventional or editorial,Planned
+Weather and environment,Current,Water flow direction,Passage map,Conventional or editorial,Planned
+Weather and environment,Sunset,End of daylight,Watch planner,Conventional or editorial,Planned
+Diving and watersports,Scuba diving,Dive activity,Dive-site map,Conventional or editorial,Drawn for review
+Diving and watersports,Snorkelling,Surface snorkel activity,Shore guide,Conventional or editorial,Planned
+Diving and watersports,Fins,Swim fins,Kit checklist,Conventional or editorial,Planned
+Diving and watersports,Dive cylinder,Breathing gas cylinder,Dive kit,Conventional or editorial,Planned
+Diving and watersports,Dive flag,Divers in the water,Site briefing,Conventional or editorial,Planned
+Diving and watersports,Dive depth,Depth of dive,Dive log,Conventional or editorial,Planned
+Diving and watersports,Bottom time,Time at dive depth,Dive log,Conventional or editorial,Planned
+Diving and watersports,Reef,Reef habitat,Dive map,Conventional or editorial,Planned
+Diving and watersports,Paddleboard,Stand-up paddling,Activity guide,Conventional or editorial,Planned
+Diving and watersports,Kayak,Kayak excursion,Activity map,Conventional or editorial,Planned
+Diving and watersports,Swim access,Entry to the water,Destination guide,Conventional or editorial,Planned
+Adventure and exploration,Fishing,Fishing activity,Activity menu,Conventional or editorial,Drawn for review
+Adventure and exploration,Hiking,Walking trail,Excursion guide,Conventional or editorial,Drawn for review
+Adventure and exploration,Trailhead,Start of a trail,Shore map,Conventional or editorial,Planned
+Adventure and exploration,Summit,Mountain high point,Hike profile,Conventional or editorial,Planned
+Adventure and exploration,Campsite,Overnight camping,Expedition map,Conventional or editorial,Planned
+Adventure and exploration,Viewpoint,Scenic outlook,Route notes,Conventional or editorial,Planned
+Adventure and exploration,Binoculars,Wildlife observation,Field guide,Conventional or editorial,Planned
+Adventure and exploration,Backpack,Day kit,Packing list,Conventional or editorial,Planned
+Adventure and exploration,Bicycle,Cycle excursion,Shore transport,Conventional or editorial,Planned
+Adventure and exploration,Cave,Cave destination,Excursion overview,Conventional or editorial,Planned
+Adventure and exploration,Distance walked,Trail length,Activity recap,Conventional or editorial,Planned
+Lifestyle and destinations,Coffee,Coffee stop,Shore guide,Conventional or editorial,Drawn for review
+Lifestyle and destinations,Destination or island,Island destination,Travel index,Conventional or editorial,Drawn for review
+Lifestyle and destinations,Market,Local market,Port guide,Conventional or editorial,Planned
+Lifestyle and destinations,Meal,Food stop,Journal listing,Conventional or editorial,Planned
+Lifestyle and destinations,Stay,Overnight accommodation,Destination pages,Conventional or editorial,Planned
+Lifestyle and destinations,Bakery,Bread or bakery stop,Shopping map,Conventional or editorial,Planned
+Lifestyle and destinations,Beach,Beach visit,Local guide,Conventional or editorial,Planned
+Lifestyle and destinations,Laundry,Laundry facilities,Port amenities,Conventional or editorial,Planned
+Lifestyle and destinations,Refill,Drinking water refill,Walking map,Conventional or editorial,Planned
+Lifestyle and destinations,Provisioning,Supplies run,Arrival checklist,Conventional or editorial,Planned
+Lifestyle and destinations,Public transport,Local bus or train,Shore guide,Conventional or editorial,Planned
+Storytelling and education,Photography,Image capture,Field journal,Conventional or editorial,Drawn for review
+Storytelling and education,Discovery or learning,Explanation or lesson,Article navigation,Conventional or editorial,Drawn for review
+Storytelling and education,Film,Documentary content,Film index,Conventional or editorial,Planned
+Storytelling and education,Chapter,Story section,Video navigation,Conventional or editorial,Planned
+Storytelling and education,Audio,Spoken or recorded sound,Story player,Conventional or editorial,Planned
+Storytelling and education,Interview,Conversation with a guest,Editorial index,Conventional or editorial,Planned
+Storytelling and education,Notebook,Written field notes,Journal menu,Conventional or editorial,Planned
+Storytelling and education,Transcript,Written version of dialogue,Video player,Conventional or editorial,Planned
+Storytelling and education,Diagram,Visual explanation,Technical article,Conventional or editorial,Planned
+Storytelling and education,Quote,Quoted speech,Editorial layout,Conventional or editorial,Planned
+Storytelling and education,Behind the scenes,Making-of material,Episode extras,Conventional or editorial,Planned
+Digital interfaces and e-commerce,Time,Time or duration,Episode metadata,Conventional or editorial,Drawn for review
+Digital interfaces and e-commerce,Warning,Attention required,Interface notice,Conventional or editorial,Drawn for review
+Digital interfaces and e-commerce,Directional arrow,Continue forward,Navigation control,Conventional or editorial,Drawn for review
+Digital interfaces and e-commerce,Search,Find content,Site header,Conventional or editorial,Planned
+Digital interfaces and e-commerce,Bag,Shopping bag,Shop header,Conventional or editorial,Planned
+Digital interfaces and e-commerce,Account,User profile,Shop account,Conventional or editorial,Planned
+Digital interfaces and e-commerce,Filter,Narrow a listing,Product grid,Conventional or editorial,Planned
+Digital interfaces and e-commerce,Share,Share a story,Article actions,Conventional or editorial,Planned
+Digital interfaces and e-commerce,Download,Save a file,Asset browser,Conventional or editorial,Planned
+Digital interfaces and e-commerce,Bookmark,Save for later,Reading list,Conventional or editorial,Planned
+Digital interfaces and e-commerce,Close,Dismiss a panel,Interface control,Conventional or editorial,Planned
