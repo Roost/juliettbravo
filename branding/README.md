@@ -7,3 +7,5 @@ The approved artwork and its entry page live in `Juliett Bravo - Approved Logo`.
 When adding a presentation, add its relative link to the directory on the approved Start Here page and a return link from the presentation. Keep dependencies local and check navigation from a fresh checkout.
 
 The **Motion Studio** directory entry opens the local HyperFrames asset library. See the [motion library guide](../motion/library/README.md) for startup, preset discovery, editing and delivery.
+
+In **Logo artwork**, choose an approved swatch, black, white or a custom colour for each logo. The SVG and transparent PNG downloads use that colour. The preview background is for contrast only. After updating an approved vector, PNG size or palette token, run `python3 branding/scripts/build-logo-data.py` from the repository root to refresh the offline editor.
