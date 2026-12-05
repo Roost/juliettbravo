@@ -1,0 +1,394 @@
+[
+  {
+    "id": "jb.brand.mark.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.brand.wordmark.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.brand.sting.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      },
+      {
+        "group": "craft",
+        "code": "line_unread",
+        "severity": "warning",
+        "message": "The film's last line \"Passage notes\" (2 words) is on screen 1.52 s (±0.01 s), under the 2.00 s a closing line needs: hold it about 0.5 s + 0.3 s a word and at least 2 s before the film ends; see references/motion.md."
+      }
+    ]
+  },
+  {
+    "id": "jb.brand.close.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.youtube.end-screen.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.story.title.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.chapter.title.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.location.lower-third.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "craft",
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md."
+      }
+    ]
+  },
+  {
+    "id": "jb.person.lower-third.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "craft",
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md."
+      }
+    ]
+  },
+  {
+    "id": "jb.information.callout.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "craft",
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md."
+      }
+    ]
+  },
+  {
+    "id": "jb.transition.jb.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.transition.directional.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.passage.map.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "craft",
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md."
+      }
+    ]
+  },
+  {
+    "id": "jb.comparison.before-after.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.data.counter.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "craft",
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md."
+      }
+    ]
+  },
+  {
+    "id": "jb.icon.reveal.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      }
+    ]
+  },
+  {
+    "id": "jb.annotation.arrow.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "craft",
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md."
+      }
+    ]
+  },
+  {
+    "id": "jb.technical.metric.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "craft",
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md."
+      }
+    ]
+  },
+  {
+    "id": "jb.statistics.three.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <div id=\"stage\">. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "craft",
+        "code": "first_frame_empty",
+        "severity": "warning",
+        "message": "Frame 0 shows only the background, and the first frame is the thumbnail on social players: have the title or key image already on screen at 0 s instead of entering from nothing; see references/review.md."
+      }
+    ]
+  },
+  {
+    "id": "jb.social.vertical-title.v1",
+    "ok": true,
+    "layoutSamples": 9,
+    "findings": [
+      {
+        "group": "lint",
+        "code": "nested_structure_needs_subcomposition",
+        "severity": "warning",
+        "message": "<section id=\"asset\"> is a timeline element that contains nested <svg>. The timeline shows one row per top-level element, and the root composition is built only from sub-compositions."
+      },
+      {
+        "group": "layout",
+        "code": "container_overflow",
+        "severity": "warning",
+        "message": "Element extends outside a clipping layout container."
+      },
+      {
+        "group": "layout",
+        "code": "outside_safe_zone",
+        "severity": "warning",
+        "message": "<div> \"Passage notes\" is outside the safe area: TikTok (left edge)."
+      }
+    ]
+  }
+]

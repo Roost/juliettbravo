@@ -1,0 +1,37 @@
+{
+  "name": "juliett-bravo-motion-studio",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node scripts/studio.mjs",
+    "demos": "node scripts/demos.mjs",
+    "check": "tsc --noEmit",
+    "test": "npm run library:test && node scripts/verify.mjs",
+    "library:test": "node library/tests/model.mjs && node library/tests/cli.mjs && node library/tests/index.mjs --check",
+    "library:previews": "node library/tests/build-previews.mjs",
+    "library:exports": "node library/tests/exports.mjs",
+    "library:release": "node library/tests/release.mjs"
+  },
+  "dependencies": {
+    "@remotion/bundler": "4.0.489",
+    "@remotion/player": "4.0.489",
+    "@remotion/renderer": "4.0.489",
+    "ajv": "8.17.1",
+    "fast-xml-parser": "5.5.10",
+    "gsap": "3.14.2",
+    "hyperframes": "0.9.99",
+    "react": "19.2.7",
+    "react-dom": "19.2.7",
+    "remotion": "4.0.489"
+  },
+  "devDependencies": {
+    "@types/react": "19.2.17",
+    "@types/react-dom": "19.2.3",
+    "esbuild": "0.25.12",
+    "typescript": "6.0.3"
+  },
+  "bin": {
+    "jb-motion": "./jb-motion"
+  }
+}

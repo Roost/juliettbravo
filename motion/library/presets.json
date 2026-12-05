@@ -1,0 +1,22 @@
+[
+ ["brand.mark","Standalone JB mark reveal","identity","mark","Signature","",["monogram","symbol reveal"]],
+ ["brand.wordmark","Full wordmark reveal","identity","wordmark","Signature","",["logotype","full logo"]],
+ ["brand.sting","Short brand sting","identity","sting","Passage notes","",["bumper","ident"]],
+ ["story.title","Main story title","title","story","The first watch","Passage notes",["documentary story title","film opening"]],
+ ["chapter.title","Chapter title","title","chapter","First light","Chapter 01",["section heading"]],
+ ["location.lower-third","Location lower third","label","location","Horta, Faial","Azores · Portugal",["destination label","geographical lower third","location graphic","place name"]],
+ ["person.lower-third","Person lower third","label","person","Crew member","First watch",["speaker ID","interview caption"]],
+ ["information.callout","Information callout","label","callout","Check the strainer","Cooling water circuit",["explainer note","information panel"]],
+ ["technical.metric","Technical metric overlay","metrics","single","Water temperature","Demonstration reading",["engineering data overlay","temperature readout","instrument"]],
+ ["statistics.three","Three-metric statistics overlay","metrics","triple","Passage readings","Demonstration readings",["three statistics","data dashboard overlay"]],
+ ["data.counter","Numerical counter","metrics","counter","Distance covered","Demonstration reading",["animated numerical counter","count up"]],
+ ["transition.jb","JB mark transition","transition","seam","","",["JB-inspired scene transition","brand wipe"]],
+ ["transition.directional","Directional wipe","transition","wipe","","",["minimal directional transition","edit point"]],
+ ["icon.reveal","Icon reveal","identity","icon","Passage notes","",["animated pictogram"]],
+ ["annotation.arrow","Animated arrow","annotation","arrow","Cooling water inlet","",["technical annotation arrow","pointer"]],
+ ["comparison.before-after","Before-and-after reveal","comparison","wipe","Before","After",["image comparison","refit reveal"]],
+ ["passage.map","Animated passage map","route","map","Passage sketch","Illustrative route",["GPS route","GPX","GeoJSON","voyage map"]],
+ ["brand.close","Closing logo animation","identity","close","Until the next passage","",["outro","closing signature"]],
+ ["youtube.end-screen","YouTube end screen","endcard","youtube","Continue the journey","Next story",["video end slate","end screen"]],
+ ["social.vertical-title","Vertical social media title","title","social","The first watch","Passage notes",["Reel title","Shorts title","vertical intro"]]
+]

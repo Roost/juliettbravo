@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Motion Asset Library · Juliett Bravo</title>
+    <link rel="stylesheet" href="/fonts/brand.css" />
+    <link rel="stylesheet" href="/library/ui/studio.css" />
+  </head>
+  <body>
+    <div id="launcher">
+      <h1>Juliett Bravo Motion Studio</h1>
+      <p>
+        From the repository’s <code>motion</code> directory, run
+        <code>npm ci</code> on first use and <code>npm start</code> to launch
+        the local renderer.
+      </p>
+      <a href="http://127.0.0.1:4317/">Open Motion Studio</a> ·
+      <a href="../../../branding/index.html">Brand library</a>
+    </div>
+    <div id="studio" hidden>
+      <header>
+        <img
+          src="/vectors/Juliett-Bravo-Wordmark-White.svg"
+          alt="Juliett Bravo"
+        />
+        <nav>
+          <a href="/branding/index.html">Brand library</a
+          ><a href="/studies">Remotion studies</a>
+        </nav>
+      </header>
+      <main>
+        <div class="mast">
+          <div>
+            <small>Juliett Bravo · Motion Studio</small>
+            <h1>Motion asset library</h1>
+          </div>
+          <button id="history">Previous renders</button>
+        </div>
+        <div class="workspace">
+          <aside>
+            <h2>Register</h2>
+            <label
+              >Find an asset<input
+                id="query"
+                type="search"
+                placeholder="Try destination label" /></label
+            ><label>Category<select id="category"></select></label
+            ><label
+              >Status<select id="status">
+                <option value="">All statuses</option>
+                <option>preview</option>
+                <option>planned</option>
+              </select></label
+            >
+            <p id="count"></p>
+            <div id="items"></div>
+          </aside>
+          <section>
+            <small id="categoryName"></small>
+            <h2 id="name"></h2>
+            <p id="notes"></p>
+            <section id="controls">
+              <div id="viewer">
+                <video
+                  id="plate"
+                  src="/coast.webm"
+                  muted
+                  playsinline
+                  preload="auto"
+                ></video
+                ><iframe
+                  id="frame"
+                  title="Editable composition preview"
+                ></iframe>
+                <div id="guide" hidden></div>
+              </div>
+              <div class="transport">
+                <button id="play">Play</button
+                ><input
+                  id="scrub"
+                  aria-label="Timeline"
+                  type="range"
+                  min="0"
+                  step=".001"
+                /><output id="time"></output>
+              </div>
+              <div class="toggles">
+                <label
+                  ><input id="footage" type="checkbox" />Coastal footage</label
+                ><label><input id="safe" type="checkbox" />Title safe</label>
+              </div>
+              <h3>Configuration</h3>
+              <form id="params"></form>
+              <h3>Local output</h3>
+              <div id="delivery"></div>
+              <div class="actions">
+                <button id="render">Render locally</button
+                ><button id="save">Save parameters</button
+                ><button id="copy">Copy CLI command</button>
+              </div>
+              <p id="message" role="status"></p>
+              <div id="result"></div>
+              <h3>Direction previews</h3>
+              <div id="variants"></div>
+              <details>
+                <summary>Asset manifest</summary>
+                <pre id="manifest"></pre>
+              </details>
+            </section>
+          </section>
+        </div>
+        <dialog id="past">
+          <button id="close">Close</button>
+          <h2>Local renders</h2>
+          <div id="receipts"></div>
+        </dialog>
+      </main>
+    </div>
+    <script type="module" src="/library/ui/app.js"></script>
+  </body>
+</html>

@@ -1,0 +1,179 @@
+#!/usr/bin/env node
+import fs from "node:fs/promises";
+import path from "node:path";
+import { parseArgs } from "node:util";
+import {
+  get,
+  search,
+  configure,
+  prepare,
+  render,
+  history,
+  check,
+} from "./library/api.mjs";
+import { groups } from "./library/catalog.mjs";
+import { importMedia } from "./library/media.mjs";
+const usage = {
+  batch:
+    "batch FILE — render an array of {id, params, size, fps, format} jobs in order",
+  check:
+    "check ID [--params FILE] [--size SIZE] — run HyperFrames browser checks",
+  components: "components — list underlying component families",
+  import:
+    "import FILE — store a local image or GPS track and return its media ID",
+  inspect: "inspect ID — return the complete asset manifest",
+  list: "list [--category TEXT] [--status STATUS] — list registered assets",
+  manifest: "manifest CACHE_KEY — export the receipt for a previous render",
+  params: "params ID — return JSON Schema and defaults",
+  preview:
+    "preview ID [--params FILE] [--size SIZE] — generate an editable project and playable preview",
+  render:
+    "render ID [--params FILE] [--format FORMAT] [--fps FPS] [--size SIZE] — render locally",
+  renders: "renders — retrieve completed render receipts",
+  search:
+    "search TEXT [--category TEXT] — rank assets by purpose, synonyms or ID",
+  validate:
+    "validate ID [--params FILE] — validate parameters and resolve defaults",
+};
+const example =
+  "jb-motion render jb.location.lower-third.v1 --params library/examples/location.json --format mov --fps 25";
+function mainHelp() {
+  return (
+    "Juliett Bravo Motion Asset Library\n\n" +
+    Object.values(usage).join("\n") +
+    "\n\nExample\n" +
+    example
+  );
+}
+const print = (value) => console.log(JSON.stringify(value, null, 2));
+try {
+  const {
+    positionals: [cmd, ...args],
+    values: v,
+  } = parseArgs({
+    allowPositionals: true,
+    options: {
+      category: { type: "string" },
+      format: { type: "string" },
+      fps: { type: "string" },
+      help: { type: "boolean", short: "h" },
+      params: { type: "string" },
+      size: { type: "string" },
+      status: { type: "string" },
+    },
+  });
+  if (!cmd || cmd === "help" || v.help) {
+    console.log(
+      usage[cmd]
+        ? "jb-motion " +
+            usage[cmd] +
+            "\n\nExample\n" +
+            ({
+              render: example,
+              batch: "jb-motion batch library/examples/episode.json",
+              search: 'jb-motion search "destination label"',
+            }[cmd] ||
+              "jb-motion " +
+                cmd +
+                (usage[cmd].includes("ID")
+                  ? " jb.location.lower-third.v1"
+                  : ""))
+        : mainHelp()
+    );
+  } else {
+    if (!Object.hasOwn(usage, cmd))
+      throw Error("Unknown command " + cmd + ". Run jb-motion --help");
+    if (!args.length && !["list", "renders", "components"].includes(cmd))
+      throw Error(
+        "Missing argument. Example: jb-motion " + usage[cmd].split(" — ")[0]
+      );
+    const id = args[0],
+      params = v.params ? JSON.parse(await fs.readFile(v.params, "utf8")) : {},
+      opts = {
+        size: v.size,
+        format: v.format,
+        fps: v.fps ? Number(v.fps) : undefined,
+      };
+    const summary = (m) => ({
+      id: m.id,
+      name: m.name,
+      category: m.category,
+      status: m.status,
+      component: m.component,
+    });
+    switch (cmd) {
+      case "list":
+        print(
+          search("", v.category)
+            .filter((m) => !v.status || m.status === v.status)
+            .map(summary)
+        );
+        break;
+      case "search":
+        print(search(args.join(" "), v.category).map(summary));
+        break;
+      case "components":
+        print(groups);
+        break;
+      case "inspect":
+        print(get(id));
+        break;
+      case "params":
+        print({ schema: get(id).schema, defaults: get(id).defaults });
+        break;
+      case "validate":
+        print(configure(id, params));
+        break;
+      case "preview": {
+        const previewOptions = {...opts, size: opts.size ?? (get(id).recommendedSize === "vertical" ? "vertical" : "review")};
+        const p = await prepare(id, params, previewOptions);
+        const clip = await render(id, params, {...previewOptions, format:p.params.background === "clear" ? "webm" : "mp4"});
+        print({
+          ...p,
+          playable: clip.path,
+          previewCommand:
+            "HYPERFRAMES_NO_TELEMETRY=1 HYPERFRAMES_NO_UPDATE_CHECK=1 ./node_modules/.bin/hyperframes preview " +
+            JSON.stringify(p.project),
+        });
+        break;
+      }
+      case "render":
+        print(await render(id, params, opts));
+        break;
+      case "check":
+        console.log(await check(id, params, opts));
+        break;
+      case "import":
+        print({ media: importMedia(await fs.readFile(id), path.extname(id)) });
+        break;
+      case "batch": {
+        const jobs = JSON.parse(await fs.readFile(id, "utf8"));
+        if (!Array.isArray(jobs) || !jobs.length)
+          throw Error("Expected a non-empty array of render jobs");
+        const results = [];
+        for (const j of jobs)
+          results.push(
+            await render(j.id, j.params ?? {}, {
+              size: j.size,
+              fps: j.fps,
+              format: j.format,
+            })
+          );
+        print(results);
+        break;
+      }
+      case "renders":
+        print(await history());
+        break;
+      case "manifest": {
+        const m = (await history()).find((r) => r.cacheKey === id);
+        if (!m) throw Error("No render with this cache key");
+        print(m);
+        break;
+      }
+    }
+  }
+} catch (e) {
+  console.error(JSON.stringify({ error: e.message }));
+  process.exitCode = 1;
+}

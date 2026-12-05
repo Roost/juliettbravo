@@ -1,0 +1,1618 @@
+{
+  "version": "0.1.0",
+  "statuses": [
+    "planned",
+    "in development",
+    "preview",
+    "approved",
+    "deprecated",
+    "production-ready"
+  ],
+  "components": {
+    "identity": "Brand signature",
+    "title": "Editorial typography",
+    "label": "Information container",
+    "metrics": "Metric display",
+    "transition": "Transition engine",
+    "annotation": "Technical pointer",
+    "comparison": "Media comparison",
+    "route": "Passage diagram",
+    "endcard": "End screen layout"
+  },
+  "assets": [
+    {
+      "id": "jb.brand.mark.v1",
+      "name": "Standalone JB mark reveal",
+      "category": "Brand identity",
+      "status": "preview",
+      "component": "identity",
+      "aliases": [
+        "monogram",
+        "symbol reveal"
+      ],
+      "preview": "library/previews/brand.mark.mp4",
+      "inspect": "jb-motion inspect jb.brand.mark.v1"
+    },
+    {
+      "id": "jb.brand.wordmark.v1",
+      "name": "Full wordmark reveal",
+      "category": "Brand identity",
+      "status": "preview",
+      "component": "identity",
+      "aliases": [
+        "logotype",
+        "full logo"
+      ],
+      "preview": "library/previews/brand.wordmark.mp4",
+      "inspect": "jb-motion inspect jb.brand.wordmark.v1"
+    },
+    {
+      "id": "jb.brand.sting.v1",
+      "name": "Short brand sting",
+      "category": "Brand identity",
+      "status": "preview",
+      "component": "identity",
+      "aliases": [
+        "bumper",
+        "ident"
+      ],
+      "preview": "library/previews/brand.sting.mp4",
+      "inspect": "jb-motion inspect jb.brand.sting.v1"
+    },
+    {
+      "id": "jb.brand.cinematic-logo-reveal.v1",
+      "name": "Cinematic logo reveal",
+      "category": "Brand identity",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.brand.cinematic-logo-reveal.v1"
+    },
+    {
+      "id": "jb.brand.story-introduction.v1",
+      "name": "Story introduction",
+      "category": "Brand identity",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.brand.story-introduction.v1"
+    },
+    {
+      "id": "jb.brand.episode-opening.v1",
+      "name": "Episode opening",
+      "category": "Brand identity",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.brand.episode-opening.v1"
+    },
+    {
+      "id": "jb.brand.documentary-title-sequence.v1",
+      "name": "Documentary title sequence",
+      "category": "Brand identity",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.brand.documentary-title-sequence.v1"
+    },
+    {
+      "id": "jb.brand.animated-watermark.v1",
+      "name": "Animated watermark",
+      "category": "Brand identity",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.brand.animated-watermark.v1"
+    },
+    {
+      "id": "jb.brand.close.v1",
+      "name": "Closing logo animation",
+      "category": "Brand identity",
+      "status": "preview",
+      "component": "identity",
+      "aliases": [
+        "outro",
+        "closing signature"
+      ],
+      "preview": "library/previews/brand.close.mp4",
+      "inspect": "jb-motion inspect jb.brand.close.v1"
+    },
+    {
+      "id": "jb.youtube.end-screen.v1",
+      "name": "YouTube end screen",
+      "category": "Brand identity",
+      "status": "preview",
+      "component": "endcard",
+      "aliases": [
+        "video end slate",
+        "end screen"
+      ],
+      "preview": "library/previews/youtube.end-screen.mp4",
+      "inspect": "jb-motion inspect jb.youtube.end-screen.v1"
+    },
+    {
+      "id": "jb.brand.credits-sequence.v1",
+      "name": "Credits sequence",
+      "category": "Brand identity",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.brand.credits-sequence.v1"
+    },
+    {
+      "id": "jb.story.title.v1",
+      "name": "Main story title",
+      "category": "Titles and information",
+      "status": "preview",
+      "component": "title",
+      "aliases": [
+        "documentary story title",
+        "film opening"
+      ],
+      "preview": "library/previews/story.title.mp4",
+      "inspect": "jb-motion inspect jb.story.title.v1"
+    },
+    {
+      "id": "jb.chapter.title.v1",
+      "name": "Chapter title",
+      "category": "Titles and information",
+      "status": "preview",
+      "component": "title",
+      "aliases": [
+        "section heading"
+      ],
+      "preview": "library/previews/chapter.title.mp4",
+      "inspect": "jb-motion inspect jb.chapter.title.v1"
+    },
+    {
+      "id": "jb.titles.section-divider.v1",
+      "name": "Section divider",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.section-divider.v1"
+    },
+    {
+      "id": "jb.location.lower-third.v1",
+      "name": "Location lower third",
+      "category": "Titles and information",
+      "status": "preview",
+      "component": "label",
+      "aliases": [
+        "destination label",
+        "geographical lower third",
+        "location graphic",
+        "place name"
+      ],
+      "preview": "library/previews/location.lower-third.mp4",
+      "inspect": "jb-motion inspect jb.location.lower-third.v1"
+    },
+    {
+      "id": "jb.person.lower-third.v1",
+      "name": "Person lower third",
+      "category": "Titles and information",
+      "status": "preview",
+      "component": "label",
+      "aliases": [
+        "speaker ID",
+        "interview caption"
+      ],
+      "preview": "library/previews/person.lower-third.mp4",
+      "inspect": "jb-motion inspect jb.person.lower-third.v1"
+    },
+    {
+      "id": "jb.titles.date-and-time-overlay.v1",
+      "name": "Date and time overlay",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": "label",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.date-and-time-overlay.v1"
+    },
+    {
+      "id": "jb.titles.day-counter.v1",
+      "name": "Day counter",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.day-counter.v1"
+    },
+    {
+      "id": "jb.titles.equipment-identification.v1",
+      "name": "Equipment identification",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": "label",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.equipment-identification.v1"
+    },
+    {
+      "id": "jb.titles.definition-overlay.v1",
+      "name": "Definition overlay",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": "label",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.definition-overlay.v1"
+    },
+    {
+      "id": "jb.titles.quote-overlay.v1",
+      "name": "Quote overlay",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": "label",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.quote-overlay.v1"
+    },
+    {
+      "id": "jb.titles.translation-overlay.v1",
+      "name": "Translation overlay",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": "label",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.translation-overlay.v1"
+    },
+    {
+      "id": "jb.titles.interesting-fact-overlay.v1",
+      "name": "Interesting fact overlay",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": "label",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.interesting-fact-overlay.v1"
+    },
+    {
+      "id": "jb.information.callout.v1",
+      "name": "Information callout",
+      "category": "Titles and information",
+      "status": "preview",
+      "component": "label",
+      "aliases": [
+        "explainer note",
+        "information panel"
+      ],
+      "preview": "library/previews/information.callout.mp4",
+      "inspect": "jb-motion inspect jb.information.callout.v1"
+    },
+    {
+      "id": "jb.titles.subtitle-system.v1",
+      "name": "Subtitle system",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.subtitle-system.v1"
+    },
+    {
+      "id": "jb.titles.correction-notice.v1",
+      "name": "Correction notice",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": "label",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.correction-notice.v1"
+    },
+    {
+      "id": "jb.titles.historical-context-card.v1",
+      "name": "Historical context card",
+      "category": "Titles and information",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.titles.historical-context-card.v1"
+    },
+    {
+      "id": "jb.transition.jb.v1",
+      "name": "JB mark transition",
+      "category": "Transitions",
+      "status": "preview",
+      "component": "transition",
+      "aliases": [
+        "JB-inspired scene transition",
+        "brand wipe"
+      ],
+      "preview": "library/previews/transition.jb.mp4",
+      "inspect": "jb-motion inspect jb.transition.jb.v1"
+    },
+    {
+      "id": "jb.transitions.negative-space-reveal.v1",
+      "name": "Negative-space reveal",
+      "category": "Transitions",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.transitions.negative-space-reveal.v1"
+    },
+    {
+      "id": "jb.transition.directional.v1",
+      "name": "Directional wipe",
+      "category": "Transitions",
+      "status": "preview",
+      "component": "transition",
+      "aliases": [
+        "minimal directional transition",
+        "edit point"
+      ],
+      "preview": "library/previews/transition.directional.mp4",
+      "inspect": "jb-motion inspect jb.transition.directional.v1"
+    },
+    {
+      "id": "jb.transitions.soft-curved-wipe.v1",
+      "name": "Soft curved wipe",
+      "category": "Transitions",
+      "status": "planned",
+      "component": "transition",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.transitions.soft-curved-wipe.v1"
+    },
+    {
+      "id": "jb.transitions.colour-block-transition.v1",
+      "name": "Colour block transition",
+      "category": "Transitions",
+      "status": "planned",
+      "component": "transition",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.transitions.colour-block-transition.v1"
+    },
+    {
+      "id": "jb.transitions.typography-transition.v1",
+      "name": "Typography transition",
+      "category": "Transitions",
+      "status": "planned",
+      "component": "transition",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.transitions.typography-transition.v1"
+    },
+    {
+      "id": "jb.transitions.chapter-transition.v1",
+      "name": "Chapter transition",
+      "category": "Transitions",
+      "status": "planned",
+      "component": "transition",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.transitions.chapter-transition.v1"
+    },
+    {
+      "id": "jb.transitions.image-reveal.v1",
+      "name": "Image reveal",
+      "category": "Transitions",
+      "status": "planned",
+      "component": "transition",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.transitions.image-reveal.v1"
+    },
+    {
+      "id": "jb.transitions.split-screen-transition.v1",
+      "name": "Split-screen transition",
+      "category": "Transitions",
+      "status": "planned",
+      "component": "transition",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.transitions.split-screen-transition.v1"
+    },
+    {
+      "id": "jb.transitions.minimal-fade.v1",
+      "name": "Minimal fade",
+      "category": "Transitions",
+      "status": "planned",
+      "component": "transition",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.transitions.minimal-fade.v1"
+    },
+    {
+      "id": "jb.passage.map.v1",
+      "name": "Animated passage map",
+      "category": "Navigation and passage making",
+      "status": "preview",
+      "component": "route",
+      "aliases": [
+        "GPS route",
+        "GPX",
+        "GeoJSON",
+        "voyage map"
+      ],
+      "preview": "library/previews/passage.map.mp4",
+      "inspect": "jb-motion inspect jb.passage.map.v1"
+    },
+    {
+      "id": "jb.navigation.gps-track-animation.v1",
+      "name": "GPS track animation",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "route",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.gps-track-animation.v1"
+    },
+    {
+      "id": "jb.navigation.destination-reveal.v1",
+      "name": "Destination reveal",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.destination-reveal.v1"
+    },
+    {
+      "id": "jb.navigation.global-position-animation.v1",
+      "name": "Global position animation",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "route",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.global-position-animation.v1"
+    },
+    {
+      "id": "jb.navigation.vessel-position-marker.v1",
+      "name": "Vessel position marker",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "route",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.vessel-position-marker.v1"
+    },
+    {
+      "id": "jb.navigation.route-progress-indicator.v1",
+      "name": "Route progress indicator",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "route",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.route-progress-indicator.v1"
+    },
+    {
+      "id": "jb.navigation.passage-statistics.v1",
+      "name": "Passage statistics",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.passage-statistics.v1"
+    },
+    {
+      "id": "jb.navigation.speed-indicator.v1",
+      "name": "Speed indicator",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.speed-indicator.v1"
+    },
+    {
+      "id": "jb.navigation.heading-indicator.v1",
+      "name": "Heading indicator",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.heading-indicator.v1"
+    },
+    {
+      "id": "jb.navigation.planned-versus-actual-route.v1",
+      "name": "Planned versus actual route",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "route",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.planned-versus-actual-route.v1"
+    },
+    {
+      "id": "jb.navigation.departure-card.v1",
+      "name": "Departure card",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.departure-card.v1"
+    },
+    {
+      "id": "jb.navigation.arrival-card.v1",
+      "name": "Arrival card",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.arrival-card.v1"
+    },
+    {
+      "id": "jb.navigation.distance-comparison.v1",
+      "name": "Distance comparison",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.distance-comparison.v1"
+    },
+    {
+      "id": "jb.navigation.anchorage-information.v1",
+      "name": "Anchorage information",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.anchorage-information.v1"
+    },
+    {
+      "id": "jb.navigation.journey-timeline.v1",
+      "name": "Journey timeline",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.journey-timeline.v1"
+    },
+    {
+      "id": "jb.navigation.voyage-summary.v1",
+      "name": "Voyage summary",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.voyage-summary.v1"
+    },
+    {
+      "id": "jb.navigation.animated-globe-journey.v1",
+      "name": "Animated globe journey",
+      "category": "Navigation and passage making",
+      "status": "planned",
+      "component": "route",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.navigation.animated-globe-journey.v1"
+    },
+    {
+      "id": "jb.marine.engine-rpm-indicator.v1",
+      "name": "Engine RPM indicator",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.engine-rpm-indicator.v1"
+    },
+    {
+      "id": "jb.marine.fuel-consumption-indicator.v1",
+      "name": "Fuel consumption indicator",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.fuel-consumption-indicator.v1"
+    },
+    {
+      "id": "jb.marine.fuel-tank-level.v1",
+      "name": "Fuel tank level",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.fuel-tank-level.v1"
+    },
+    {
+      "id": "jb.marine.estimated-range.v1",
+      "name": "Estimated range",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.estimated-range.v1"
+    },
+    {
+      "id": "jb.marine.battery-state-of-charge.v1",
+      "name": "Battery state of charge",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.battery-state-of-charge.v1"
+    },
+    {
+      "id": "jb.marine.solar-production.v1",
+      "name": "Solar production",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.solar-production.v1"
+    },
+    {
+      "id": "jb.marine.electrical-consumption.v1",
+      "name": "Electrical consumption",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.electrical-consumption.v1"
+    },
+    {
+      "id": "jb.marine.generator-status.v1",
+      "name": "Generator status",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.generator-status.v1"
+    },
+    {
+      "id": "jb.marine.water-tank-level.v1",
+      "name": "Water tank level",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.water-tank-level.v1"
+    },
+    {
+      "id": "jb.marine.watermaker-production.v1",
+      "name": "Watermaker production",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.watermaker-production.v1"
+    },
+    {
+      "id": "jb.marine.vessel-speed.v1",
+      "name": "Vessel speed",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.vessel-speed.v1"
+    },
+    {
+      "id": "jb.marine.water-depth.v1",
+      "name": "Water depth",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.water-depth.v1"
+    },
+    {
+      "id": "jb.marine.temperature-indicator.v1",
+      "name": "Temperature indicator",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.temperature-indicator.v1"
+    },
+    {
+      "id": "jb.marine.system-status-indicator.v1",
+      "name": "System status indicator",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.system-status-indicator.v1"
+    },
+    {
+      "id": "jb.marine.equipment-specification-card.v1",
+      "name": "Equipment specification card",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.equipment-specification-card.v1"
+    },
+    {
+      "id": "jb.marine.maintenance-progress.v1",
+      "name": "Maintenance progress",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.maintenance-progress.v1"
+    },
+    {
+      "id": "jb.marine.technical-comparison.v1",
+      "name": "Technical comparison",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": "comparison",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.technical-comparison.v1"
+    },
+    {
+      "id": "jb.marine.animated-system-diagram.v1",
+      "name": "Animated system diagram",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.animated-system-diagram.v1"
+    },
+    {
+      "id": "jb.marine.electrical-flow-diagram.v1",
+      "name": "Electrical flow diagram",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.electrical-flow-diagram.v1"
+    },
+    {
+      "id": "jb.marine.plumbing-flow-diagram.v1",
+      "name": "Plumbing flow diagram",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.plumbing-flow-diagram.v1"
+    },
+    {
+      "id": "jb.marine.mechanical-process-animation.v1",
+      "name": "Mechanical process animation",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.mechanical-process-animation.v1"
+    },
+    {
+      "id": "jb.marine.technical-annotation.v1",
+      "name": "Technical annotation",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.technical-annotation.v1"
+    },
+    {
+      "id": "jb.marine.magnified-detail.v1",
+      "name": "Magnified detail",
+      "category": "Marine engineering",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.marine.magnified-detail.v1"
+    },
+    {
+      "id": "jb.weather.wind-speed-and-direction.v1",
+      "name": "Wind speed and direction",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.wind-speed-and-direction.v1"
+    },
+    {
+      "id": "jb.weather.sea-state-indicator.v1",
+      "name": "Sea state indicator",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.sea-state-indicator.v1"
+    },
+    {
+      "id": "jb.weather.swell-direction-and-period.v1",
+      "name": "Swell direction and period",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.swell-direction-and-period.v1"
+    },
+    {
+      "id": "jb.weather.weather-summary.v1",
+      "name": "Weather summary",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.weather-summary.v1"
+    },
+    {
+      "id": "jb.weather.air-temperature.v1",
+      "name": "Air temperature",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.air-temperature.v1"
+    },
+    {
+      "id": "jb.weather.water-temperature.v1",
+      "name": "Water temperature",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.water-temperature.v1"
+    },
+    {
+      "id": "jb.weather.sunrise-and-sunset.v1",
+      "name": "Sunrise and sunset",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.sunrise-and-sunset.v1"
+    },
+    {
+      "id": "jb.weather.weather-timeline.v1",
+      "name": "Weather timeline",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.weather-timeline.v1"
+    },
+    {
+      "id": "jb.weather.forecast-comparison.v1",
+      "name": "Forecast comparison",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": "comparison",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.forecast-comparison.v1"
+    },
+    {
+      "id": "jb.weather.environmental-statistics.v1",
+      "name": "Environmental statistics",
+      "category": "Weather and environment",
+      "status": "planned",
+      "component": "metrics",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.weather.environmental-statistics.v1"
+    },
+    {
+      "id": "jb.adventure.activity-introduction.v1",
+      "name": "Activity introduction",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.activity-introduction.v1"
+    },
+    {
+      "id": "jb.adventure.first-time-experience.v1",
+      "name": "First-time experience",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.first-time-experience.v1"
+    },
+    {
+      "id": "jb.adventure.learning-milestone.v1",
+      "name": "Learning milestone",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.learning-milestone.v1"
+    },
+    {
+      "id": "jb.adventure.always-be-a-beginner-graphic.v1",
+      "name": "Always be a beginner graphic",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.always-be-a-beginner-graphic.v1"
+    },
+    {
+      "id": "jb.adventure.interesting-fact.v1",
+      "name": "Interesting fact",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.interesting-fact.v1"
+    },
+    {
+      "id": "jb.adventure.step-by-step-explanation.v1",
+      "name": "Step-by-step explanation",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.step-by-step-explanation.v1"
+    },
+    {
+      "id": "jb.adventure.checklist-animation.v1",
+      "name": "Checklist animation",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.checklist-animation.v1"
+    },
+    {
+      "id": "jb.adventure.countdown.v1",
+      "name": "Countdown",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.countdown.v1"
+    },
+    {
+      "id": "jb.adventure.progress-indicator.v1",
+      "name": "Progress indicator",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.progress-indicator.v1"
+    },
+    {
+      "id": "jb.adventure.timeline.v1",
+      "name": "Timeline",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.timeline.v1"
+    },
+    {
+      "id": "jb.comparison.before-after.v1",
+      "name": "Before-and-after reveal",
+      "category": "Adventure and education",
+      "status": "preview",
+      "component": "comparison",
+      "aliases": [
+        "image comparison",
+        "refit reveal"
+      ],
+      "preview": "library/previews/comparison.before-after.mp4",
+      "inspect": "jb-motion inspect jb.comparison.before-after.v1"
+    },
+    {
+      "id": "jb.adventure.side-by-side-comparison.v1",
+      "name": "Side-by-side comparison",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": "comparison",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.side-by-side-comparison.v1"
+    },
+    {
+      "id": "jb.adventure.pros-and-cons-comparison.v1",
+      "name": "Pros and cons comparison",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": "comparison",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.pros-and-cons-comparison.v1"
+    },
+    {
+      "id": "jb.adventure.question-and-answer-reveal.v1",
+      "name": "Question and answer reveal",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.question-and-answer-reveal.v1"
+    },
+    {
+      "id": "jb.adventure.equipment-breakdown.v1",
+      "name": "Equipment breakdown",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.equipment-breakdown.v1"
+    },
+    {
+      "id": "jb.adventure.wildlife-identification.v1",
+      "name": "Wildlife identification",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": "label",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.wildlife-identification.v1"
+    },
+    {
+      "id": "jb.adventure.destination-fact-card.v1",
+      "name": "Destination fact card",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.destination-fact-card.v1"
+    },
+    {
+      "id": "jb.adventure.local-language-card.v1",
+      "name": "Local language card",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.local-language-card.v1"
+    },
+    {
+      "id": "jb.adventure.achievement-animation.v1",
+      "name": "Achievement animation",
+      "category": "Adventure and education",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.adventure.achievement-animation.v1"
+    },
+    {
+      "id": "jb.data.animated-vertical-bar-chart.v1",
+      "name": "Animated vertical bar chart",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.animated-vertical-bar-chart.v1"
+    },
+    {
+      "id": "jb.data.horizontal-comparison-chart.v1",
+      "name": "Horizontal comparison chart",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": "comparison",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.horizontal-comparison-chart.v1"
+    },
+    {
+      "id": "jb.data.line-chart.v1",
+      "name": "Line chart",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.line-chart.v1"
+    },
+    {
+      "id": "jb.data.area-chart.v1",
+      "name": "Area chart",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.area-chart.v1"
+    },
+    {
+      "id": "jb.data.donut-chart.v1",
+      "name": "Donut chart",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.donut-chart.v1"
+    },
+    {
+      "id": "jb.data.counter.v1",
+      "name": "Numerical counter",
+      "category": "Data visualisation",
+      "status": "preview",
+      "component": "metrics",
+      "aliases": [
+        "animated numerical counter",
+        "count up"
+      ],
+      "preview": "library/previews/data.counter.mp4",
+      "inspect": "jb-motion inspect jb.data.counter.v1"
+    },
+    {
+      "id": "jb.data.percentage-indicator.v1",
+      "name": "Percentage indicator",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.percentage-indicator.v1"
+    },
+    {
+      "id": "jb.data.circular-gauge.v1",
+      "name": "Circular gauge",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.circular-gauge.v1"
+    },
+    {
+      "id": "jb.data.linear-gauge.v1",
+      "name": "Linear gauge",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.linear-gauge.v1"
+    },
+    {
+      "id": "jb.data.comparison-table.v1",
+      "name": "Comparison table",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": "comparison",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.comparison-table.v1"
+    },
+    {
+      "id": "jb.data.data-dashboard.v1",
+      "name": "Data dashboard",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.data-dashboard.v1"
+    },
+    {
+      "id": "jb.data.ranking-graphic.v1",
+      "name": "Ranking graphic",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.ranking-graphic.v1"
+    },
+    {
+      "id": "jb.data.fuel-efficiency-chart.v1",
+      "name": "Fuel efficiency chart",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.fuel-efficiency-chart.v1"
+    },
+    {
+      "id": "jb.data.battery-history-chart.v1",
+      "name": "Battery history chart",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.battery-history-chart.v1"
+    },
+    {
+      "id": "jb.data.refit-progress-chart.v1",
+      "name": "Refit progress chart",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.refit-progress-chart.v1"
+    },
+    {
+      "id": "jb.data.distance-and-duration-comparison.v1",
+      "name": "Distance and duration comparison",
+      "category": "Data visualisation",
+      "status": "planned",
+      "component": "comparison",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.data.distance-and-duration-comparison.v1"
+    },
+    {
+      "id": "jb.social.instagram-reel-intro.v1",
+      "name": "Instagram Reel intro",
+      "category": "Social media",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.instagram-reel-intro.v1"
+    },
+    {
+      "id": "jb.social.youtube-shorts-intro.v1",
+      "name": "YouTube Shorts intro",
+      "category": "Social media",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.youtube-shorts-intro.v1"
+    },
+    {
+      "id": "jb.social.tiktok-intro.v1",
+      "name": "TikTok intro",
+      "category": "Social media",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.tiktok-intro.v1"
+    },
+    {
+      "id": "jb.social.new-story-announcement.v1",
+      "name": "New story announcement",
+      "category": "Social media",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.new-story-announcement.v1"
+    },
+    {
+      "id": "jb.social.upcoming-adventure-teaser.v1",
+      "name": "Upcoming adventure teaser",
+      "category": "Social media",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.upcoming-adventure-teaser.v1"
+    },
+    {
+      "id": "jb.social.social-handle-overlay.v1",
+      "name": "Social handle overlay",
+      "category": "Social media",
+      "status": "planned",
+      "component": "label",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.social-handle-overlay.v1"
+    },
+    {
+      "id": "jb.social.subtle-subscribe-animation.v1",
+      "name": "Subtle subscribe animation",
+      "category": "Social media",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.subtle-subscribe-animation.v1"
+    },
+    {
+      "id": "jb.social.follow-animation.v1",
+      "name": "Follow animation",
+      "category": "Social media",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.follow-animation.v1"
+    },
+    {
+      "id": "jb.social.comment-highlight.v1",
+      "name": "Comment highlight",
+      "category": "Social media",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.comment-highlight.v1"
+    },
+    {
+      "id": "jb.social.audience-question.v1",
+      "name": "Audience question",
+      "category": "Social media",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.audience-question.v1"
+    },
+    {
+      "id": "jb.social.story-teaser.v1",
+      "name": "Story teaser",
+      "category": "Social media",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.story-teaser.v1"
+    },
+    {
+      "id": "jb.social.vertical-end-card.v1",
+      "name": "Vertical end card",
+      "category": "Social media",
+      "status": "planned",
+      "component": "title",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.vertical-end-card.v1"
+    },
+    {
+      "id": "jb.social.animated-social-media-template.v1",
+      "name": "Animated social media template",
+      "category": "Social media",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.social.animated-social-media-template.v1"
+    },
+    {
+      "id": "jb.editing.split-screen-composition.v1",
+      "name": "Split-screen composition",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": "comparison",
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.split-screen-composition.v1"
+    },
+    {
+      "id": "jb.editing.picture-in-picture-frame.v1",
+      "name": "Picture-in-picture frame",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.picture-in-picture-frame.v1"
+    },
+    {
+      "id": "jb.editing.animated-image-gallery.v1",
+      "name": "Animated image gallery",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.animated-image-gallery.v1"
+    },
+    {
+      "id": "jb.editing.photograph-slideshow.v1",
+      "name": "Photograph slideshow",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.photograph-slideshow.v1"
+    },
+    {
+      "id": "jb.editing.animated-text-reveal.v1",
+      "name": "Animated text reveal",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.animated-text-reveal.v1"
+    },
+    {
+      "id": "jb.icon.reveal.v1",
+      "name": "Icon reveal",
+      "category": "Editing utilities",
+      "status": "preview",
+      "component": "identity",
+      "aliases": [
+        "animated pictogram"
+      ],
+      "preview": "library/previews/icon.reveal.mp4",
+      "inspect": "jb-motion inspect jb.icon.reveal.v1"
+    },
+    {
+      "id": "jb.editing.highlight-circle.v1",
+      "name": "Highlight circle",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.highlight-circle.v1"
+    },
+    {
+      "id": "jb.editing.highlight-rectangle.v1",
+      "name": "Highlight rectangle",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.highlight-rectangle.v1"
+    },
+    {
+      "id": "jb.annotation.arrow.v1",
+      "name": "Animated arrow",
+      "category": "Editing utilities",
+      "status": "preview",
+      "component": "annotation",
+      "aliases": [
+        "technical annotation arrow",
+        "pointer"
+      ],
+      "preview": "library/previews/annotation.arrow.mp4",
+      "inspect": "jb-motion inspect jb.annotation.arrow.v1"
+    },
+    {
+      "id": "jb.editing.zoom-in-annotation.v1",
+      "name": "Zoom-in annotation",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.zoom-in-annotation.v1"
+    },
+    {
+      "id": "jb.editing.moving-dashed-line.v1",
+      "name": "Moving dashed line",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.moving-dashed-line.v1"
+    },
+    {
+      "id": "jb.editing.animated-underline.v1",
+      "name": "Animated underline",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.animated-underline.v1"
+    },
+    {
+      "id": "jb.editing.background-animation.v1",
+      "name": "Background animation",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.background-animation.v1"
+    },
+    {
+      "id": "jb.editing.graphic-frame.v1",
+      "name": "Graphic frame",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.graphic-frame.v1"
+    },
+    {
+      "id": "jb.editing.numbered-sequence.v1",
+      "name": "Numbered sequence",
+      "category": "Editing utilities",
+      "status": "planned",
+      "component": null,
+      "aliases": [],
+      "preview": null,
+      "inspect": "jb-motion inspect jb.editing.numbered-sequence.v1"
+    },
+    {
+      "id": "jb.technical.metric.v1",
+      "name": "Technical metric overlay",
+      "category": "Marine engineering",
+      "status": "preview",
+      "component": "metrics",
+      "aliases": [
+        "engineering data overlay",
+        "temperature readout",
+        "instrument"
+      ],
+      "preview": "library/previews/technical.metric.mp4",
+      "inspect": "jb-motion inspect jb.technical.metric.v1"
+    },
+    {
+      "id": "jb.statistics.three.v1",
+      "name": "Three-metric statistics overlay",
+      "category": "Data visualisation",
+      "status": "preview",
+      "component": "metrics",
+      "aliases": [
+        "three statistics",
+        "data dashboard overlay"
+      ],
+      "preview": "library/previews/statistics.three.mp4",
+      "inspect": "jb-motion inspect jb.statistics.three.v1"
+    },
+    {
+      "id": "jb.social.vertical-title.v1",
+      "name": "Vertical social media title",
+      "category": "Social media",
+      "status": "preview",
+      "component": "title",
+      "aliases": [
+        "Reel title",
+        "Shorts title",
+        "vertical intro"
+      ],
+      "preview": "library/previews/social.vertical-title.mp4",
+      "inspect": "jb-motion inspect jb.social.vertical-title.v1"
+    }
+  ]
+}

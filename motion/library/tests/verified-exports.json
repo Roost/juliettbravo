@@ -1,0 +1,105 @@
+[
+  {
+    "id": "jb.location.lower-third.v1",
+    "size": "hd",
+    "fps": 25,
+    "format": "mov",
+    "dimensions": [
+      1920,
+      1080
+    ],
+    "codec": "prores",
+    "alpha": [
+      0,
+      255
+    ],
+    "seconds": 4.23
+  },
+  {
+    "id": "jb.location.lower-third.v1",
+    "size": "square",
+    "fps": 30,
+    "format": "webm",
+    "dimensions": [
+      1080,
+      1080
+    ],
+    "codec": "vp9",
+    "alpha": [
+      0,
+      255
+    ],
+    "seconds": 4.34
+  },
+  {
+    "id": "jb.annotation.arrow.v1",
+    "size": "portrait",
+    "fps": 50,
+    "format": "png-sequence",
+    "dimensions": [
+      1080,
+      1350
+    ],
+    "codec": "png",
+    "alpha": [
+      0,
+      255
+    ],
+    "seconds": 5.03
+  },
+  {
+    "id": "jb.story.title.v1",
+    "size": "uhd",
+    "fps": 24,
+    "format": "mp4",
+    "dimensions": [
+      3840,
+      2160
+    ],
+    "codec": "h264",
+    "alpha": null,
+    "seconds": 6.97
+  },
+  {
+    "id": "jb.social.vertical-title.v1",
+    "size": "vertical",
+    "fps": 60,
+    "format": "mp4",
+    "dimensions": [
+      1080,
+      1920
+    ],
+    "codec": "h264",
+    "alpha": null,
+    "seconds": 6.16
+  },
+  {
+    "id": "jb.brand.mark.v1",
+    "size": "review",
+    "fps": 25,
+    "format": "gif",
+    "dimensions": [
+      640,
+      360
+    ],
+    "codec": "gif",
+    "alpha": null,
+    "seconds": 4.14
+  },
+  {
+    "id": "jb.icon.reveal.v1",
+    "size": "review",
+    "fps": 25,
+    "format": "still",
+    "dimensions": [
+      640,
+      360
+    ],
+    "codec": "png",
+    "alpha": [
+      0,
+      255
+    ],
+    "seconds": 2.79
+  }
+]

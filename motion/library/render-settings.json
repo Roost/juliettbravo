@@ -1,0 +1,1 @@
+{"framework":"0.9.99","defaultFps":25,"fps":[24,25,30,50,60],"sizes":{"review":[640,360],"hd":[1920,1080],"uhd":[3840,2160],"vertical":[1080,1920],"square":[1080,1080],"portrait":[1080,1350]},"formats":["mov","mp4","webm","png-sequence","gif","still"]}

@@ -5,3 +5,5 @@ Open [the brand library](index.html) in a browser. It works directly from the ch
 The approved artwork and its entry page live in `Juliett Bravo - Approved Logo`. Use Social Studio for social exports and editable projects. The layout system is provisional. The imagery field guide is a review document. Earlier spellings and superseded designs are preserved under `wip` for reference.
 
 When adding a presentation, add its relative link to the directory on the approved Start Here page and a return link from the presentation. Keep dependencies local and check navigation from a fresh checkout.
+
+The **Motion Studio** directory entry opens the local HyperFrames asset library. See the [motion library guide](../motion/library/README.md) for startup, preset discovery, editing and delivery.
