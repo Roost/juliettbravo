@@ -10,4 +10,4 @@ The **Motion Studio** directory entry opens the local HyperFrames asset library.
 
 In **Logo artwork**, choose an approved swatch, black, white or a custom colour for each logo. The SVG and transparent PNG downloads use that colour. The preview background is for contrast only. After updating an approved vector, PNG size or palette token, run `python3 branding/scripts/build-logo-data.py` from the repository root to refresh the offline editor.
 
-Compare six fabric and ink pairings in the [hoodie colour studies](Juliett%20Bravo%20-%20Hoodie%20Study/Hoodie%20colour%20studies.html). Each photograph includes the approved standalone mark and can be downloaded individually.
+Compare nine logo colours on every hoodie, starting with each card’s recommended pairing, in the [hoodie colour studies](Juliett%20Bravo%20-%20Hoodie%20Study/Hoodie%20colour%20studies.html). Each photograph includes the approved standalone mark and can be downloaded individually.
