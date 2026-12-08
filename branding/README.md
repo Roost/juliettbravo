@@ -1,5 +1,7 @@
 # Juliett Bravo brand library
 
+The [local Brand Studio](../README.md) is the searchable catalogue. The offline handover below remains available directly from the checkout.
+
 Open [the brand library](index.html) in a browser. It works directly from the checkout. The directory connects the brand foundations, Social Studio, imagery, graphic layout and historical studies. Every presentation has a return link.
 
 The approved artwork and its entry page live in `Juliett Bravo - Approved Logo`. Use Social Studio for social exports and editable projects. The layout system is provisional. The imagery field guide is a review document. Earlier spellings and superseded designs are preserved under `wip` for reference.

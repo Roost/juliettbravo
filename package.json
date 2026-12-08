@@ -1,0 +1,8 @@
+{
+  "name": "juliett-bravo-brand-studio",
+  "private": true,
+  "scripts": {
+    "studio": "node motion/scripts/studio.mjs --brand",
+    "studio:check": "node motion/node_modules/typescript/bin/tsc -p studio/tsconfig.json && node --test studio/catalogue.test.mjs"
+  }
+}

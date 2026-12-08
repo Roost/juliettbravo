@@ -38,7 +38,9 @@ const css =
     .join(";") +
   "}" +
   (await readFile(path.join(cache, "app.css"), "utf8"));
-const port = Number(process.env.PORT || 4317),
+const brandMode = process.argv.includes("--brand");
+const brandRoutes = brandMode ? await (await import("../../studio/routes.mjs")).createRoutes(build, root, cache) : null;
+const port = Number(process.env.PORT || (brandMode ? 4320 : 4317)),
   host = "127.0.0.1",
   jobs = new Map();
 let active = false;
@@ -58,6 +60,12 @@ const mime = {
   ".webm": "video/webm",
   ".mov": "video/quicktime",
   ".zip": "application/zip",
+  ".md": "text/plain; charset=utf-8",
+  ".txt": "text/plain; charset=utf-8",
+  ".csv": "text/csv; charset=utf-8",
+  ".pdf": "application/pdf",
+  ".jpeg": "image/jpeg",
+  ".docx": "application/vnd.openxmlformats-officedocument.wordprocessingml.document",
 };
 async function sendFile(req, res, file) {
   const info = await stat(file);
@@ -102,6 +110,7 @@ const server = http.createServer(async (req, res) => {
   try {
     const url = new URL(req.url, "http://" + req.headers.host),
       route = decodeURIComponent(url.pathname);
+    if (brandRoutes && await brandRoutes({req, res, route, json, sendFile})) return;
     if (await libraryRoute({req,res,url,route,json,sendFile})) return;
     if (req.method === "POST" && route === "/render") {
       if (
@@ -179,5 +188,5 @@ const server = http.createServer(async (req, res) => {
   }
 });
 server.listen(port, host, () =>
-  console.log("Motion Studio · http://" + host + ":" + port)
+  console.log((brandMode ? "Brand Studio" : "Motion Studio") + " · http://" + host + ":" + port)
 );

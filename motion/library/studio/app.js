@@ -450,7 +450,9 @@ async function start() {
   };
   $("launcher").hidden = true;
   $("studio").hidden = false;
-  asset = index.assets.find((m) => m.id === "jb.location.lower-third.v1");
+  const requested = new URLSearchParams(location.search).get("asset");
+  asset = index.assets.find(m => m.id === requested && m.preset)
+    ?? index.assets.find(m => m.id === "jb.location.lower-third.v1");
   $("footage").checked = true;
   $("plate").style.display = "block";
   current();
