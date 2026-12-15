@@ -71,7 +71,7 @@ function SearchBox({value,change,label}:{value:string,change:(s:string)=>void,la
 }
 function matches(a:Asset,q:string){const text=[a.name,a.id,a.tags,a.description,a.group,a.family,a.status,a.collection].join(" ").toLowerCase();return q.trim().toLowerCase().split(/\s+/).every(t=>text.includes(t))}
 function Listing({data,c,query}:{data:Catalogue,c?:Collection,query:string}){
-  const [local,setLocal]=useState(""),[status,setStatus]=useState(""),[group,setGroup]=useState(""),[limit,setLimit]=useState(36);
+  const [local,setLocal]=useState(""),[status,setStatus]=useState(c?.id==="motion"?"Preview":""),[group,setGroup]=useState(""),[limit,setLimit]=useState(36);
   const pool=c?data.assets.filter(a=>a.collection===c.id):data.assets;
   const found=pool.filter(a=>matches(a,c?local:query)&&(!status||a.status===status)&&(!group||a.group===group));
   const sections=c?[c]:data.collections;

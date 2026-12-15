@@ -22,7 +22,7 @@ Open the [globe builder](http://127.0.0.1:4320/#/tool/globe) to choose a destina
 - Open **Icons**, search for “direction of travel”, inspect the compass and download its SVG. The collection search stays within icons. The search at the top of the site searches all collections and groups matches by type.
 - Open **Logos → Standalone JB mark**, choose Currant Pink and download the SVG or transparent PNG. The original files and full colour-bundle editor are also available.
 - Open **Apparel → Petrol hoodie**, choose Chalk, and download the mockup and matching print artwork.
-- In **Motion graphics**, open a preview preset, play the demonstration and choose **Configure and render** to open that preset in Motion Studio. Planned entries have documentation status and no download. Look in **Video files** for playable review clips, local render outputs and their receipts.
+- **Motion graphics** opens with **Preview** selected. Choose **Planned** to browse upcoming assets or **All statuses** for the complete register. Open a preview preset, play the demonstration and choose **Configure and render** to open that preset in Motion Studio. Planned entries have documentation status and no download. Look in **Video files** for playable review clips, local render outputs and their receipts.
 - Open **Fonts** for the approved families and their available font files. **Photography** contains review references with a link to the source and usage notes.
 
 ## Adding assets

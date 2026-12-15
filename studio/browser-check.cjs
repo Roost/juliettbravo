@@ -103,6 +103,15 @@ async function run(){
     await page.waitForFunction(()=>!!document.querySelector('#frame')?.contentDocument?.querySelector('#film'));
     await page.click('.crumb a[href="#/collection/motion"]');
     await page.waitForSelector('.filters');
+    const statusFilter = 'select[aria-label="Filter by status"]';
+    assert.equal(await page.$eval(statusFilter, el => el.value), "Preview");
+    for (const status of ["Preview", "Planned"]) {
+      await page.select(statusFilter, status);
+      await page.waitForFunction(expected => {
+        const labels = Array.from(document.querySelectorAll(".asset-grid small"));
+        return labels.length > 0 && labels.every(el => el.textContent.startsWith(expected));
+      }, {}, status);
+    }
     await page.click('.nav-item[href="#/tool/globe"]');
     const place='input[name="placeSearch"]';
     await page.waitForSelector(place);
