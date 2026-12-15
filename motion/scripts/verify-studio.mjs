@@ -1,10 +1,10 @@
 import assert from "node:assert/strict";
 import { defaults } from "../src/system.ts";
-const origin = "http://127.0.0.1:" + (process.env.PORT || 4317);
+const origin = "http://127.0.0.1:" + (process.env.PORT || 4320);
 for (const path of [
   "/",
-  "/app.js",
-  "/app.css",
+  "/studio/app.js",
+  "/studio/studies.css",
   "/fonts/brand.css",
   "/icons.json",
   "/coast.webm",

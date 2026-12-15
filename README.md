@@ -7,11 +7,15 @@ npm ci --prefix motion
 npm run studio
 ```
 
-Open [Brand Studio](http://127.0.0.1:4320). The server listens on the loopback interface. Set `PORT` to use another port. To use the original offline handover, open [the brand directory](branding/index.html). The standalone Motion Studio command and its port are documented in [the motion guide](motion/library/README.md).
+Open [Brand Studio](http://127.0.0.1:4320/#/). The catalogue, globe builder, motion editors and Remotion studies share the same sidebar and browser history. Both launch commands use port 4320 by default. Set `PORT` to override it.
+
+The website lives in `studio/`, including its server, catalogue and editor views under `studio/tools/`. The `motion/` workspace owns compositions, render APIs, previews and exports. The `branding/` directory holds the original artwork and handover documents. The website opens interactive reference documents inside the catalogue. Bookmarks to the retired archive and brand studies open the library overview.
+
+Open a template in **Social media** and choose **Edit template** to customise and export that asset inside Brand Studio. Use the social collection to switch templates.
 
 ## Globe location videos
 
-Open the [globe builder](http://127.0.0.1:4320/globe) to choose a destination, preview a rotating globe zoom and render a local video for editing. Type a place name and click a suggestion, or use the arrow keys and Enter. Selecting a place fills in the title, latitude and longitude. You can also enter coordinates directly. The [motion guide](motion/library/README.md#globe-builder) includes the equivalent CLI command and map sources.
+Open the [globe builder](http://127.0.0.1:4320/#/tool/globe) to choose a destination, preview a rotating globe zoom and render a local video for editing. Type a place name and click a suggestion, or use the arrow keys and Enter. Selecting a place fills in the title, latitude and longitude. You can also enter coordinates directly. The [motion guide](motion/library/README.md#globe-builder) includes the equivalent CLI command and map sources.
 
 ## Initial testing
 
@@ -19,7 +23,7 @@ Open the [globe builder](http://127.0.0.1:4320/globe) to choose a destination, p
 - Open **Logos → Standalone JB mark**, choose Currant Pink and download the SVG or transparent PNG. The original files and full colour-bundle editor are also available.
 - Open **Apparel → Petrol hoodie**, choose Chalk, and download the mockup and matching print artwork.
 - In **Motion graphics**, open a preview preset, play the demonstration and choose **Configure and render** to open that preset in Motion Studio. Planned entries have documentation status and no download. Look in **Video files** for playable review clips, local render outputs and their receipts.
-- Open **Fonts** for the approved families and their available font files. **Photography** contains review references with a link to the source and usage notes. **Historical archive** keeps superseded materials discoverable separately.
+- Open **Fonts** for the approved families and their available font files. **Photography** contains review references with a link to the source and usage notes.
 
 ## Adding assets
 

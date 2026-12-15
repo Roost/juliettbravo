@@ -5,7 +5,7 @@ import Ajv from "ajv";
 export const lib = path.dirname(fileURLToPath(import.meta.url));
 export const root = path.dirname(lib);
 export const brand = path.resolve(root, "../branding");
-export const approved = path.join(brand, "Juliett Bravo - Approved Logo");
+export const approved = path.join(brand, "logo");
 export const workspace = path.join(root, ".cache/library");
 export const outputs = path.join(root, "exports/library");
 export const readJson = (file) => JSON.parse(fs.readFileSync(file, "utf8"));
@@ -251,6 +251,8 @@ function manifest(row, category) {
     for (const key of Object.keys(properties)) delete properties[key];
     Object.assign(properties, {
       style:{...choice(["Video to mark","Mark to video"],"Video to mark"),title:"Direction"},
+      sourceMode:{...choice(["Coastal footage","Solid colour"],"Coastal footage"),title:"Source"},
+      solidColour:{...choice(Object.keys(palette),"Sea glass"),title:"Solid colour"},
       background:choice(["solid"],"solid"),
       duration:number(2.8,2.8,2.8), entry:number(1,1,1),
       exit:number(1.24,1.24,1.24), hold:number(.56,.56,.56),

@@ -14,10 +14,20 @@ async function run(){
     await page.setViewport({width:1440,height:960});
     const open=async hash=>{await page.goto(base+"/#/"+hash);await page.waitForSelector("main h1")};
     await open("");
-    assert.equal(await page.$$eval(".collection-card",els=>els.length),13);
+    assert.equal(await page.$$eval(".collection-card",els=>els.length),11);
     await page.screenshot({path:path.join(os.tmpdir(),"jb-studio-desktop.png")});
     await page.click('.nav-item[href="#/collection/icons"]');
     await page.waitForSelector(".filters");
+    const iconCount=await page.evaluate(async()=>{
+      const {assets}=await (await fetch("/studio/catalogue.json")).json();
+      const icons=assets.filter(a=>a.id.startsWith("icon."));
+      await Promise.all(icons.map(async a=>{
+        const img=new Image();img.src=a.preview;await img.decode();
+        if(!img.naturalWidth)throw Error("Empty icon preview: "+a.id);
+      }));
+      return icons.length;
+    });
+    assert.equal(iconCount,113);
     await page.type('input[aria-label="Search icons"]',"direction of travel");
     await page.waitForSelector('.asset-card[href="#/asset/icon.compass"]');
     await page.click('.asset-card[href="#/asset/icon.compass"]');
@@ -27,6 +37,10 @@ async function run(){
     await page.type('input[aria-label="Search all assets"]',"location");await page.keyboard.press("Enter");
     await page.waitForSelector(".results h2");
     assert((await page.$$(".results h2")).length>1);
+    for(const retired of ["collection/archive","collection/studies","asset/wip%2Fjuliet-font-test.html","document/%2Fbranding%2Fwip%2Fjuliet-font-test.html"]){
+      await page.goto(base+"/#/"+retired);
+      await page.waitForFunction(()=>location.hash==="#/" && !!document.querySelector(".collection-card"));
+    }
     await open("asset/logo.mark");await page.waitForSelector("select");
     await page.select("select","Currant Pink");await page.waitForFunction(async()=>{
       const a=document.querySelector(".action[download]");
@@ -46,17 +60,50 @@ async function run(){
     await page.select("select","Chalk");
     await page.waitForFunction(()=>document.querySelector(".action[download]")?.href.endsWith("petrol--chalk.jpg"));
     await page.waitForFunction(async()=>{const a=[...document.querySelectorAll("a")].find(a=>a.textContent==="Download print artwork");return a&&(await(await fetch(a.href)).text()).includes("#F8F4EA")});
+    await open("asset/social.youtube-profile-petrol-monogram-v1");
+    await page.waitForSelector('a[href*="#/social-editor/"]');
+    await page.click('a[href*="#/social-editor/"]');
+    await page.waitForSelector('pierce/#picture canvas');
+    const selected=await page.$eval('pierce/#template',el=>el.value);
+    assert.equal(selected,"youtube-profile-petrol-monogram");
+    assert.equal(await page.$("iframe.reference-document"),null);
+    assert.equal(await page.$("pierce/#signature"),null);
+    await page.select('pierce/#theme',"Chalk");
+    await page.click('pierce/#png');
+    const exportPath=path.join(downloads,"youtube-profile-petrol-monogram-v1.png");
+    for(let i=0;i<150&&!fs.existsSync(exportPath);i++)await new Promise(r=>setTimeout(r,50));
+    assert.equal(fs.readFileSync(exportPath).readUInt32BE(16),800);
+    await page.click('.crumb a[href="#/collection/social"]');
+    await page.waitForSelector('.filters');
     await open("asset/jb.brand.mark.v1");await page.waitForSelector("video");
     await page.waitForFunction(()=>document.querySelector("video")?.readyState>=1);
     assert.equal(await page.$eval("main h1", el=>el.textContent),"Film through the J");
     await page.select(".inspector select","1");
     await page.waitForFunction(()=>document.querySelector("video")?.currentSrc.endsWith("mark-to-video.mp4"));
     assert((await page.$eval(".inspector a[download]",el=>el.href)).endsWith("mark-to-video.mp4"));
-    await page.click('a[href*="index.html?asset="]');
+    await page.click('a[href*="#/edit/"]');
     await page.waitForFunction(()=>document.querySelector("#studio")&&!document.querySelector("#studio").hidden);
     await page.waitForFunction(()=>document.querySelector("#frame")?.contentWindow?.jbSeek);
     assert.equal(await page.$eval("#manifest",el=>JSON.parse(el.textContent).id),"jb.brand.film-through-j.v1");
-    await page.goto(base+"/globe");
+    assert.equal(await page.$eval('[name=style]',e=>e.value),"Mark to video");
+    await page.select('[name=sourceMode]',"Solid colour");
+    await page.select('[name=solidColour]',"Currant Pink");
+    for (const direction of ["Video to mark","Mark to video"]) {
+      await page.select('[name=style]',direction);
+      await page.waitForFunction(open=>{
+        const frame=document.querySelector('#frame')?.contentWindow;
+        const main=frame?.document.querySelector('#main'), lens=frame?.document.querySelector('#lens');
+        if(!main||!lens||!frame.jbSeek||frame.getComputedStyle(main).backgroundColor!=="rgb(255, 66, 145)") return false;
+        frame.jbSeek(0);const first=lens.getAttribute("transform");
+        frame.jbSeek(2.8);const final=lens.getAttribute("transform");
+        return open ? first==="scale(1)"&&final!==first : final==="scale(1)"&&first!==final;
+      },{},direction==="Mark to video");
+    }
+    await page.select('[name=sourceMode]',"Coastal footage");
+    await page.waitForFunction(()=>!!document.querySelector('#frame')?.contentDocument?.querySelector('#film'));
+    await page.click('.crumb a[href="#/collection/motion"]');
+    await page.waitForSelector('.filters');
+    await page.click('.nav-item[href="#/tool/globe"]');
     const place='input[name="placeSearch"]';
     await page.waitForSelector(place);
     await page.type(place,"Horta");
@@ -71,6 +118,18 @@ async function run(){
     await page.click("#place-options button");
     assert.equal(await page.$eval(place,el=>el.getAttribute("aria-expanded")),"false");
     assert.equal(await page.$eval('[name="title"]',el=>el.value),"Cape Town");
+    await page.click('.nav-item[href="#/tool/remotion"]');
+    await page.waitForSelector('.remotion-studies');
+    await page.goBack();await page.waitForSelector('input[name="placeSearch"]');
+    await page.goForward();await page.waitForSelector('.remotion-studies');
+    await page.reload();await page.waitForSelector('.remotion-studies');
+    await page.click('.brand');await page.waitForSelector(".collection-card");
+    for (const [old,hash] of [["/globe","#/tool/globe"],["/studies","#/tool/remotion"],["/motion/library/studio/index.html","#/collection/motion"],["/branding/logo/Start%20Here.html","#/"],["/branding/Juliett%20Bravo%20-%20Approved%20Logo/Start%20Here.html","#/"]]){
+      await page.goto(base+old);assert.equal(new URL(page.url()).hash,hash);await page.waitForSelector(".side .brand");
+    }
+    await open("asset/logo.mark");await page.click('a[href*="#/document/"]');
+    await page.waitForFunction(()=>document.querySelector(".reference-document")?.contentDocument?.querySelector("#logos button"));
+    assert.equal(await page.$eval(".reference-document",e=>!!e.contentDocument.querySelector("nav")),false);
     await page.setViewport({width:390,height:844});await open("");
     await page.click(".menu");await page.click('.nav-item[href="#/collection/fonts"]');
     await page.waitForSelector(".asset-card");assert.equal(await page.$$(".asset-card").then(a=>a.length),3);

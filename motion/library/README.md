@@ -1,6 +1,6 @@
 # Motion Asset Library · V0.1
 
-Open **Motion Studio** in the Brand Studio directory. From `motion/`, run `npm ci` and `npm start`, then visit http://127.0.0.1:4317. The studio, CLI and agent API use the same manifest resolver, composition generator, pinned HyperFrames renderer and content-addressed render store. The earlier Remotion approval workbench is available at `/studies`.
+Open **Motion Studio** in the Brand Studio directory. From `motion/`, run `npm ci` and `npm start`, then visit http://127.0.0.1:4320/#/collection/motion. The studio, CLI and agent API use the same manifest resolver, composition generator, pinned HyperFrames renderer and content-addressed render store. The earlier Remotion approval workbench is available under **Remotion studies** in the sidebar.
 
 ## Library and identity
 
@@ -90,4 +90,4 @@ The opening hemisphere is chosen relative to the destination so every clip has a
 
 Land and boundaries are from Natural Earth, packaged by [World Atlas](https://github.com/topojson/world-atlas) at 1:50m. The offline picker contains 7,342 named places from [Natural Earth populated places](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places_simple.geojson). The local snapshot retains the name, region, country, latitude and longitude, sorted by population. Maps and place search work without an API key or network connection.
 
-Open [Film through the J](http://127.0.0.1:4320/#/asset/jb.brand.film-through-j.v1) in Motion graphics to preview, download or render the selected direction. Choose Video to mark for a closing or Mark to video for an opening. Both keep the footage playing forwards. Rebuild both silent 25 fps clips with `node demos/mark-studies/build.mjs` from the motion workspace.
+Open [Film through the J](http://127.0.0.1:4320/#/asset/jb.brand.film-through-j.v1) in Motion graphics to preview, download or render the selected direction. Choose Video to mark for a closing or Mark to video for an opening. In the editor, choose **Source → Solid colour** to replace the footage with any approved palette colour. Sea glass is the default solid. Both directions use a single animated J cutout over the solid B silhouette, with the same four-frame fade. Rebuild both silent 25 fps clips with `node demos/mark-studies/build.mjs` from the motion workspace.

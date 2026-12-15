@@ -1,12 +1,12 @@
 # Juliett Bravo Motion Studio
 
-The [HyperFrames asset library](library/README.md) is the primary workspace at the local server root. The Remotion comparison workbench below is available at [/studies](http://127.0.0.1:4317/studies).
+The [HyperFrames asset library](library/README.md) opens in the Brand Studio catalogue. The Remotion comparison workbench below is available at [Remotion studies](http://127.0.0.1:4320/#/tool/remotion).
 
 An approval workbench for three motion directions. Each direction includes the JB mark, wordmark, documentary title, chapter, location, technical reading, scene transition and closing signature. Each reel uses the same eight examples in that order.
 
 ## Local review
 
-Use Node 22.18 or later, npm and Chrome. From this directory run `npm ci` and `npm start`, then open http://127.0.0.1:4317/studies. Set `PORT` to change the local port or `CHROME_EXECUTABLE` to select an installed browser. The renderer uses installed Chrome on macOS and Remotion’s browser setup elsewhere. PNG sequence packaging uses the system `zip` executable.
+Use Node 22.18 or later, npm and Chrome. From this directory run `npm ci` and `npm start`, then open http://127.0.0.1:4320/#/tool/remotion. Set `PORT` to change the local port or `CHROME_EXECUTABLE` to select an installed browser. The renderer uses installed Chrome on macOS and Remotion’s browser setup elsewhere. PNG sequence packaging uses the system `zip` executable.
 
 Choose **Compare three** and scrub the common timeline. Each direction uses its own entry and exit defaults. Edit the selected direction in the inspector. A transparent composition previews over either the local coastal clip or a checkerboard. The preview plate is excluded from individual exports. Download a 960 × 540 H.264 demonstration reel from each direction card. The reels intentionally include the coastal plate.
 
@@ -38,7 +38,7 @@ The local server renders one job at a time. Downloads also remain in the ignored
 - `src/system.ts` holds direction and timing tokens, representative content, composition presets and output sizes.
 - `src/Scene.tsx` implements the shared frame-based motion, typography, masks and comparison reels.
 - `src/remotion.tsx` registers the 24 separately addressable compositions and three reels.
-- `src/App.tsx` supplies the Remotion Player, shared transport and inspector. The server in `scripts/studio.mjs` handles local downloads and render requests.
+- `../studio/tools/remotion/Studies.tsx` supplies the Remotion Player, shared transport and inspector. The server in `../studio/server.mjs` handles local downloads and render requests.
 - Palette and layout JSON are imported from the approved repository. The build stages the approved vectors, icons, font stylesheet, fonts, provisional waist-cut SVG and coastal test clip into an ignored render cache.
 - Run `npm run check` for TypeScript and `npm run demos` to regenerate the review reels. Run `npm test` with FFmpeg, FFprobe, zip and unzip installed to encode and inspect representative files. Verification includes decoding the VP9 alpha plane with libvpx.
 

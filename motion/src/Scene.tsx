@@ -11,8 +11,8 @@ import {
   useCurrentFrame,
   useVideoConfig,
 } from "remotion";
-import sounds from "../../branding/Juliett Bravo - Approved Logo/Colours/Soundings.json";
-import layout from "../../branding/Juliett Bravo - Approved Logo/Layout - provisional/Layout tokens.json";
+import sounds from "../../branding/logo/Colours/Soundings.json";
+import layout from "../../branding/logo/Layout - provisional/Layout tokens.json";
 import {
   defaults,
   directions,

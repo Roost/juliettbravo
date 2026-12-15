@@ -10,11 +10,21 @@ test("stable IDs and separate collections",()=>{
     assert.equal(assets.filter(a=>a.collection===c).length,count,c);
   assert.equal(assets.filter(a=>a.id.startsWith("icon.")).length,113);
 });
+test("retired brand studies are absent from browsing and discovery",()=>{
+  assert(!collections.some(c=>["archive","studies"].includes(c.id)));
+  assert(!assets.some(a=>["archive","studies"].includes(a.collection) || /^(wip|typefaces|graphic-language|iconography)\//.test(a.id)));
+});
 test("asset files, previews, tools and variants resolve",()=>{
   for(const a of assets){
     for(const url of [...a.files.map(f=>f.url),...(a.variants||[]).map(v=>v.url),a.preview,a.video,a.tool].filter(Boolean)){
-      const pathname=decodeURIComponent(new URL(url,"http://localhost").pathname);
-      if(pathname==="/globe"){assert.equal(a.id,"jb.navigation.animated-globe-journey.v1");continue;}
+      const target=new URL(url,"http://localhost");
+      let pathname=decodeURIComponent(target.pathname);
+      if(target.hash.startsWith("#/tool/")){assert.equal(target.hash,"#/tool/globe");continue;}
+      if(target.hash.startsWith("#/social-editor/")){assert.equal(decodeURIComponent(target.hash.slice("#/social-editor/".length)),a.id);continue;}
+      if(target.hash.startsWith("#/edit/")){assert.equal(decodeURIComponent(target.hash.slice(7)),a.id);continue;}
+      if(target.hash.startsWith("#/document/")){
+        pathname=decodeURIComponent(new URL(decodeURIComponent(target.hash.slice(11)),target.origin).pathname);
+      }
       let rel=pathname.slice(1);
       if(rel.startsWith("library/files/"))rel=rel.replace("library/files/","motion/exports/library/");
       else if(!rel.startsWith("branding/")&&!rel.startsWith("motion/"))rel="motion/"+rel;

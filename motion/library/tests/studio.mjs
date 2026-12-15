@@ -3,7 +3,7 @@ import fs from "node:fs";
 import path from "node:path";
 import os from "node:os";
 import puppeteer from "puppeteer-core";
-const origin = "http://127.0.0.1:" + (process.env.PORT || 4317);
+const origin = "http://127.0.0.1:" + (process.env.PORT || 4320);
 const chromeRoot = path.join(
   os.homedir(),
   ".cache/hyperframes/chrome/chrome-headless-shell"
@@ -26,18 +26,14 @@ const browser = await puppeteer.launch({
 try {
   const page = await browser.newPage();
   await page.setViewport({ width: 1440, height: 960 });
-  await page.goto(origin);
-  await page.waitForSelector("#studio:not([hidden])");
-  await page.waitForFunction(
-    () => document.querySelector("#frame").contentWindow?.jbSeek
-  );
+  await page.goto(origin+"/#/collection/motion");
+  await page.waitForSelector('.filters input');
+  await page.type('.filters input',"destination label");
+  await page.click('.asset-card[href="#/asset/jb.location.lower-third.v1"]');
+  await page.waitForSelector('.action[href*="#/edit/"]');
+  await page.click('.action[href*="#/edit/"]');
+  await page.waitForFunction(()=>document.querySelector("#frame")?.contentWindow?.jbSeek);
   await page.screenshot({path:path.join(os.tmpdir(),"juliett-bravo-studio-review.png")});
-  await page.type("#query", "destination label");
-  await page.waitForFunction(() =>
-    document
-      .querySelector("#items button")
-      ?.textContent.includes("Location lower third")
-  );
   await page.click("#safe");
   await page.click("#play");
   await page.waitForFunction(

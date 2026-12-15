@@ -4,7 +4,7 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "start": "node scripts/studio.mjs",
+    "start": "node ../studio/server.mjs",
     "demos": "node scripts/demos.mjs",
     "check": "tsc --noEmit",
     "test": "npm run library:test && node scripts/verify.mjs",

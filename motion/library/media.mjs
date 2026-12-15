@@ -4,7 +4,7 @@ import { createHash } from "node:crypto";
 import { XMLParser, XMLValidator } from "fast-xml-parser";
 import { root, brand } from "./catalog.mjs";
 export const mediaDir = path.join(root, "exports/library-media");
-const refs = path.join(brand, "Juliett Bravo - Imagery Study/References");
+const refs = path.join(brand, "imagery/References");
 export function mediaFile(key) {
   if (
     ["builtin:coast", "builtin:coast-treatment", "builtin:harbour"].includes(

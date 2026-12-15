@@ -7,7 +7,7 @@ export const root = path.resolve(
 export const cache = path.join(root, ".cache");
 export const publicDir = path.join(cache, "public");
 const branding = path.resolve(root, "../branding");
-const approved = path.join(branding, "Juliett Bravo - Approved Logo");
+const approved = path.join(branding, "logo");
 export async function assets() {
   await mkdir(publicDir, { recursive: true });
   // Transient render inputs. The approved repository is the only editable source.
@@ -24,7 +24,7 @@ export async function assets() {
   await cp(
     path.join(
       branding,
-      "Juliett Bravo - Iconography Study/Coastal motion test.webm"
+      "imagery/Coastal motion test.webm"
     ),
     path.join(publicDir, "coast.webm")
   );

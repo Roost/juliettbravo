@@ -2,7 +2,7 @@
 name: juliett-bravo-motion
 description: Discover, customise, locally render and verify Juliett Bravo branded video graphics. Use for Juliett Bravo passage maps, overlays, titles, motion identity and episode asset batches.
 ---
-Read the brand directory in `branding/Juliett Bravo - Approved Logo/Start Here.html`, its layout notes and `motion/library/README.md`. Run commands from `motion/`. The brand name has two Ts in Juliett.
+Read the brand directory in `branding/logo/Start Here.html`, its layout notes and `motion/library/README.md`. Run commands from `motion/`. The brand name has two Ts in Juliett.
 
 1. Search by purpose with `./jb-motion search "destination label"`. Prefer an approved matching preset when available. Check status and version. The initial collection is in preview pending review.
 2. Use `./jb-motion inspect ID` and `./jb-motion params ID`. The manifest lists dependencies, type, editorial placement, restrictions, defaults and the complete schema.

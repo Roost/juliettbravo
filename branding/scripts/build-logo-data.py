@@ -3,7 +3,7 @@ import json
 import struct
 from pathlib import Path
 
-brand = Path(__file__).resolve().parents[1] / "Juliett Bravo - Approved Logo"
+brand = Path(__file__).resolve().parents[1] / "logo"
 logos = {}
 for svg in sorted((brand / "Vectors").glob("Juliett-Bravo-*-Black.svg")):
     png = brand / "Images" / svg.with_suffix(".png").name

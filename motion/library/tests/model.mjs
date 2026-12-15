@@ -99,3 +99,8 @@ for (const [latitude,longitude] of [[90,180],[-90,-180],[0,0]]) {
 for (const input of [{latitude:90.01},{longitude:-181},{title:""},{zoom:0},{background:"clear"},{duration:1}]) {
   assert.throws(()=>configure(globeId,input));
 }
+
+const filmId="jb.brand.film-through-j.v1";
+assert.equal(configure(filmId).sourceMode,"Coastal footage");
+assert.equal(configure(filmId,{sourceMode:"Solid colour"}).solidColour,"Sea glass");
+assert.throws(()=>configure(filmId,{solidColour:"Orange"}));

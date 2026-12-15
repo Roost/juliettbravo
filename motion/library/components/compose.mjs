@@ -12,6 +12,7 @@ import {
   get,
 } from "../catalog.mjs";
 import { contourFor, strokeArt } from "./contour.mjs";
+import {filmHTML} from "./film.mjs";
 import { globeComposition } from "./globe/composition.mjs";
 import { geometry, mediaFile } from "../media.mjs";
 const escape = (v) =>
@@ -147,6 +148,10 @@ export function composition(id, input, size = "hd", fps = 25) {
     throw Error("Unsupported size or frame rate");
   const [w, h] = delivery.sizes[size];
   if (m.preset === "film") {
+    if (p.sourceMode === "Solid colour") {
+      const html = filmHTML({opening:p.style==="Mark to video",width:w,height:h,duration:p.duration,colour:palette[p.solidColour]});
+      return {html,files:{"gsap.js":path.join(root,"node_modules/gsap/dist/gsap.min.js")},params:p};
+    }
     const clip = m.variants.find(v => v.style === p.style);
     const html = `<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0}video{width:100%;height:100%;object-fit:cover}</style></head><body>
       <main id="main" data-composition-id="main" data-width="${w}" data-height="${h}" data-start="0" data-duration="${p.duration}" style="width:${w}px;height:${h}px">
