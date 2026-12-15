@@ -20,5 +20,6 @@
  ["brand.close","Closing logo animation","identity","close","Until the next passage","",["outro","closing signature"]],
  ["youtube.end-screen","YouTube end screen","endcard","youtube","Continue the journey","Next story",["video end slate","end screen"]],
  ["social.subtle-subscribe-animation","Subtle subscribe animation","identity","subscribe","Subscribe","Subscribed",["YouTube subscriber","subscribe like and bell","thumbs up","notifications","channel CTA"]],
+ ["social.youtube-qr-corner","YouTube QR corner","identity","qr-corner","Like and subscribe","",["QR code","phone scan","YouTube subscription","corner call to action"]],
  ["social.vertical-title","Vertical social media title","title","social","The first watch","Passage notes",["Reel title","Shorts title","vertical intro"]]
 ]

@@ -1,5 +1,6 @@
 # Changelog
 
+- Added a four-corner YouTube QR overlay with local link encoding and QR image import.
 - Added the centred YouTube subscribe, like and notification bell overlay to the Social media register.
 
 ## 0.1.0 · creative review

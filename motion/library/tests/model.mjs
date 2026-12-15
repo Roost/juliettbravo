@@ -1,13 +1,23 @@
 import assert from "node:assert/strict";
 import { assets, active, configure, search } from "../catalog.mjs";
+import { composition } from "../components/compose.mjs";
 import { parseTrack } from "../media.mjs";
-assert.equal(active.length, 22);
+assert.equal(active.length, 23);
 assert.equal(new Set(assets.map((m) => m.id)).size, assets.length);
 for (const m of active) {
   for (const style of m.schema.properties.style.enum)
     assert.doesNotThrow(() => configure(m.id, { style }));
   assert.deepEqual(configure(m.id, m.defaults), configure(m.id));
 }
+const cornerId = "jb.social.youtube-qr-corner.v1";
+assert.equal(configure(cornerId).title, "Like and subscribe");
+assert.equal(configure(cornerId).position, "top left");
+assert.match(composition(cornerId, {}).html, /class="qr-placeholder"/);
+const configuredCorner = composition(cornerId, {destination:"https://youtu.be/example", position:"bottom right", subtitle:"Old caption"});
+assert.doesNotMatch(configuredCorner.html, /Old caption|qr-mark|qr-note/);
+assert.match(configuredCorner.html, /class="qr-tile"><svg/);
+assert.throws(() => configure(cornerId, {destination:"https://youtube.com.example.org/"}));
+assert.throws(() => configure(cornerId, {qrImage:"../code.png"}));
 for (const q of [
   "destination label",
   "geographical lower third",

@@ -322,3 +322,31 @@ body {
 .confirmed, .active-thumb, .active-bell { opacity: 0; }
 .active-thumb, .active-bell { color: var(--accent); }
 .active-thumb, .active-bell path:first-child { fill: currentColor; }
+
+#stage.preset-qr-corner {
+  top: 0 !important;
+  bottom: 0 !important;
+  padding: clamp(20px, 16rem, 50px);
+}
+.qr-card {
+  width: 134.4rem;
+}
+.qr-tile {
+  display: grid;
+  place-items: center;
+  aspect-ratio: 1;
+  background: white;
+  color: #192c2d;
+}
+.qr-tile svg, .qr-tile img { width: 100%; height: 100%; display: block; }
+.qr-tile svg { shape-rendering: crispEdges; }
+.qr-tile img { padding: 8%; object-fit: contain; image-rendering: pixelated; }
+.qr-placeholder { font: 500 18rem/1.2 Inter, sans-serif; text-align: center; }
+.qr-title {
+  margin-top: 8.4rem;
+  color: var(--text);
+  font: 700 27rem/1.03 Inter, sans-serif;
+  text-align: center;
+  overflow-wrap: anywhere;
+  text-shadow: 0 1rem 2rem rgb(0 0 0 / 75%);
+}

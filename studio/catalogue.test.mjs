@@ -6,7 +6,7 @@ const {assets,collections}=catalogue();
 test("stable IDs and separate collections",()=>{
   assert.equal(new Set(assets.map(a=>a.id)).size,assets.length);
   for(const c of collections)assert(assets.some(a=>a.collection===c.id),c.id);
-  for(const [c,count] of [["logos",4],["fonts",3],["motion",153],["apparel",7]])
+  for(const [c,count] of [["logos",4],["fonts",3],["motion",154],["apparel",7]])
     assert.equal(assets.filter(a=>a.collection===c).length,count,c);
   assert.equal(assets.filter(a=>a.id.startsWith("icon.")).length,113);
 });

@@ -15,7 +15,7 @@ assert.equal(
   JSON.parse(call("search", "destination label"))[0].id,
   "jb.location.lower-third.v1"
 );
-assert.equal(JSON.parse(call("list", "--status", "preview")).length, 22);
+assert.equal(JSON.parse(call("list", "--status", "preview")).length, 23);
 assert.equal(
   JSON.parse(
     call(

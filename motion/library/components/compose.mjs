@@ -1,3 +1,4 @@
+import qrcode from "qrcode-generator";
 import path from "node:path";
 import fs from "node:fs";
 import {
@@ -38,6 +39,18 @@ const brandInk = (preset) =>
 const icon = () => ink("icon.svg", "icon");
 const eye = (p) => text("subtitle", p, "eyebrow");
 function signature(p, m) {
+  if (m.preset === "qr-corner") {
+    let tile = '<span class="qr-placeholder">QR<br>pending</span>';
+    if (p.qrImage) {
+      tile = `<img src="assets/qrImage${path.extname(p.qrImage)}" alt="Supplied QR code">`;
+    } else if (p.destination) {
+      const code = qrcode(0, "M");
+      code.addData(new URL(p.destination).href);
+      code.make();
+      tile = code.createSvgTag({cellSize: 1, margin: 4, scalable: true});
+    }
+    return `<div class="qr-card"><div class="qr-tile">${tile}</div>${text("title",p,"qr-title")}</div>`;
+  }
   if (m.preset === "subscribe") {
     const thumb = "M3 10h3v10H3z M9 10l4-6c.8-1.2 2.5-.7 2.3 1L14.7 9H19a2 2 0 0 1 2 2.4l-1.4 6.8a2 2 0 0 1-2 1.6H9z";
     const bell = "M5 17c2-2 2-3.6 2-6a5 5 0 0 1 10 0c0 2.4 0 4 2 6z M10 20q2 2 4 0";
@@ -214,7 +227,7 @@ export function composition(id, input, size = "hd", fps = 25) {
     files["fonts/" + font] = path.join(approved, "Fonts", font);
   if (p.icon)
     files["icon.svg"] = path.join(approved, "Icons/SVG", p.icon + ".svg");
-  for (const key of ["before", "after"])
+  for (const key of ["before", "after", "qrImage"])
     if (p[key])
       files[key + path.extname(mediaFile(p[key]))] = mediaFile(p[key]);
   const scale = Math.min(w, h) / 540;
@@ -236,7 +249,7 @@ export function composition(id, input, size = "hd", fps = 25) {
     p.background === "solid" ? "var(--bg)" : "transparent"
   }"><section id="asset" class="clip" data-start="0" data-duration="${
     p.duration
-  }" data-track-index="1" data-track-kind="graphics">${!full && !compact && m.preset !== "subscribe" ? strokeArt(curve) : ""}<div id="stage" class="${
+  }" data-track-index="1" data-track-kind="graphics">${!full && !compact && !["subscribe","qr-corner"].includes(m.preset) ? strokeArt(curve) : ""}<div id="stage" class="${
     full ? "full" : "safe"
   } component-${m.component} preset-${m.preset} ${w < h ? "vertical" : ""}">
  <div id="object" class="${

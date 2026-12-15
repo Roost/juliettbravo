@@ -44,6 +44,7 @@
     entry = c.entry,
     end = Math.max(entry, c.duration - c.exit - 1 / c.fps);
   const w = object.offsetWidth, h = object.offsetHeight;
+  if (c.preset === "qr-corner") object.style.transformOrigin = c.position;
   if (c.preset === "counter") object.style.minWidth = w + "px";
   // Sweep a single cubic past the frame. The overscan covers every corner at hold.
   function boundary(q, direction = c.curve.direction, finish = 1.38) {
@@ -76,7 +77,9 @@
   const progress = { in: 0, out: 0 };
   function paint() {
     const q = progress.in * (1 - progress.out);
-    if (c.component === "transition") {
+    if (c.preset === "qr-corner") {
+      object.style.transform = "scale(" + q + ")";
+    } else if (c.component === "transition") {
       const shutter = object.firstElementChild;
       const direction = (c.curve.direction + (s.axis === "y" ? 1 : s.mask === "register" ? 2 : 0)) % 4;
       const cut = boundary(q, direction);

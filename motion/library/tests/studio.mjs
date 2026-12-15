@@ -92,7 +92,7 @@ try {
     assert(fits,"Long international title exceeded safe area in "+size);
   }
   const result = await fetch(origin + "/library/api/index");
-  assert.equal((await result.json()).assets.length, 153);
+  assert.equal((await result.json()).assets.length, 154);
   console.log(
     "Browser review passed. Search, actual preview, transport, international copy, exact backward seek, local export, download and history."
   );

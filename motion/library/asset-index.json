@@ -1386,6 +1386,21 @@
       "inspect": "jb-motion inspect jb.social.subtle-subscribe-animation.v1"
     },
     {
+      "id": "jb.social.youtube-qr-corner.v1",
+      "name": "YouTube QR corner",
+      "category": "Social media",
+      "status": "preview",
+      "component": "identity",
+      "aliases": [
+        "QR code",
+        "phone scan",
+        "YouTube subscription",
+        "corner call to action"
+      ],
+      "preview": "library/previews/social.youtube-qr-corner.mp4",
+      "inspect": "jb-motion inspect jb.social.youtube-qr-corner.v1"
+    },
+    {
       "id": "jb.social.follow-animation.v1",
       "name": "Follow animation",
       "category": "Social media",

@@ -226,7 +226,7 @@ export function mountEditor(host, requested, direction) {
       );
       if (k === "treatment") parent.append(colours);
       if (k === "measurements") label.className = "wide";
-      if (["before", "after", "track"].includes(k)) {
+      if (["before", "after", "track", "qrImage"].includes(k)) {
         const upload = element("input");
         upload.type = "file";
         upload.accept = k === "track" ? ".gpx,.geojson" : ".jpg,.jpeg,.png";

@@ -121,7 +121,7 @@ function manifest(row, category) {
   const id = "jb." + slug + ".v1";
   const overlay =
     ["label", "metrics", "annotation", "transition"].includes(component) ||
-    ["icon", "subscribe"].includes(preset);
+    ["icon", "subscribe", "qr-corner"].includes(preset);
   const styles = [
     "mark",
     "wordmark",
@@ -139,7 +139,7 @@ function manifest(row, category) {
       ? tokens.duration.transition
       : preset === "sting"
       ? 2
-      : preset === "youtube"
+      : ["youtube", "qr-corner"].includes(preset)
       ? 8
       : 4;
   const properties = {
@@ -232,13 +232,21 @@ function manifest(row, category) {
   if (properties.subtitle || ["metrics", "route"].includes(component)) properties.secondaryColour = colourChoice("Secondary text colour");
   if (properties.icon) properties.iconColour = colourChoice("Icon colour");
   if (["label", "metrics", "annotation", "comparison"].includes(component)) properties.panelColour = colourChoice("Panel or caption colour");
-  if (preset === "subscribe") {
+  if (["subscribe", "qr-corner"].includes(preset)) {
     delete properties.curveVariation;
     delete properties.lineWeight;
     delete properties.alignment;
     properties.position.default = "centre";
     properties.panelColour = colourChoice("Panel colour");
     properties.iconColour = colourChoice("Icon colour");
+  }
+  if (preset === "qr-corner") {
+    properties.position = choice(["top left","top right","bottom left","bottom right"], "top left");
+    properties.destination = {...string("", 180), title:"YouTube channel or video URL"};
+    properties.qrImage = {type:"string", default:"", pattern:"^(?:|[a-f0-9]{64}\\.(?:png|jpg))$", title:"Supplied QR image (overrides URL)"};
+    delete properties.iconColour;
+    delete properties.panelColour;
+    delete properties.accentColour;
   }
   if (component === "globe") {
     for (const key of ["position","alignment","curveVariation","lineWeight","treatment","backgroundColour","accentColour","textColour"]) delete properties[key];
@@ -279,7 +287,7 @@ function manifest(row, category) {
   const base = "library/previews/" + slug;
   const usage = preset === "subscribe"
     ? "Centre over a quiet shot on an upper video track. The mark introduces the subscription prompt, then the thumbs-up and notification bell activate in sequence."
-    : placement[component];
+    : preset === "qr-corner" ? "Place over footage. Enter a YouTube link or upload a QR image. Leave the code visible while viewers scan." : placement[component];
   const variants = film ? properties.style.enum.map((style,i) => {
     const stem = "demos/mark-studies/" + (i ? "mark-to-video" : "window");
     return {style,preview:stem+".mp4",thumbnail:stem+".jpg"};
@@ -447,6 +455,10 @@ export function configure(id, input = {}) {
   if (!input || typeof input !== "object" || Array.isArray(input))
     throw Error("Parameters must be a JSON object");
   const p = { ...m.defaults, ...input };
+  if (m.preset === "qr-corner") {
+    // Accept configurations saved with the original two-line card.
+    for (const key of ["subtitle","secondaryColour","panelColour","accentColour"]) delete p[key];
+  }
   if (m.preset !== "film" && input.style && input.style !== m.defaults.style) {
     const style = tokens.styles[p.style];
     if (!style) throw Error("Unknown motion style");
@@ -480,6 +492,12 @@ export function configure(id, input = {}) {
     throw Error("A recorded track must reference imported GPX or GeoJSON");
   const check = validators.get(id);
   if (!check(p)) throw Error(ajv.errorsText(check.errors));
+  if (m.preset === "qr-corner" && p.destination) {
+    let url;
+    try { url = new URL(p.destination); } catch {}
+    if (!url || url.protocol !== "https:" || !["youtube.com","www.youtube.com","m.youtube.com","youtu.be"].includes(url.hostname) || url.username || url.password || url.port)
+      throw Error("Enter an HTTPS YouTube channel or video URL");
+  }
   return p;
 }
 export function search(query = "", category = "") {
