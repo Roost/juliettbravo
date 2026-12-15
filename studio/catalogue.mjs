@@ -90,7 +90,7 @@ export function catalogue() {
   const presets=json("motion/library/asset-index.json").assets;
   for(const m of presets){
     const url=m.preview?"/"+m.preview:null;
-    add("motion",m.id,m.name,title(m.status),url?[file(url,"Download preview MP4")]:[],{group:m.category,tags:m.aliases.join(" "),preview:url?.replace(/\.mp4$/,".jpg"),video:url,tool:url?"/motion/library/studio/index.html?asset="+encodeURIComponent(m.id):null,toolName:"Configure and render"});
+    add("motion",m.id,m.name,title(m.status),url?[file(url,"Download preview MP4")]:[],{group:m.category,tags:m.aliases.join(" "),preview:url?.replace(/\.mp4$/,".jpg"),video:url,tool:m.component==="globe"?"/globe":url?"/motion/library/studio/index.html?asset="+encodeURIComponent(m.id):null,toolName:m.component==="globe"?"Open globe builder":"Configure and render"});
   }
   for(const [folder,prefix] of [["motion/library/previews","/library/previews/"],["motion/demos","/demos/"],["motion/exports","/exports/"]]){
     const dir=path.join(root,folder);

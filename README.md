@@ -9,6 +9,10 @@ npm run studio
 
 Open [Brand Studio](http://127.0.0.1:4320). The server listens on the loopback interface. Set `PORT` to use another port. To use the original offline handover, open [the brand directory](branding/index.html). The standalone Motion Studio command and its port are documented in [the motion guide](motion/library/README.md).
 
+## Globe location videos
+
+Open the [globe builder](http://127.0.0.1:4320/globe) to choose a destination, preview a rotating globe zoom and render a local video for editing. Type a place name and click a suggestion, or use the arrow keys and Enter. Selecting a place fills in the title, latitude and longitude. You can also enter coordinates directly. The [motion guide](motion/library/README.md#globe-builder) includes the equivalent CLI command and map sources.
+
 ## Initial testing
 
 - Open **Icons**, search for “direction of travel”, inspect the compass and download its SVG. The collection search stays within icons. The search at the top of the site searches all collections and groups matches by type.

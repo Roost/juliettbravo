@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { assets, active, configure, search } from "../catalog.mjs";
 import { parseTrack } from "../media.mjs";
-assert.equal(active.length, 20);
+assert.equal(active.length, 21);
 assert.equal(new Set(assets.map((m) => m.id)).size, assets.length);
 for (const m of active) {
   for (const style of m.schema.properties.style.enum)
@@ -89,4 +89,13 @@ for (const profile of profiles) {
     assert.equal(art.match(/<path /g).length, 1);
     assert.match(art, /fill="none" stroke="currentColor" vector-effect="non-scaling-stroke"/);
   }
+}
+
+const globeId="jb.navigation.animated-globe-journey.v1";
+assert.equal(search("globe builder")[0].id,globeId);
+for (const [latitude,longitude] of [[90,180],[-90,-180],[0,0]]) {
+  assert.equal(configure(globeId,{latitude,longitude}).latitude,latitude);
+}
+for (const input of [{latitude:90.01},{longitude:-181},{title:""},{zoom:0},{background:"clear"},{duration:1}]) {
+  assert.throws(()=>configure(globeId,input));
 }

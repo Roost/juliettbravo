@@ -15,6 +15,7 @@
  ["icon.reveal","Icon reveal","identity","icon","Passage notes","",["animated pictogram"]],
  ["annotation.arrow","Animated arrow","annotation","arrow","Cooling water inlet","",["technical annotation arrow","pointer"]],
  ["comparison.before-after","Before-and-after reveal","comparison","wipe","Before","After",["image comparison","refit reveal"]],
+ ["navigation.animated-globe-journey","Animated globe journey","globe","globe","Cape Town","",["globe builder","location zoom","world globe","fly to coordinates"]],
  ["passage.map","Animated passage map","route","map","Passage sketch","Illustrative route",["GPS route","GPX","GeoJSON","voyage map"]],
  ["brand.close","Closing logo animation","identity","close","Until the next passage","",["outro","closing signature"]],
  ["youtube.end-screen","YouTube end screen","endcard","youtube","Continue the journey","Next story",["video end slate","end screen"]],

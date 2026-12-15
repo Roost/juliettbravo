@@ -17,6 +17,7 @@
     "annotation": "Technical pointer",
     "comparison": "Media comparison",
     "route": "Passage diagram",
+    "globe": "Rotating globe",
     "endcard": "End screen layout"
   },
   "assets": [
@@ -596,10 +597,15 @@
       "id": "jb.navigation.animated-globe-journey.v1",
       "name": "Animated globe journey",
       "category": "Navigation and passage making",
-      "status": "planned",
-      "component": "route",
-      "aliases": [],
-      "preview": null,
+      "status": "preview",
+      "component": "globe",
+      "aliases": [
+        "globe builder",
+        "location zoom",
+        "world globe",
+        "fly to coordinates"
+      ],
+      "preview": "library/previews/navigation.animated-globe-journey.mp4",
       "inspect": "jb-motion inspect jb.navigation.animated-globe-journey.v1"
     },
     {

@@ -1,3 +1,6 @@
+import {destinationPicker} from "./globe-picker.js";
+const globeBuilder = location.pathname === "/globe";
+const globeId = "jb.navigation.animated-globe-journey.v1";
 const $ = (id) => document.getElementById(id);
 const element = (tag, content) => {
   const e = document.createElement(tag);
@@ -104,6 +107,7 @@ async function refresh() {
   }
 }
 function schedule() {
+  if(asset?.component === "globe") $("result").replaceChildren();
   stop();
   revision++;
   clearTimeout(timer);
@@ -136,6 +140,11 @@ const names = {
   style: "Motion direction",
 };
 function setParam(k, val) {
+  if(asset.component === "globe" && ["latitude","longitude","title"].includes(k)){
+    const search=$("params").elements.namedItem("placeSearch");
+    search.value="";
+    search.dispatchEvent(new Event("input"));
+  }
   params[k] = val;
   if (["entry", "exit", "hold"].includes(k))
     params.duration = +(params.entry + params.hold + params.exit).toFixed(4);
@@ -160,10 +169,22 @@ function setParam(k, val) {
 function form() {
   const parent = $("params");
   parent.replaceChildren();
+  if (asset.component === "globe") {
+    destinationPicker(parent, values => {
+      Object.assign(params,values);
+      for (const [name,value] of Object.entries(values)) parent.elements.namedItem(name).value=value;
+      schedule();
+    });
+  }
   const colours = element("details");
   colours.className = "wide";
   colours.append(element("summary", "Customise colours"));
-  for (const [k, s] of Object.entries(asset.schema.properties)) {
+  const properties=asset.schema.properties;
+  const keys=asset.component==="globe"
+    ? ["title","latitude","longitude","zoom","duration","entry","hold","exit"]
+    : Object.keys(properties);
+  for (const k of keys) {
+    const s=properties[k];
     let control;
     if (s.enum) control = select(s.enum, params[k], (v) => setParam(k, v));
     else if (s.type === "array") {
@@ -278,7 +299,7 @@ function current() {
   size = m.recommendedSize;
   fps = index.delivery.defaultFps;
   format = params.background === "clear" ? "mov" : "mp4";
-  clock = params.duration * 0.5;
+  clock = asset.component === "globe" ? 0 : params.duration * 0.5;
   $("manifest").textContent = JSON.stringify(m, null, 2);
   form();
   deliveryForm();
@@ -296,7 +317,7 @@ function current() {
         v,
         element(
           "p",
-          {
+          m.component==="globe" ? "Full globe to a regional destination." : {
             "Waist Cut":
               "An off-centre curve of uniform thickness draws through the frame. Try a fine stroke for a quiet caption or a broader one for a title.",
             "Tidal Return":
@@ -347,6 +368,7 @@ function offered(r, parent) {
   );
 }
 async function generate() {
+  if (asset.component==="globe" && !$("params").reportValidity()) return;
   $("render").disabled = true;
   try {
     const job = await api("render", {
@@ -450,11 +472,24 @@ async function start() {
   };
   $("launcher").hidden = true;
   $("studio").hidden = false;
-  const requested = new URLSearchParams(location.search).get("asset");
+  const requested = globeBuilder ? globeId : new URLSearchParams(location.search).get("asset");
+  if (globeBuilder) {
+    document.title="Globe builder · Juliett Bravo";
+    document.body.classList.add("globe-builder");
+    document.querySelector(".mast h1").textContent="Globe builder";
+    document.querySelector("header nav").replaceChildren(link("Brand library", "/"),link("Motion library","/motion/library/studio/index.html"));
+    $("register-pane").hidden=true;
+    $("globe-pane").hidden=false;
+    $("params").previousElementSibling.hidden=true;
+    $("globe-settings").append($("params"));
+    $("variants").previousElementSibling.hidden=true;
+    $("variants").hidden=true;
+    $("render").textContent="Render video";
+  }
   asset = index.assets.find(m => m.id === requested && m.preset)
     ?? index.assets.find(m => m.id === "jb.location.lower-third.v1");
-  $("footage").checked = true;
-  $("plate").style.display = "block";
+  $("footage").checked = !globeBuilder;
+  $("plate").style.display = globeBuilder ? "none" : "block";
   current();
   await list();
 }

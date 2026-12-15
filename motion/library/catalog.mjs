@@ -92,6 +92,7 @@ export const groups = {
   annotation: "Technical pointer",
   comparison: "Media comparison",
   route: "Passage diagram",
+  globe: "Rotating globe",
   endcard: "End screen layout",
 };
 const placement = {
@@ -109,6 +110,7 @@ const placement = {
     "Overlay the shot and align the pointer target to the detail. Target coordinates are relative to the canvas.",
   comparison:
     "Supply both local photographs. Place the comparison on the primary video track.",
+  globe: "Start with the whole globe, then rotate and zoom to a named destination. Use the full-frame clip as a location introduction.",
   route:
     "Use as an editorial passage diagram. Supply a recorded track or retain the illustrative label.",
   endcard:
@@ -230,6 +232,20 @@ function manifest(row, category) {
   if (properties.subtitle || ["metrics", "route"].includes(component)) properties.secondaryColour = colourChoice("Secondary text colour");
   if (properties.icon) properties.iconColour = colourChoice("Icon colour");
   if (["label", "metrics", "annotation", "comparison"].includes(component)) properties.panelColour = colourChoice("Panel or caption colour");
+  if (component === "globe") {
+    for (const key of ["position","alignment","curveVariation","lineWeight","treatment","backgroundColour","accentColour","textColour"]) delete properties[key];
+    Object.assign(properties, {
+      background:choice(["solid"],"solid"),
+      title:{...string(title,100),title:"Destination label",minLength:1},
+      latitude:number(-90,90,-33.91806),
+      longitude:number(-180,180,18.43304),
+      zoom:{...number(2,48,16),title:"Arrival zoom (×)"},
+      duration:number(2,30,7),
+      entry:{...number(.05,8,.7),title:"Opening hold (s)"},
+      hold:{...number(.1,30,5.1),title:"Camera movement (s)"},
+      exit:{...number(.05,8,1.2),title:"Arrival hold (s)"},
+    });
+  }
   const schema = { type: "object", additionalProperties: false, properties };
   const defaults = Object.fromEntries(
     Object.entries(properties).map(([k, v]) => [k, v.default])
@@ -278,8 +294,8 @@ function manifest(row, category) {
     resolutions: delivery.sizes,
     frameRates: delivery.fps,
     formats: delivery.formats,
-    transparency: true,
-    duration: { minimum: 0.6, maximum: 30, recommended: duration },
+    transparency: component !== "globe",
+    duration: { minimum: properties.duration.minimum, maximum: 30, recommended: defaults.duration },
     safeArea: tokens.safe,
     usage: placement[component],
     type:
@@ -291,7 +307,7 @@ function manifest(row, category) {
         ? "overlay"
         : "full-screen",
     limitations:
-      component === "route"
+      component === "globe" ? ["Regional coastlines and country boundaries from Natural Earth at 1:50m. For storytelling only."] : component === "route"
         ? [
             "Offline route diagram. Geographic projection is approximate. Storytelling only.",
           ]
@@ -430,7 +446,7 @@ export function configure(id, input = {}) {
     (input.hold !== undefined && Math.abs(hold - input.hold) > 0.001)
   )
     throw Error("Duration must equal entry + hold + exit");
-  p.hold = Math.max(0, hold);
+  p.hold = Math.max(0, m.component === "globe" ? Number(hold.toFixed(6)) : hold);
   if (p.track === "illustrative" && p.trackKind === "Recorded")
     throw Error("A recorded track must reference imported GPX or GeoJSON");
   const check = validators.get(id);

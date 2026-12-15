@@ -4,7 +4,7 @@ Open **Motion Studio** in the Brand Studio directory. From `motion/`, run `npm c
 
 ## Library and identity
 
-The register contains 153 entries across ten editorial categories. Twenty are implemented preview presets. Nine underlying component families handle identity, editorial type, captions, metrics, transitions, annotations, media comparison, passage diagrams and end cards. The remaining entries reserve future work. The technical metric component accepts supplied readings in different units, so future RPM, depth and electrical presets can share one implementation.
+The register contains 153 entries across ten editorial categories. Twenty-one are implemented preview presets, including the globe builder. Ten underlying component families handle identity, editorial type, captions, metrics, transitions, annotations, media comparison, passage diagrams, globe flights and end cards. The remaining entries reserve future work. The technical metric component accepts supplied readings in different units, so future RPM, depth and electrical presets can share one implementation.
 
 The working motion language is **Waist Cut**. Its updated motion study uses a single off-centre curve of uniform thickness with a long approach and a shorter release. A title carries a margin-length stroke, while a location or metric panel uses a small signature beneath its content. Transitions and comparison plates share a smoothly bowed edge. A recorded track keeps its supplied coordinates. **Curve variation** selects a repeatable alternative from 0 to 4; each asset starts at its own point in the set. **Line weight** offers Preset, Fine, Medium and Broad. **Tidal Return** uses a quiet vertical settle for observational storytelling. Its longer entry suits longer shots. **Fixed Bearing** uses a short lateral lock and staggered type, useful for engineering material. Frequent use can dominate a personal story. Review the mark, wordmark, story title, both lower thirds and principal transition in all three styles.
 
@@ -75,3 +75,17 @@ All twenty default compositions passed the framework audit. The [audit report](t
 ### Customise colours
 
 Choose a treatment, then open **Customise colours** in the configuration form. Each role accepts a named colour from the approved Soundings palette. Set it back to **Treatment default** to follow the selected treatment again. The location lower third exposes separate canvas, panel, primary text, secondary text, icon and graphic accent controls. A clear background keeps the canvas transparent while the panel retains its own colour. For example, add `"iconColour": "Currant Pink"` and `"secondaryColour": "Pale brass"` to the location JSON for the same result through the CLI.
+
+## Globe builder
+
+Open **Globe builder** in the Brand Studio sidebar. Search for a city or town and select the intended region, or enter the label, latitude and longitude directly in signed decimal degrees (south and west are negative). Adjust the arrival zoom, opening hold, movement and arrival hold. Play or scrub the same deterministic composition used for export. Choose **Render video**, then download the MP4 from the result. Previous renders includes the saved clips and their configurations.
+
+The default Cape Town clip is seven seconds, Full HD at 25 fps. For an editable project or a batch render, use the existing CLI and the versioned preset.
+
+```sh
+./jb-motion render jb.navigation.animated-globe-journey.v1 --params library/examples/globe.json --size hd --fps 25 --format mp4
+```
+
+The opening hemisphere is chosen relative to the destination so every clip has a visible turn. The camera rotates along a great-circle arc while its orthographic scale increases. The final pin is centred on the supplied coordinates. This is a regional storytelling map. Street detail, satellite imagery and live geocoding are outside its coverage.
+
+Land and boundaries are from Natural Earth, packaged by [World Atlas](https://github.com/topojson/world-atlas) at 1:50m. The offline picker contains 7,342 named places from [Natural Earth populated places](https://github.com/nvkelso/natural-earth-vector/blob/master/geojson/ne_10m_populated_places_simple.geojson). The local snapshot retains the name, region, country, latitude and longitude, sorted by population. Maps and place search work without an API key or network connection.

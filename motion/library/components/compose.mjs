@@ -12,6 +12,7 @@ import {
   get,
 } from "../catalog.mjs";
 import { contourFor, strokeArt } from "./contour.mjs";
+import { globeComposition } from "./globe/composition.mjs";
 import { geometry, mediaFile } from "../media.mjs";
 const escape = (v) =>
   String(v).replace(
@@ -145,6 +146,7 @@ export function composition(id, input, size = "hd", fps = 25) {
   if (!Object.hasOwn(delivery.sizes, size) || !delivery.fps.includes(fps))
     throw Error("Unsupported size or frame rate");
   const [w, h] = delivery.sizes[size];
+  if (m.component === "globe") return globeComposition(p,w,h,fps);
   const layout = readJson(
     path.join(approved, "Layout - provisional/Layout tokens.json")
   );

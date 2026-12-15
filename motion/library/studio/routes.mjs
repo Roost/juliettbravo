@@ -18,7 +18,7 @@ import { importMedia } from "../media.mjs";
 const jobs = new Map();
 let busy = false;
 export async function libraryRoute({ req, res, url, route, json, sendFile }) {
-  if (route === "/" || route === "/motion/library/studio/index.html") {
+  if (route === "/" || route === "/globe" || route === "/motion/library/studio/index.html") {
     await sendFile(req, res, path.join(lib, "studio/index.html"));
     return true;
   }
@@ -38,7 +38,7 @@ export async function libraryRoute({ req, res, url, route, json, sendFile }) {
         tail.split("/").some((s) => s.startsWith("."))
       )
         throw Error("Unknown path");
-      if (prefix === "/library/ui/" && !["app.js", "studio.css"].includes(tail))
+      if (prefix === "/library/ui/" && !["app.js", "studio.css", "globe-picker.js"].includes(tail))
         throw Error("Unknown interface resource");
       if (
         prefix === "/library/projects/" &&
@@ -53,7 +53,8 @@ export async function libraryRoute({ req, res, url, route, json, sendFile }) {
   if (!route.startsWith("/library/api/")) return false;
   const op = route.slice(13);
   if (req.method === "GET") {
-    if (op === "index")
+    if (op === "globe-places") await sendFile(req,res,path.join(lib,"components/globe/places.json"));
+    else if (op === "index")
       json(200, {
         assets,
         groups,
