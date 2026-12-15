@@ -1373,10 +1373,16 @@
       "id": "jb.social.subtle-subscribe-animation.v1",
       "name": "Subtle subscribe animation",
       "category": "Social media",
-      "status": "planned",
-      "component": null,
-      "aliases": [],
-      "preview": null,
+      "status": "preview",
+      "component": "identity",
+      "aliases": [
+        "YouTube subscriber",
+        "subscribe like and bell",
+        "thumbs up",
+        "notifications",
+        "channel CTA"
+      ],
+      "preview": "library/previews/social.subtle-subscribe-animation.mp4",
       "inspect": "jb-motion inspect jb.social.subtle-subscribe-animation.v1"
     },
     {

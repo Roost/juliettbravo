@@ -1,5 +1,7 @@
 # Changelog
 
+- Added the centred YouTube subscribe, like and notification bell overlay to the Social media register.
+
 ## 0.1.0 · creative review
 
 Introduced the HyperFrames local renderer, 153-entry register, 20 configurable preview presets, three comparison directions, manifest-driven Brand Studio inspector, command interface, local GPS/media import, render receipts and agent workflow. Waist Cut is the proposed direction awaiting review.

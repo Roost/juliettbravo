@@ -1,7 +1,7 @@
 import assert from "node:assert/strict";
 import { assets, active, configure, search } from "../catalog.mjs";
 import { parseTrack } from "../media.mjs";
-assert.equal(active.length, 21);
+assert.equal(active.length, 22);
 assert.equal(new Set(assets.map((m) => m.id)).size, assets.length);
 for (const m of active) {
   for (const style of m.schema.properties.style.enum)

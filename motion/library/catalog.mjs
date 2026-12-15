@@ -121,7 +121,7 @@ function manifest(row, category) {
   const id = "jb." + slug + ".v1";
   const overlay =
     ["label", "metrics", "annotation", "transition"].includes(component) ||
-    preset === "icon";
+    ["icon", "subscribe"].includes(preset);
   const styles = [
     "mark",
     "wordmark",
@@ -232,6 +232,14 @@ function manifest(row, category) {
   if (properties.subtitle || ["metrics", "route"].includes(component)) properties.secondaryColour = colourChoice("Secondary text colour");
   if (properties.icon) properties.iconColour = colourChoice("Icon colour");
   if (["label", "metrics", "annotation", "comparison"].includes(component)) properties.panelColour = colourChoice("Panel or caption colour");
+  if (preset === "subscribe") {
+    delete properties.curveVariation;
+    delete properties.lineWeight;
+    delete properties.alignment;
+    properties.position.default = "centre";
+    properties.panelColour = colourChoice("Panel colour");
+    properties.iconColour = colourChoice("Icon colour");
+  }
   if (component === "globe") {
     for (const key of ["position","alignment","curveVariation","lineWeight","treatment","backgroundColour","accentColour","textColour"]) delete properties[key];
     Object.assign(properties, {
@@ -269,6 +277,9 @@ function manifest(row, category) {
     delete defaults.alignment;
   }
   const base = "library/previews/" + slug;
+  const usage = preset === "subscribe"
+    ? "Centre over a quiet shot on an upper video track. The mark introduces the subscription prompt, then the thumbs-up and notification bell activate in sequence."
+    : placement[component];
   const variants = film ? properties.style.enum.map((style,i) => {
     const stem = "demos/mark-studies/" + (i ? "mark-to-video" : "window");
     return {style,preview:stem+".mp4",thumbnail:stem+".jpg"};
@@ -278,10 +289,10 @@ function manifest(row, category) {
   return {
     id,
     name,
-    description: film ? "Open from the JB mark into coastal footage, or close the shot through the J." : placement[component],
+    description: film ? "Open from the JB mark into coastal footage, or close the shot through the J." : usage,
     category,
     tags: [component, preset, ...name.toLowerCase().split(" ")],
-    useCases: [placement[component]],
+    useCases: [usage],
     aliases,
     version: "0.1.0",
     status: "preview",
@@ -311,7 +322,7 @@ function manifest(row, category) {
     transparency: !film && component !== "globe",
     duration: { minimum: properties.duration.minimum, maximum: properties.duration.maximum, recommended: defaults.duration },
     safeArea: tokens.safe,
-    usage: placement[component],
+    usage,
     type:
       component === "transition"
         ? "transition"

@@ -130,6 +130,17 @@
     },
     end
   );
+  if (c.preset === "subscribe") {
+    const hold = end - entry;
+    const beat = (fraction) => entry + hold * fraction;
+    const tween = {duration: hold * c.engagement.settle, ease: s.ease};
+    tl.to(".prompt", {...tween, opacity: 0}, beat(c.engagement.subscribe));
+    for (const [selector, fraction] of [
+      [".confirmed", c.engagement.subscribe],
+      [".active-thumb", c.engagement.like],
+      [".active-bell", c.engagement.bell],
+    ]) tl.to(selector, {...tween, opacity: 1}, beat(fraction));
+  }
   for (const node of root.querySelectorAll(".second"))
     tl.fromTo(
       node,

@@ -4,11 +4,13 @@ Open **Motion Studio** in the Brand Studio directory. From `motion/`, run `npm c
 
 ## Library and identity
 
-The register contains 153 entries across ten editorial categories. Twenty-one are implemented preview presets, including the globe builder. Ten underlying component families handle identity, editorial type, captions, metrics, transitions, annotations, media comparison, passage diagrams, globe flights and end cards. The remaining entries reserve future work. The technical metric component accepts supplied readings in different units, so future RPM, depth and electrical presets can share one implementation.
+The register contains 153 entries across ten editorial categories. Twenty-two are implemented preview presets, including the globe builder. Ten underlying component families handle identity, editorial type, captions, metrics, transitions, annotations, media comparison, passage diagrams, globe flights and end cards. The remaining entries reserve future work. The technical metric component accepts supplied readings in different units, so future RPM, depth and electrical presets can share one implementation.
 
 The working motion language is **Waist Cut**. Its updated motion study uses a single off-centre curve of uniform thickness with a long approach and a shorter release. A title carries a margin-length stroke, while a location or metric panel uses a small signature beneath its content. Transitions and comparison plates share a smoothly bowed edge. A recorded track keeps its supplied coordinates. **Curve variation** selects a repeatable alternative from 0 to 4; each asset starts at its own point in the set. **Line weight** offers Preset, Fine, Medium and Broad. **Tidal Return** uses a quiet vertical settle for observational storytelling. Its longer entry suits longer shots. **Fixed Bearing** uses a short lateral lock and staggered type, useful for engineering material. Frequent use can dominate a personal story. Review the mark, wordmark, story title, both lower thirds and principal transition in all three styles.
 
 `tokens.json` defines entry, exit, hold, ease, distance, stagger, restrained scale, reveal axis, graphic margins and colour treatments. `render-settings.json` owns sizes, formats and frame rates. Source palette values, fonts, icon paths and typography dimensions come from the brand repository. Each render stages only its dependencies in a generated local project. Editable source and receipts live on this machine.
+
+The **Subtle subscribe animation** is a four-second centred overlay. The text changes from Subscribe to Subscribed before the like and bell icons activate. Edit the two labels and colour treatment in Motion Studio. Render a transparent MOV to place it over footage.
 
 ## Discovery, configuration and rendering
 

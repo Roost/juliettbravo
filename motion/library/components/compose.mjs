@@ -38,6 +38,13 @@ const brandInk = (preset) =>
 const icon = () => ink("icon.svg", "icon");
 const eye = (p) => text("subtitle", p, "eyebrow");
 function signature(p, m) {
+  if (m.preset === "subscribe") {
+    const thumb = "M3 10h3v10H3z M9 10l4-6c.8-1.2 2.5-.7 2.3 1L14.7 9H19a2 2 0 0 1 2 2.4l-1.4 6.8a2 2 0 0 1-2 1.6H9z";
+    const bell = "M5 17c2-2 2-3.6 2-6a5 5 0 0 1 10 0c0 2.4 0 4 2 6z M10 20q2 2 4 0";
+    return `<div class="subscribe-strip">${ink("mark.svg","channel-mark")}<div class="subscribe-copy">${text("title",p,"prompt")}${text("subtitle",p,"confirmed")}</div>
+      <svg viewBox="0 0 24 24" aria-label="Like"><path d="${thumb}"/><path class="active-thumb" d="${thumb}"/></svg>
+      <svg viewBox="0 0 24 24" aria-label="Notifications"><path d="${bell}"/><g class="active-bell"><path d="${bell}"/><path d="M4.5 5.5Q2.5 8 3 11 M19.5 5.5Q21.5 8 21 11"/></g></svg></div>`;
+  }
   const signature = m.preset === "icon" ? icon() : brandInk(m.preset);
   return `<div class="signature">${signature}${
     ["close", "icon", "sting"].includes(m.preset)
@@ -167,7 +174,7 @@ export function composition(id, input, size = "hd", fps = 25) {
   const variables = Object.keys(p)
     .filter((k) => ["title", "subtitle", "source", "attribution"].includes(k))
     .map((k) => ({ id: k, type: "string", label: k, default: p[k] }));
-  const curve = contourFor(id, p.curveVariation, p.lineWeight, tokens.contour);
+  const curve = contourFor(id, p.curveVariation ?? 0, p.lineWeight ?? "Preset", tokens.contour);
   const content = components[m.component](p, m, curve, w, h);
   const [vert, side] = (p.position || "centre").split(" "),
     horizontal = side || "centre";
@@ -182,6 +189,7 @@ export function composition(id, input, size = "hd", fps = 25) {
     preset: m.preset,
     component: m.component,
     styleToken: style,
+    engagement: tokens.engagement,
     exitEase: tokens.exitEase,
     w,
     h,
@@ -228,7 +236,7 @@ export function composition(id, input, size = "hd", fps = 25) {
     p.background === "solid" ? "var(--bg)" : "transparent"
   }"><section id="asset" class="clip" data-start="0" data-duration="${
     p.duration
-  }" data-track-index="1" data-track-kind="graphics">${!full && !compact ? strokeArt(curve) : ""}<div id="stage" class="${
+  }" data-track-index="1" data-track-kind="graphics">${!full && !compact && m.preset !== "subscribe" ? strokeArt(curve) : ""}<div id="stage" class="${
     full ? "full" : "safe"
   } component-${m.component} preset-${m.preset} ${w < h ? "vertical" : ""}">
  <div id="object" class="${
