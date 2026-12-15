@@ -150,7 +150,7 @@ function setParam(k, val) {
     params.duration = +(params.entry + params.hold + params.exit).toFixed(4);
   if (k === "duration")
     params.hold = +(val - params.entry - params.exit).toFixed(4);
-  if (k === "style") {
+  if (k === "style" && asset.preset !== "film") {
     const s = index.styles[val];
     const scale = Math.min(1, (params.duration * 0.75) / (s.enter + s.exit));
     params.entry = +(s.enter * scale).toFixed(4);
@@ -182,7 +182,7 @@ function form() {
   const properties=asset.schema.properties;
   const keys=asset.component==="globe"
     ? ["title","latitude","longitude","zoom","duration","entry","hold","exit"]
-    : Object.keys(properties);
+    : asset.preset==="film" ? ["style"] : Object.keys(properties);
   for (const k of keys) {
     const s=properties[k];
     let control;
@@ -309,7 +309,7 @@ function current() {
         v = element("video");
       v.controls = true;
       v.preload = "none";
-      const stem = "/" + m.preview.slice(0, -4) + (i ? "-" + i : "");
+      const stem = "/" + m.variants[i].preview.slice(0, -4);
       v.poster = stem + ".jpg";
       v.src = stem + ".mp4";
       block.append(
@@ -317,7 +317,7 @@ function current() {
         v,
         element(
           "p",
-          m.component==="globe" ? "Full globe to a regional destination." : {
+          m.preset==="film" ? "2.8 seconds · 25 fps" : m.component==="globe" ? "Full globe to a regional destination." : {
             "Waist Cut":
               "An off-centre curve of uniform thickness draws through the frame. Try a fine stroke for a quiet caption or a broader one for a title.",
             "Tidal Return":
@@ -486,11 +486,16 @@ async function start() {
     $("variants").hidden=true;
     $("render").textContent="Render video";
   }
-  asset = index.assets.find(m => m.id === requested && m.preset)
+  asset = index.assets.find(m => m.id === (requested==="jb.brand.mark.v1" ? "jb.brand.film-through-j.v1" : requested) && m.preset)
     ?? index.assets.find(m => m.id === "jb.location.lower-third.v1");
   $("footage").checked = !globeBuilder;
   $("plate").style.display = globeBuilder ? "none" : "block";
   current();
+  const direction = new URLSearchParams(location.search).get("direction");
+  if (asset.preset==="film" && asset.schema.properties.style.enum.includes(direction)) {
+    $("params").elements.namedItem("style").value=direction;
+    setParam("style",direction);
+  }
   await list();
 }
 start().catch((e) => {

@@ -22,17 +22,32 @@
   },
   "assets": [
     {
-      "id": "jb.brand.mark.v1",
-      "name": "Standalone JB mark reveal",
+      "id": "jb.brand.film-through-j.v1",
+      "name": "Film through the J",
       "category": "Brand identity",
       "status": "preview",
       "component": "identity",
       "aliases": [
+        "standalone JB mark reveal",
+        "video to mark",
+        "mark to video",
         "monogram",
         "symbol reveal"
       ],
-      "preview": "library/previews/brand.mark.mp4",
-      "inspect": "jb-motion inspect jb.brand.mark.v1"
+      "preview": "demos/mark-studies/window.mp4",
+      "directions": [
+        {
+          "style": "Video to mark",
+          "preview": "demos/mark-studies/window.mp4",
+          "thumbnail": "demos/mark-studies/window.jpg"
+        },
+        {
+          "style": "Mark to video",
+          "preview": "demos/mark-studies/mark-to-video.mp4",
+          "thumbnail": "demos/mark-studies/mark-to-video.jpg"
+        }
+      ],
+      "inspect": "jb-motion inspect jb.brand.film-through-j.v1"
     },
     {
       "id": "jb.brand.wordmark.v1",

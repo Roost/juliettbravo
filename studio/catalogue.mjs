@@ -90,6 +90,15 @@ export function catalogue() {
   const presets=json("motion/library/asset-index.json").assets;
   for(const m of presets){
     const url=m.preview?"/"+m.preview:null;
+    if (m.directions) {
+      const directions=m.directions.map(v=>({name:v.style,url:"/"+v.preview,poster:"/"+v.thumbnail}));
+      add("motion",m.id,m.name,title(m.status),directions.map(d=>file(d.url,d.name+" MP4")),{
+        directions,video:directions[0].url,preview:directions[0].poster,group:m.category,tags:m.aliases.join(" "),
+        description:"Open from the JB mark into footage or close the shot through the J.",
+        tool:"/motion/library/studio/index.html?asset="+encodeURIComponent(m.id),toolName:"Configure and render",
+      });
+      continue;
+    }
     add("motion",m.id,m.name,title(m.status),url?[file(url,"Download preview MP4")]:[],{group:m.category,tags:m.aliases.join(" "),preview:url?.replace(/\.mp4$/,".jpg"),video:url,tool:m.component==="globe"?"/globe":url?"/motion/library/studio/index.html?asset="+encodeURIComponent(m.id):null,toolName:m.component==="globe"?"Open globe builder":"Configure and render"});
   }
   for(const [folder,prefix] of [["motion/library/previews","/library/previews/"],["motion/demos","/demos/"],["motion/exports","/exports/"]]){

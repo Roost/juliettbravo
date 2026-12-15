@@ -246,6 +246,16 @@ function manifest(row, category) {
       exit:{...number(.05,8,1.2),title:"Arrival hold (s)"},
     });
   }
+  const film = preset === "film";
+  if (film) {
+    for (const key of Object.keys(properties)) delete properties[key];
+    Object.assign(properties, {
+      style:{...choice(["Video to mark","Mark to video"],"Video to mark"),title:"Direction"},
+      background:choice(["solid"],"solid"),
+      duration:number(2.8,2.8,2.8), entry:number(1,1,1),
+      exit:number(1.24,1.24,1.24), hold:number(.56,.56,.56),
+    });
+  }
   const schema = { type: "object", additionalProperties: false, properties };
   const defaults = Object.fromEntries(
     Object.entries(properties).map(([k, v]) => [k, v.default])
@@ -257,10 +267,16 @@ function manifest(row, category) {
     delete defaults.alignment;
   }
   const base = "library/previews/" + slug;
+  const variants = film ? properties.style.enum.map((style,i) => {
+    const stem = "demos/mark-studies/" + (i ? "mark-to-video" : "window");
+    return {style,preview:stem+".mp4",thumbnail:stem+".jpg"};
+  }) : styles.map((style,i) => ({
+    style, preview:base+(i ? "-"+i : "")+".mp4",thumbnail:base+(i ? "-"+i : "")+".jpg",
+  }));
   return {
     id,
     name,
-    description: placement[component],
+    description: film ? "Open from the JB mark into coastal footage, or close the shot through the J." : placement[component],
     category,
     tags: [component, preset, ...name.toLowerCase().split(" ")],
     useCases: [placement[component]],
@@ -272,13 +288,9 @@ function manifest(row, category) {
     preset,
     source: "library/components/compose.mjs",
     editableSource: { entry: "index.html", prepare: "jb-motion preview " + id },
-    variants: styles.map((style, i) => ({
-      style,
-      preview: base + (i ? "-" + i : "") + ".mp4",
-      thumbnail: base + (i ? "-" + i : "") + ".jpg",
-    })),
-    preview: base + ".mp4",
-    thumbnail: base + ".jpg",
+    variants,
+    preview: variants[0].preview,
+    thumbnail: variants[0].thumbnail,
     dependencies: [
       "hyperframes@" + delivery.framework,
       "gsap",
@@ -294,8 +306,8 @@ function manifest(row, category) {
     resolutions: delivery.sizes,
     frameRates: delivery.fps,
     formats: delivery.formats,
-    transparency: component !== "globe",
-    duration: { minimum: properties.duration.minimum, maximum: 30, recommended: defaults.duration },
+    transparency: !film && component !== "globe",
+    duration: { minimum: properties.duration.minimum, maximum: properties.duration.maximum, recommended: defaults.duration },
     safeArea: tokens.safe,
     usage: placement[component],
     type:
@@ -307,7 +319,7 @@ function manifest(row, category) {
         ? "overlay"
         : "full-screen",
     limitations:
-      component === "globe" ? ["Regional coastlines and country boundaries from Natural Earth at 1:50m. For storytelling only."] : component === "route"
+      film ? ["Uses the rendered coastal study at 1280 × 720. Other aspect ratios crop the frame."] : component === "globe" ? ["Regional coastlines and country boundaries from Natural Earth at 1:50m. For storytelling only."] : component === "route"
         ? [
             "Offline route diagram. Geographic projection is approximate. Storytelling only.",
           ]
@@ -405,20 +417,24 @@ export const assets = Object.entries(register)
     presets.filter((x) => extra[x[1]]).map((x) => manifest(x, extra[x[1]]))
   );
 export const active = assets.filter((x) => x.status === "preview");
+// Historical render configurations can still resolve their original composition.
+const oldMark = manifest(["brand.mark","Standalone JB mark reveal","identity","mark","Signature","",[]],"Brand identity");
+Object.assign(oldMark,{status:"deprecated",preview:null,thumbnail:null,variants:[]});
 export function get(id) {
+  if (id === oldMark.id) return oldMark;
   const item = assets.find((x) => x.id === id);
   if (!item) throw Error("Unknown asset " + id);
   return item;
 }
 const ajv = new Ajv();
-const validators = new Map(active.map((m) => [m.id, ajv.compile(m.schema)]));
+const validators = new Map([...active, oldMark].map((m) => [m.id, ajv.compile(m.schema)]));
 export function configure(id, input = {}) {
   const m = get(id);
   if (!validators.has(id)) throw Error(m.name + " is planned");
   if (!input || typeof input !== "object" || Array.isArray(input))
     throw Error("Parameters must be a JSON object");
   const p = { ...m.defaults, ...input };
-  if (input.style && input.style !== m.defaults.style) {
+  if (m.preset !== "film" && input.style && input.style !== m.defaults.style) {
     const style = tokens.styles[p.style];
     if (!style) throw Error("Unknown motion style");
     const factor = Math.min(
@@ -446,7 +462,7 @@ export function configure(id, input = {}) {
     (input.hold !== undefined && Math.abs(hold - input.hold) > 0.001)
   )
     throw Error("Duration must equal entry + hold + exit");
-  p.hold = Math.max(0, m.component === "globe" ? Number(hold.toFixed(6)) : hold);
+  p.hold = Math.max(0, (m.component === "globe" || m.preset === "film") ? Number(hold.toFixed(6)) : hold);
   if (p.track === "illustrative" && p.trackKind === "Recorded")
     throw Error("A recorded track must reference imported GPX or GeoJSON");
   const check = validators.get(id);

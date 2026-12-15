@@ -20,6 +20,7 @@ const register = {
     component: m.component,
     aliases: m.aliases,
     preview: m.preview,
+    ...(m.preset === "film" ? {directions:m.variants} : {}),
     inspect: "jb-motion inspect " + m.id,
   })),
 };

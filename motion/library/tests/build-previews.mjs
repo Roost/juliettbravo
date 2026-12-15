@@ -2,6 +2,7 @@ import path from "node:path";
 import { active, lib } from "../catalog.mjs";
 import { render, exec } from "../api.mjs";
 for (const m of active) {
+  if (m.preset === "film") continue; // Its source builder publishes both clips and posters.
   for (const [i, style] of m.schema.properties.style.enum.entries()) {
     const base = path.join(
       lib,

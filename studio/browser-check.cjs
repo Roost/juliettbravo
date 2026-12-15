@@ -48,10 +48,14 @@ async function run(){
     await page.waitForFunction(async()=>{const a=[...document.querySelectorAll("a")].find(a=>a.textContent==="Download print artwork");return a&&(await(await fetch(a.href)).text()).includes("#F8F4EA")});
     await open("asset/jb.brand.mark.v1");await page.waitForSelector("video");
     await page.waitForFunction(()=>document.querySelector("video")?.readyState>=1);
+    assert.equal(await page.$eval("main h1", el=>el.textContent),"Film through the J");
+    await page.select(".inspector select","1");
+    await page.waitForFunction(()=>document.querySelector("video")?.currentSrc.endsWith("mark-to-video.mp4"));
+    assert((await page.$eval(".inspector a[download]",el=>el.href)).endsWith("mark-to-video.mp4"));
     await page.click('a[href*="index.html?asset="]');
     await page.waitForFunction(()=>document.querySelector("#studio")&&!document.querySelector("#studio").hidden);
     await page.waitForFunction(()=>document.querySelector("#frame")?.contentWindow?.jbSeek);
-    assert.equal(await page.$eval("#manifest",el=>JSON.parse(el.textContent).id),"jb.brand.mark.v1");
+    assert.equal(await page.$eval("#manifest",el=>JSON.parse(el.textContent).id),"jb.brand.film-through-j.v1");
     await page.goto(base+"/globe");
     const place='input[name="placeSearch"]';
     await page.waitForSelector(place);

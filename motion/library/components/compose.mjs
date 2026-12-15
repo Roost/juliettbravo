@@ -146,6 +146,14 @@ export function composition(id, input, size = "hd", fps = 25) {
   if (!Object.hasOwn(delivery.sizes, size) || !delivery.fps.includes(fps))
     throw Error("Unsupported size or frame rate");
   const [w, h] = delivery.sizes[size];
+  if (m.preset === "film") {
+    const clip = m.variants.find(v => v.style === p.style);
+    const html = `<!doctype html><html><head><meta charset="utf-8"><style>*{margin:0}video{width:100%;height:100%;object-fit:cover}</style></head><body>
+      <main id="main" data-composition-id="main" data-width="${w}" data-height="${h}" data-start="0" data-duration="${p.duration}" style="width:${w}px;height:${h}px">
+      <video id="film" class="clip" data-start="0" data-duration="${p.duration}" data-track-index="0" src="assets/film.mp4" muted playsinline preload="auto"></video></main>
+      <script>window.jbSeek=t=>{document.querySelector("video").currentTime=t};</script></body></html>`;
+    return {html,files:{"film.mp4":path.join(root,clip.preview)},params:p};
+  }
   if (m.component === "globe") return globeComposition(p,w,h,fps);
   const layout = readJson(
     path.join(approved, "Layout - provisional/Layout tokens.json")

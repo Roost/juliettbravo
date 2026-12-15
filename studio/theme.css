@@ -7,3 +7,5 @@ body{margin:0}button,input,select{font:inherit;color:inherit}button,select{curso
 @media(prefers-reduced-motion:no-preference){.collection-card,.asset-card{transition:border-color .15s}}
 
 .png{border:0}.png:disabled{opacity:.6}
+
+.film-player .preview.large{height:auto;aspect-ratio:16/9;overflow:hidden;padding:0}.film-player .preview.large video{width:100%;height:100%;display:block}

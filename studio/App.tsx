@@ -3,7 +3,7 @@ import {createRoot} from "react-dom/client";
 
 type Download={url:string,label:string};
 type Variant={name:string,hex:string,url:string};
-type Asset={id:string,name:string,collection:string,status:string,files:Download[],preview?:string,video?:string,group?:string,description?:string,tags?:string,colour?:string,family?:string,tool?:string,toolName?:string,variants?:Variant[],ink?:string};
+type Asset={id:string,name:string,collection:string,status:string,files:Download[],preview?:string,video?:string,group?:string,description?:string,tags?:string,colour?:string,family?:string,tool?:string,toolName?:string,directions?:{name:string,url:string,poster:string}[],variants?:Variant[],ink?:string};
 type Collection={id:string,name:string,group:string,description:string,icon:string};
 type Catalogue={assets:Asset[],collections:Collection[],palette:Record<string,string>};
 const library="#/";
@@ -85,6 +85,8 @@ function usePrintSVG(source:string|undefined,hex:string){
 function AssetPage({a,data}:{a:Asset,data:Catalogue}){
   const inks:Record<string,string>={...data.palette,Black:"#000000",White:"#FFFFFF"};
   const [ink,setInk]=useState(a.ink||"Black");
+  const [directionIndex,setDirectionIndex]=useState(0);
+  const direction=a.directions?.[directionIndex];
   const [pngState,setPngState]=useState("");
   async function downloadPNG(){
     setPngState("Preparing PNG…");
@@ -108,21 +110,23 @@ function AssetPage({a,data}:{a:Asset,data:Catalogue}){
   const source=configurable?(a.variants?mark?.preview:a.preview):undefined;
   const svg=usePrintSVG(source,inks[ink]);
   const variant=a.variants?.find(v=>v.name===ink);
-  const preview={...a,preview:variant?.url||(a.collection==="logos"?svg||a.preview:a.preview)};
-  return <><div className="page-heading"><div className="eyebrow">{a.status}</div><h1>{a.name}</h1>{a.description&&<p>{a.description}</p>}</div><div className="detail"><div className={a.collection==="logos" && ["White","Chalk","Pale brass","Sea glass"].includes(ink)?"dark-preview":""}><Preview a={preview} large/></div><div className="inspector">
+  const preview={...a,video:direction?.url||a.video,preview:direction?.poster||variant?.url||(a.collection==="logos"?svg||a.preview:a.preview)};
+  return <><div className="page-heading"><div className="eyebrow">{a.status}</div><h1>{a.name}</h1>{a.description&&<p>{a.description}</p>}</div><div className="detail"><div className={direction?"film-player":a.collection==="logos" && ["White","Chalk","Pale brass","Sea glass"].includes(ink)?"dark-preview":""}><Preview a={preview} large/></div><div className="inspector">
   <h2>{configurable?"Artwork options":"Asset details"}</h2>{a.group&&<p>{a.group}</p>}
   {configurable&&<label>Mark colour<select value={ink} onChange={e=>setInk(e.target.value)}>{Object.keys(inks).map(k=><option key={k}>{k}</option>)}</select></label>}
   {(configurable||a.colour)&&<p className="swatch"><i style={{background:a.colour||inks[ink]}}/>{a.colour||inks[ink]}</p>}
   {variant&&<a className="action" href={variant.url} download>Download mockup</a>}
   {svg&&<a className="action" href={svg} download={(a.variants?"Juliett-Bravo-Mark":a.name)+"-"+ink+".svg"}>{a.variants?"Download print artwork":"Download selected SVG"}</a>}
   {a.collection==="logos"&&<><button className="action png" disabled={!svg||pngState==="Preparing PNG…"} onClick={downloadPNG}>Download transparent PNG</button><span role="status">{pngState}</span></>}
-  {a.tool&&<a className="action secondary" href={a.tool}>{a.toolName} ↗</a>}
-  {a.files.length>0&&<><h3>Files</h3><ul>{a.files.map(f=><li key={f.url}><a href={f.url} download>{f.label}</a></li>)}</ul></>}
+  {direction&&<><label>Direction<select value={directionIndex} onChange={e=>setDirectionIndex(Number(e.target.value))}>{a.directions?.map((d,i)=><option key={d.name} value={i}>{d.name}</option>)}</select></label><a className="action" href={direction.url} download={"Juliett-Bravo-"+direction.name.toLowerCase().replaceAll(" ","-")+".mp4"}>Download {direction.name.toLowerCase()} MP4</a></>}
+  {a.tool&&<a className="action secondary" href={direction?a.tool+"&direction="+encodeURIComponent(direction.name):a.tool}>{a.toolName} ↗</a>}
+  {!direction&&a.files.length>0&&<><h3>Files</h3><ul>{a.files.map(f=><li key={f.url}><a href={f.url} download>{f.label}</a></li>)}</ul></>}
   {a.status==="Planned"&&<p>This template is registered for future development.</p>}</div></div></>;
 }
 function App({data}:{data:Catalogue}){
   const [kind,id]=useRoute(),[term,setTerm]=useState(""),[menu,setMenu]=useState(false);
-  const asset=kind==="asset"?data.assets.find(a=>a.id===id):undefined;
+  const assetId=id==="jb.brand.mark.v1"?"jb.brand.film-through-j.v1":id;
+  const asset=kind==="asset"?data.assets.find(a=>a.id===assetId):undefined;
   const col=data.collections.find(c=>c.id===(asset?.collection||(kind==="collection"?id:"")));
   const name=asset?.name||col?.name||(kind==="search"?"Search":"Library");
   useEffect(()=>{setMenu(false);setTerm(kind==="search"?id:"");document.title=name+" · Juliett Bravo Studio"},[kind,id,name]);
